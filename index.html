@@ -8,11 +8,13 @@ main{width:min(1040px,92%);margin:clamp(20px,5vh,65px) auto 0;display:grid;grid-
 @media(max-width:780px){main{display:block;max-width:580px;margin-top:5px;border-radius:18px}aside{height:clamp(105px,19vh,165px)}article{padding:24px}header{padding:18px 4%}.brand{font-size:22px;gap:6px}.brand svg{width:32px}header button{font-size:14px}.track{margin:9px 0 20px}.choice{padding:11px 13px;gap:11px;min-height:52px}nav{margin-top:20px;gap:8px}.primary{padding:14px 22px;min-width:106px}p{margin:9px 0 18px}footer{font-size:13px}h1{font-size:31px}}
 @media(max-width:380px){header button svg{display:none}article{padding:18px}.brand{font-size:20px}}
 blockquote{margin:18px 0;padding:12px 16px;border-left:3px solid #e76b42;background:#faf3e9;font:20px/1.35 Georgia}.sources{color:#17665d}.sources section{margin-top:22px}.sources a{color:inherit}.sources small{color:#394e4b}.meta{letter-spacing:1px}.topic{text-align:right}.track{gap:3px}
+details a{color:#17665d}.context{font-weight:normal;color:#596965}summary span{margin-left:10px}.track{gap:2px}.results summary{line-height:1.55}.results small{line-height:1.55}@media(max-width:480px){.topic{font-size:13px}.meta{font-size:12px;letter-spacing:0}.row{gap:10px}.track{gap:1px}}
+.filter{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:16px 0;border-top:1px solid #dedfd7}.filter select{font:inherit;color:inherit;background:#fff;border:1px solid #bdcbc3;border-radius:10px;padding:9px;max-width:100%}
 </style>
 <header><div class="brand"><svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path fill="#e76b42" d="M11 26a11 11 0 0 1 22 0"/><path stroke="#e76b42" stroke-linecap="round" stroke-width="2.5" d="M22 3v7M11 6l3 6M3 14l5 4M1 23l5 1M33 6l-3 6M41 14l-5 4M43 23l-5 1"/><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 29h38M10 34h24M18 39h8"/></svg>Religion Shopper</div><button onclick="info.showModal()"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="9"/><path d="M7.5 8a2.5 2.5 0 1 1 4 2Q10 11 10 12.5M10 14v1.6"/></svg>How it works</button></header>
 <main><aside aria-hidden="true"></aside><article></article></main>
 <footer><svg width="15" height="16" viewBox="0 0 16 17" stroke="currentColor" fill="none" stroke-width="1.4"><rect x="2" y="7" width="12" height="9" rx="2"/><path d="M5 7V4a3 3 0 0 1 6 0v3M8 10v3"/></svg>Your answers stay in this browser.</footer>
-<dialog id="info"><h2>How it works</h2><p>Choose what appeals to you in <span id="questionCount"></span> questions. Skip anything you feel unsure about. You can go back and change your answers.</p><p>At the end, you’ll see 12 possibilities ranked by how well they fit your preferences. The last four questions paraphrase real teachings. Each reaction counts only for the profile used as its example. Other questions count for every profile. The inquiry questions measure your preferred approach to disagreement, without judging anyone’s honesty. A close match earns two points, a partial match earns one, and a mismatch earns zero. Skips don’t count.</p><p>These are broad, hand-written profiles. Beliefs and practices vary even within a single community. Treat the results as ideas to explore.</p><p>The quiz keeps answers in memory only. Reloading clears them.</p><button class="primary" onclick="info.close()">Got it</button></dialog>
+<dialog id="info"><h2>How it works</h2><p>Choose what appeals to you in <span id="questionCount"></span> questions. Skip anything you feel unsure about. You can go back and change your answers.</p><p>At the end, you’ll see <span id="profileCount"></span> possibilities ranked by how well they fit your preferences. The last four questions paraphrase real teachings. Some questions distinguish closely related traditions. Only relevant answers count toward each score. The four teachings apply to the families named in the results. The inquiry questions measure your preferred approach to disagreement, without judging anyone’s honesty. A close match earns two points, a partial match earns one, and a mismatch earns zero. Skips don’t count.</p><p>These are broad, hand-written profiles. Beliefs and practices vary even within a single community. Treat the results as ideas to explore.</p><p>The quiz keeps answers in memory only. Reloading clears them.</p><button class="primary" onclick="info.close()">Got it</button></dialog>
 <script>
 const $=s=>document.querySelector(s)
 let seed=23
@@ -110,14 +112,146 @@ const inquiryFit={
  'Unitarian Universalism':'ADb ABD ABDc BCDa',
  'No religion':'ABDc ABDc ADcb ABCD'
 }
+
+// Family determines which teachings and focused questions apply.
+// Scores model preferences, not claims about individual adherents.
+const common=[
+ ['Authority','Who should settle a serious disagreement about religious practice?',
+ 'A recognized spiritual office or council',
+ 'Scholars trained in a tradition of interpretation',
+ 'The local congregation or people meeting together',
+ 'Elders or specialists who carry inherited knowledge',
+ 'Each person should decide for themselves'],
+ ['Gatherings','Which scene would make you want to stay?',
+ 'A formal ceremony with sacred images and music',
+ 'A gathering centered on prayer, readings and teaching',
+ 'People sitting quietly together, listening inwardly',
+ 'A seasonal feast with stories, games or offerings',
+ 'An exuberant service with spontaneous testimony'],
+ ['Continuity','What would you most want to pass on?',
+ 'An unbroken line of spiritual guidance',
+ 'A body of teachings that each generation studies',
+ 'Obligations to ancestors, land and future generations',
+ 'The freedom to reconsider inherited beliefs',
+ 'A personal experience of the divine']
+]
+const focus=[
+ ['Leadership','Which model of spiritual leadership appeals to you?',
+ 'A worldwide communion with one chief pastor',
+ 'Self-governing churches linked by bishops and councils',
+ 'A local congregation that governs itself and baptizes professing believers',
+ 'Leaders who encourage spiritual gifts such as prophecy',
+ 'Shared listening, with no appointed preacher'],
+ ['Interpretation','When an old teaching meets a new problem, whose reasoning would you follow?',
+ 'Jurists who use analogy and weigh exceptions to a general rule',
+ 'Jurists who give special weight to the practice of an early community in its founding city',
+ 'Scholars who interpret teachings passed down by a line of twelve spiritual leaders',
+ 'A living hereditary spiritual guide who interprets the faith for today'],
+ ['Sacred duties','Which role for ritual makes the most sense to you?',
+ 'Sharing a feast to renew ties with gods and neighbors',
+ 'Sustaining the order of the world through offerings at a temple',
+ 'Seeking guidance through signs interpreted by a specialist',
+ 'Providing for the dead and keeping family ties alive',
+ 'Honoring kinship with the living landscape'],
+ ['Celebrations','Which occasion would you most like to witness?',
+ 'A public procession for the guardian deity of a city',
+ 'A harvest season of peace, rest and friendly contests',
+ 'A household gathering to honor departed relatives',
+ 'A feast in a great hall where people raise toasts to the gods',
+ 'A ceremony about the journey and judgment of the dead']
+]
+const existing={
+ 'Judaism':'Bd Bd Bc','Hinduism':'BDa ADbe BCEa','Buddhism':'BDa CBda Be',
+ 'Sikhism':'BC B Bae','Jainism':'BD BCa B','Taoism':'Dbe ADc Cbe',
+ 'Shinto':'D AD C','Bahá’í Faith':'Ac BC AB','Unitarian Universalism':'CE BCde Db',
+ 'No religion':'Ec Cdb D'
+}
+const christian='Christianity',muslim='Islam',historic='Historical',indigenous='Indigenous traditions'
+const profiles=paths.slice(2).map(([name,code,desc])=>({name,desc,family:name,kind:name==='No religion'?'Unaffiliated':'Living traditions',code:code+' '+inquiryFit[name]+' '+existing[name]}))
+const reading=["https://www.museumnord.no/en/exhibition/explore-lofotrs-online-exhibition/","https://www.guggenheim.org/wp-content/uploads/2019/12/guggenheim-teaching-materials-the-aztec-empire.pdf#page=12","https://www.mfab.hu/artworks/2142/","https://art.nelson-atkins.org/objects/23289/oracle-bone","https://ich.unesco.org/en/RL/ifa-divination-system-00146?lang=en","https://teara.govt.nz/en/traditional-maori-religion-nga-karakia-a-te-maori/page-1","https://www.nps.gov/hale/learn/historyculture/makahiki.htm","https://www.metmuseum.org/-/media/files/learn/for-educators/publications-for-educators/greek.pdf#page=20","https://www.usccb.org/sites/default/files/flipbooks/catechism/347/","","https://www.sbc.net/about/what-we-do/faq/","https://ag.org/en/About/About-the-AG/Affiliations/Our-Position","https://www.quaker.org.uk/documents/oqw-glossary#page=6","https://academic.oup.com/reference/62361/reference-article-abstract/554576007","https://www.cambridge.org/core/books/abs/twelver-shiism/introduction/B9FEAACFFE96AAE7615C4B1D81357F0C","","https://www.iis.ac.uk/wp-content/uploads/2024/10/modern-ismaili-communities.pdf#page=1","https://academic.oup.com/reference/62361/reference-article-abstract/554572052?login=false","","https://dce.oca.org/files/new-curriculum/Blessed_lesson_14_02_full.pdf#page=3","","https://www.metmuseum.org/art/collection/search/52010"]
+function branch(family,name,style,desc,ref){
+ const root=paths.find(p=>p[0]===family)
+ profiles.push({name,desc,family,kind:family,ref,code:root[1]+' '+inquiryFit[family]+' '+style})
+}
+branch(christian,'Roman Catholicism','Ab Ab AB A - - -','Mass centers on the Eucharist. Bishops teach in communion with the pope, who holds a distinctive office of unity and authority.',8)
+branch(christian,'Eastern Orthodox Christianity','Ad A Ab B - - -','Icons, chant and the Divine Liturgy shape worship. Self-governing churches share a sacramental life through bishops and councils.',19)
+branch(christian,'Baptist Christianity','Cb Be Be C - - -','This Baptist profile emphasizes a personal profession of faith before baptism, biblical preaching and the local congregation’s authority.',10)
+branch(christian,'Classical Pentecostal Christianity','Ca EB Eb Dc - - -','Expectant prayer and gifts of the Holy Spirit, including tongues and prophecy, are central here. This example draws on the Assemblies of God.',11)
+branch(christian,'Unprogrammed Christian Quakers','Ce C DEb E - - -','Friends wait together in silence. Anyone who feels led may offer spoken ministry. This Christian profile represents one strand of a wider Quaker family.',12)
+branch(muslim,'Sunni Islam · Hanafi school','B B B - Ab - -','This Sunni legal school has a rich tradition of analogy and juristic preference, allowing a stronger consideration to outweigh a general analogy. Other schools also use reasoning.',13)
+branch(muslim,'Sunni Islam · Maliki school','Bd B Bc - Ba - -','The inherited practice of Medina holds special weight in this Sunni school of law. Hanafi and Maliki are legal schools within the same larger tradition.',17)
+branch(muslim,'Twelver Shi’a Islam','Ba B AB - Cab - -','Twelvers recognize twelve Imams. In the mainstream Usuli tradition, believers seek legal guidance from qualified scholars during the last Imam’s occultation.',14)
+branch(muslim,'Nizari Ismaili Islam','A Bc Ab - D - -','A living hereditary Imam guides the community and interprets the faith in contemporary circumstances. Other Ismaili communities have different arrangements.',16)
+// Historically specific profiles leave modern questions without reliable parallels unscored.
+function culture(kind,name,code,desc,ref){
+ profiles.push({name,desc,kind,family:name,ref,code:code.replace('|','- - - -').replace('/','- -')})
+}
+culture(historic,'Old Norse religion','BDa B Dac Cb - B Cda D Bc - - BC | Dc D C / A D','Viking Age Scandinavia. A chieftain’s hall could host blót, with offerings, feasting and ritual toasts. Local customs varied. This describes historical practice, distinct from contemporary Heathen movements.',0)
+culture(historic,'Mexica (Aztec) state religion','BD B Ad AC - AB - Db Ab - - BC | AD DAb C / B A','At Tenochtitlan, the Great Temple honored the rain deity Tlaloc and the patron deity Huitzilopochtli. State rites included human sacrifice. The score reflects preferences about ceremony, never approval of violence.',1)
+culture(historic,'Ancient Egyptian religion','AD B Ac ACb - AB Ac B - - - BC | Da A Cb / Bd E','This funerary profile centers on ma’at, the ideal of truth and order, and the weighing of the heart after death. Egyptian religious life changed over thousands of years.',2)
+culture(historic,'Shang China · royal ancestor rites','BD Bc - C - AB C D - - - B | D - C / Cd C','At the late Shang court, diviners interpreted cracks in heated bones or shells when consulting ancestors. The surviving court records tell us less about ordinary households.',3)
+culture(historic,'Han China · household burial customs','B Bc - C - B C D - - - B | D - C / D C','Eastern Han families sometimes placed miniature houses and granaries in tombs to provide for the dead. This is one window into Chinese folk beliefs about family life after death.',21)
+culture(historic,'Ancient Greek civic religion','BD B Ad AC - B Cda D Bc - - BC | DC DA C / Ab A','In Greek city-states, communal festivals, processions and gifts to patron deities linked worship to civic life. Household rites and the practices of mystery cults differed.',7)
+culture(indigenous,'Yorùbá traditions · Ifá','ABd Bc - BC - Bc - Db - - - BC | D Bd BC / C -','West Africa and the diaspora. A trained diviner interprets signs through a large oral corpus of verses. Ifá is one part of a broader range of Yorùbá religious life.',4)
+culture(indigenous,'Māori traditions · whakapapa and atua','BD Bc D C - B C D - D - BC | D D C / E -','Aotearoa New Zealand. Genealogies connect people to atua and the natural world, including forests and seas. Knowledge and practice differ across iwi and hapū.',5)
+culture(indigenous,'Native Hawaiian traditions · Makahiki','BD B D C - B - D - D - BC | D D C / Ae B','In Hawaiʻi, the rising of Makaliʻi marks a season honoring Lono. Harvest offerings, games and rest are features of Makahiki, one part of a larger living tradition.',6)
+
+reading.push(...["https://doc.wa.gov/sites/default/files/2025-02/handbook-of-religious-beliefs-and-practices.pdf#page=113","https://thelongship.net/faq/","https://thesatanictemple.com/blogs/the-satanic-temple-tenets/there-are-seven-fundamental-tenets","https://churchofsatan.com/","https://druidry.org/druid-way/teaching-and-practice/druid-festivals"])
+const pagan='Modern Paganism',satan='Nontheistic Satanism'
+function modern(kind,name,code,desc,ref){
+ profiles.push({name,kind,family:name,code:code+' - - - -',desc,ref})
+}
+modern(pagan,'Wicca','CDb BC BD BCd CD BC Bdc DC C D C Cd B D BDa Bd EC D Ec','This profile emphasizes ritual magic, seasonal festivals and the sacred in nature. Some Wiccans honor a Goddess and God. Others understand divinity differently or practice alone.',22)
+modern(pagan,'Modern Heathenry','BD B AD BCd Cd B C Db B D C BC Bd BD D B CD D C','A living revival drawing on Germanic and Norse sources. Offerings, reciprocal obligations and honoring ancestors matter to many practitioners. Communities differ in how closely they reconstruct older customs.',23)
+modern(pagan,'Modern Druidry','CEb Cbe DB BCd CD BC Dc DC C D C CD B AD BD Ad CE Dc Cd','This modern Pagan strand combines seasonal celebrations, poetry and care for the natural world. Contemporary Druidry includes a range of beliefs about deities.',26)
+modern(satan,'Humanistic Satanism · The Satanic Temple','AEb D Ec Be CD CbD DE D CD Cb CD CD A Ad AD BC E Bde D','Satan serves as a symbol of resistance to arbitrary authority. This profile draws on The Satanic Temple’s emphasis on compassion, bodily autonomy, justice and beliefs open to scientific evidence.',24)
+modern(satan,'LaVeyan Satanism · Church of Satan','E D E D D Cd E Dc Cd - D E Ab AD D Ad E - D','This atheistic tradition uses Satan as a symbol of individualism, pride and enjoyment of earthly life. Ritual can serve as an emotional outlet. Its emphasis on self-interest distinguishes it from The Satanic Temple.',25)
+const modernQuestions=[
+ ['Ritual today','Which modern use of ritual speaks to you?',
+ 'Working magic in a circle and marking the phases of the moon',
+ 'Reconstructing old forms of offering and toasting from surviving sources',
+ 'Celebrating the seasons through poetry and care for a local landscape',
+ 'Using a provocative symbol to stand up for personal liberty and justice',
+ 'Using theater and symbolism to express personal desires and release emotion'],
+ ['Independence','What would you want a challenge to religious authority to achieve?',
+ 'Protect bodily autonomy and make room for evidence and compassion',
+ 'Free me to pursue my own interests, pleasures and ambitions',
+ 'Give people room to revive or invent sacred practices',
+ 'Leave me free of religious affiliation altogether']
+]
+const modernFit={
+ 'Wicca':'Ac Ca','Modern Heathenry':'B C','Modern Druidry':'Ca Ca',
+ 'Humanistic Satanism · The Satanic Temple':'De A',
+ 'LaVeyan Satanism · Church of Satan':'Ed B','No religion':'- Da'
+}
+const focusedStart=questions.length+inquiry.length+common.length
+for(const p of profiles){
+ p.keys=(p.code+' '+(modernFit[p.name]||'- -')).split(' ')
+ if(p.keys.length===focusedStart+modernQuestions.length)p.keys.splice(focusedStart,0,...focus.map(()=>'-'))
+ if(p.name==='Unprogrammed Christian Quakers')p.keys.splice(0,12,...'BCd Aec B Ab Cd C Ad Bc C C Bcd CD'.split(' '))
+ if(p.name==='Classical Pentecostal Christianity')p.keys[0]='DAb'
+ if(p.name==='Baptist Christianity')p.keys[7]='Ab'
+}
+
 const rules=[
  ['Weekly rest','Set aside every seventh day as sacred and refrain from work.','Judaism','Exodus 20:8–11','https://www.sefaria.org/Exodus.20.8-11?lang=en','The Sabbath commandment also extends rest to others in the household. Christians share this text and interpret its observance in different ways.'],
  ['Fasting','For one month each year, go without food and drink from dawn to sunset, with exceptions such as illness or travel.','Islam','Qur’an 2:183–187','https://quran.com/2/183-187','The fast of Ramadan is a shared observance. The passage makes allowances for illness and travel.'],
  ['Love of enemies','Love your enemies and pray for people who persecute you.','Christianity','Matthew 5:44','https://bible.usccb.org/bible/matthew/5','In the Sermon on the Mount, Jesus asks his listeners to extend love even to people who mistreat them.'],
  ['Intoxicants','Commit to abstaining from intoxicants that can cloud your judgment.','Buddhism','The Five Precepts, precept 5','https://accesstoinsight.org/ptf/dhamma/sila/pancasila','This is a training commitment for lay practitioners. Interpretations and observance vary.']
 ]
+const connection=['Past and present','What kind of connection to the past interests you most?',
+ 'Understanding how people practiced in a particular historical period',
+ 'Reviving older customs in a new community',
+ 'Keeping a living tradition rooted in a people and place',
+ 'Taking part in a living faith that crosses cultural boundaries',
+ 'Building my own outlook without needing a religious lineage']
+for(const p of profiles){
+ const key=p.kind===historic?'A':p.kind===indigenous?'Ca':p.kind===pagan?'Be':p.kind===satan?'Ed':p.name==='No religion'?'E':p.name==='Shinto'?'Cd':p.name==='Judaism'?'CD':'Dc'
+ p.keys.splice(focusedStart,0,key)
+ if(p.name==='Shinto')p.keys.splice(focusedStart+3,2,'Abc','Ac')
+}
 const base=questions.length
-questions.push(...inquiry)
+questions.push(...inquiry,...common,connection,...focus,...modernQuestions)
 const ruleStart=questions.length
 for(const [topic] of rules)questions.push([topic,'How would this teaching make you feel?',
  'Inspired. I’d welcome it as a commitment',
@@ -126,6 +260,7 @@ for(const [topic] of rules)questions.push([topic,'How would this teaching make y
  'Troubled. I disagree with the teaching itself'])
 const total=questions.length
 $('#questionCount').textContent=total
+$('#profileCount').textContent=profiles.length
 function sources(){
  return '<details class="sources"><summary>Where the teachings come from</summary>'+rules.map(([topic,line,name,ref,url,note],i)=>{
  const v=answers[ruleStart+i]
@@ -140,30 +275,34 @@ function show(){
  if(step===total)results()
  else{
  const [topic,title,...opts]=questions[step]
- article.innerHTML=`<div class="row"><span class="meta">Question ${step+1} of ${total}</span><span class="topic">${topic}</span></div><div class="track">${questions.map((_,i)=>'<i class="'+(i<=step?'on':'')+'"></i>').join('')}</div><h1 tabindex="-1">${title}</h1>${step>=ruleStart?'<blockquote>'+rules[step-ruleStart][1]+'</blockquote>':'<p>Choose the one that feels closest to you.</p>'}${opts.map((opt,i)=>`<button class="choice" aria-pressed="${answers[step]===i}" onclick="pick(${i})">${step===0?`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="${['#cc632f','#297e76','#9561a0','#cd8722','#517dad'][i]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[i]}"/></svg>`:''}${opt}<span class="radio"></span></button>`).join('')}<nav>${step?'<button onclick="step--;show()">Back</button>':''}<button class="skip" onclick="answers[step]=null;step++;show()">Skip</button><button class="primary" ${answers[step]==null?'disabled':''} onclick="step++;show()">${step===total-1?'See results':'Next'}</button></nav>`
+ article.innerHTML=`<div class="row"><span class="meta">Question ${step+1} of ${total}</span><span class="topic">${topic}</span></div><div class="track">${questions.map((_,i)=>'<i class="'+(i<=step?'on':'')+'"></i>').join('')}</div><h1 tabindex="-1">${title}</h1>${step>=ruleStart?'<blockquote>'+rules[step-ruleStart][1]+'</blockquote>':step>focusedStart?'<p>Choose the closest fit, or skip if none appeals to you.</p>':'<p>Choose the one that feels closest to you.</p>'}${opts.map((opt,i)=>`<button class="choice" aria-pressed="${answers[step]===i}" onclick="pick(${i})">${step===0?`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="${['#cc632f','#297e76','#9561a0','#cd8722','#517dad'][i]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[i]}"/></svg>`:''}${opt}<span class="radio"></span></button>`).join('')}<nav>${step?'<button onclick="step--;show()">Back</button>':''}<button class="skip" onclick="answers[step]=null;step++;show()">Skip</button><button class="primary" ${answers[step]==null?'disabled':''} onclick="step++;show()">${step===total-1?'See results':'Next'}</button></nav>`
  }
  $('h1').focus({preventScroll:true});window.scrollTo(0,0)
 }
 function pick(i){answers[step]=i;document.querySelectorAll('.choice').forEach((el,j)=>el.setAttribute('aria-pressed',j===i));$('nav .primary').disabled=false}
 function rank(){
- return paths.map(([name,code,desc])=>{
- const keys=(code+' '+inquiryFit[name]).split(' '),groups=[[],[],[]]
+ return profiles.map(({name,keys,desc,kind,family,ref})=>{
+ const groups=[[],[],[]]
  answers.forEach((v,j)=>{
  if(v==null)return
  const k='ABCDE'[v],rule=rules[j-ruleStart]
- if(rule && rule[2]!==name)return
+ if(rule && rule[2]!==family)return
  const key=rule?'Ab':keys[j]
+ if(key==='-')return
  const points=key.includes(k)?2:key.includes(k.toLowerCase())?1:0
  groups[points].push((j>=base?questions[j][0]+' — ':'')+questions[j][v+2])
  })
  const earned=groups[2].length*2+groups[1].length,max=groups.flat().length*2
- return {name,desc,groups,earned,max,score:max?earned/max:-1}
+ return {name,desc,kind,ref,groups,earned,max,score:max?earned/max:-1}
  }).sort((a,b)=>b.score-a.score)
 }
+function filterResults(value){
+ for(const el of document.querySelectorAll('details[data-kind]')) el.hidden=value!=='All' && el.dataset.kind!==value
+}
 function results(){
- const comparable=answers.slice(0,ruleStart).some(v=>v!=null)
- const count=answers.filter(v=>v!=null).length,sorted=rank(),top=sorted.filter(x=>x.score===sorted[0].score)
- article.innerHTML=`<div class="meta">${count} of ${total} answered</div><h1 tabindex="-1" style="margin-top:14px">${!comparable?(count?'Your reactions':'No answers yet'):top.length>1?top.length+' paths tied for first':sorted[0].name}</h1><p>${!comparable?'Answer at least one of the first 16 questions to compare all 12 paths.':(count<5?'With so few answers, this ranking is tentative. ':'')+(top.length===1?'Your closest match. ':'')+'Open a result to see your points. Each teaching affects only the profile listed under its source. Scores reflect the share of available points earned.'}</p>${sources()}${!comparable?'':sorted.map(({name,score,desc,groups,earned,max},i)=>{let pct=Math.round(score*100);return `<details ${!i&&top.length===1?'open':''}><summary><span>${pct}%</span>${sorted.findIndex(x=>x.score===score)+1}. ${name}<div class="bar"><i style="width:${pct}%"></i></div></summary><p><b>${earned} / ${max} points.</b> ${desc}</p>${[2,1,0].map(g=>groups[g].length?`<small><b>${['Less aligned','Partial fit','Close fit'][g]}</b> · ${groups[g].join(' · ')}</small>`:'').join('')}</details>`}).join('')}<nav><button onclick="step=0;show()">Review answers</button><button class="primary" onclick="answers=[];step=0;show()">Start over</button></nav>`
+ const comparable=answers.some(v=>v!=null)
+ const count=answers.filter(v=>v!=null).length,sorted=rank(),top=sorted.filter(x=>x.score===sorted[0].score && x.max)
+ article.innerHTML=`<div class="meta">${count} of ${total} answered</div><h1 tabindex="-1" style="margin-top:14px">${!comparable?'No answers yet':!answers.slice(0,focusedStart+1).some(v=>v!=null)?'Your reactions':top.length>1?top.length+' paths tied for first':sorted[0].name}</h1><p>${!comparable?'Answer some general questions to compare traditions.':(count<5?'With so few answers, this ranking is tentative. ':'')+'Percentages show the share of points earned on relevant answers. Ranks stay the same when filtered. Open a row to see which ones counted. Historical matches describe past practices. Cultural affinities don’t imply membership or permission to perform a ceremony.'}</p>${sources()}${comparable?`<label class="filter">Show results<select onchange="filterResults(this.value)"><option value="All">All ${profiles.length} profiles</option>${[...new Set(profiles.map(p=>p.kind))].map(kind=>'<option>'+kind+'</option>').join('')}</select></label>`:''}${!comparable?'':sorted.map(({name,score,desc,groups,earned,max,kind,ref},i)=>{if(!max)return `<details data-kind="${kind}"><summary>${name} · Unscored</summary><p>${desc} No relevant answers yet.</p></details>`;let pct=Math.round(score*100);return `<details data-kind="${kind}" ${!i&&top.length===1?'open':''}><summary><span>${pct}%</span>${sorted.findIndex(x=>x.score===score)+1}. ${name}<small class="context">${kind} · ${max/2} scored ${max===2?"answer":"answers"}</small><div class="bar"><i style="width:${pct}%"></i></div></summary><p><b>${earned} / ${max} points.</b> ${desc} ${ref==null?"":`<a href="${reading[ref]}" target="_blank" rel="noopener noreferrer">Further reading</a>`}</p>${[2,1,0].map(g=>groups[g].length?`<small><b>${['Less aligned','Partial fit','Close fit'][g]}</b> · ${groups[g].join(' · ')}</small>`:'').join('')}</details>`}).join('')}<nav><button onclick="step=0;show()">Review answers</button><button class="primary" onclick="answers=[];step=0;show()">Start over</button></nav>`
 }
 show()
 </script></html>
