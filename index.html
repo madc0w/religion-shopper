@@ -15,7 +15,7 @@ details a{color:#17665d}.context{font-weight:normal;color:#596965}summary span{m
 <header><div class="brand"><svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path fill="#e76b42" d="M11 26a11 11 0 0 1 22 0"/><path stroke="#e76b42" stroke-linecap="round" stroke-width="2.5" d="M22 3v7M11 6l3 6M3 14l5 4M1 23l5 1M33 6l-3 6M41 14l-5 4M43 23l-5 1"/><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 29h38M10 34h24M18 39h8"/></svg>Religion Shopper</div><button onclick="info.showModal()"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="9"/><path d="M7.5 8a2.5 2.5 0 1 1 4 2Q10 11 10 12.5M10 14v1.6"/></svg>How it works</button></header>
 <main><aside aria-hidden="true"></aside><article></article></main>
 <footer><svg width="15" height="16" viewBox="0 0 16 17" stroke="currentColor" fill="none" stroke-width="1.4"><rect x="2" y="7" width="12" height="9" rx="2"/><path d="M5 7V4a3 3 0 0 1 6 0v3M8 10v3"/></svg>Your answers stay in this browser.</footer>
-<dialog id="info"><h2>How it works</h2><p>Choose what appeals to you in <span id="questionCount"></span> questions. Skip anything you feel unsure about. You can go back and change your answers.</p><p>At the end, you’ll see <span id="profileCount"></span> possibilities ranked by how well they fit your preferences. The last four scenarios explore the ideas behind specific teachings. The results show the original practices and their sources. Some questions distinguish closely related traditions. Only relevant answers count toward each score. A social question can be left unscored for a tradition if practices vary widely or the scenario has no clear historical parallel. The four teachings apply to the families named in the results. Questions about reason and uncertainty compare ways of forming beliefs. They do not measure anyone’s intelligence or honesty. A close match earns two points, a partial match earns one, and a mismatch earns zero. Skips don’t count.</p><p>These are broad, hand-written profiles. Beliefs and practices vary even within a single community. Treat the results as ideas to explore.</p><p>The quiz keeps answers in memory only. Reloading clears them.</p><button class="primary" onclick="info.close()">Got it</button></dialog>
+<dialog id="info"><h2>How it works</h2><p>Choose what appeals to you in <span id="questionCount"></span> questions. Skip anything you feel unsure about. You can go back and change your answers.</p><p>At the end, you’ll see <span id="profileCount"></span> possibilities ranked by how well they fit your preferences. The last four scenarios explore the ideas behind specific teachings. The results show the original practices and their sources. Some questions distinguish closely related traditions. Every answered question has the same maximum for every profile. Where no position is mapped, the score gets one neutral point. This pulls profiles with limited coverage toward 50%. Profiles without any direct answers stay unranked. The four teachings score directly for their named families and count as neutral elsewhere. Questions about reason and uncertainty compare ways of forming beliefs. They do not measure anyone’s intelligence or honesty. A close match earns two points, a partial match earns one, and a mismatch earns zero. Skips don’t count. Scores within three percentage points of the leader share first place. Confidence reflects answer coverage, the gap and whether removing any one answer changes the winner. Close branches may offer two optional follow-ups. Reviewing the original quiz resets those follow-ups.</p><p>These are broad, hand-written profiles. Beliefs and practices vary even within a single community. Treat the results as ideas to explore.</p><p>The quiz keeps answers in memory only. Reloading clears them.</p><button class="primary" onclick="info.close()">Got it</button></dialog>
 <script>
 const $=s=>document.querySelector(s)
 let seed=23
@@ -94,14 +94,14 @@ const profiles=[
   ["Rastafari (Rastafarianism)","Rastafari","Living traditions","BCd CDb BDa Ac BCd CbD Ad - - - CDa CD - CA ABd Ae - BC - Cd - - - - - -","Rastafari emerged in Jamaica in the 1930s. This profile connects devotion to Jah with African identity, resistance to oppression and communal discussions known as reasoning. Views on the divinity of Ethiopia’s Haile Selassie vary among Rastafari communities.",reading.length-1],
   ["Unitarian Universalism","Unitarian Universalism","Living traditions","ABd ABEc BAce Eadc ADb ABD ABDc BCDa D A Cb CE CB BD AE EA A D Dc Dc - - - - - -","Congregational life, freedom of belief and social justice feature here. Members may hold religious, humanist or other perspectives.",null],
   ["No religion","No religion","Unaffiliated","ABcd ABEc Eac EDabc ABDc ABDc ADcb ABCD DEac - BCd Ec CD ED E AE AD E - E - - - - - Da","No religious affiliation leaves beliefs about gods open. You can still pursue spiritual practices, ethical commitments and community independently.",null],
-  ["Roman Catholicism","Christianity","Christianity","CEbd BDa ADbc A Cbd BCa BCa CB A B Ac Ab A A BC D C A BCD Dc A - - - - -","Mass centers on the Eucharist. Bishops teach in communion with the pope, who holds a distinctive office of unity and authority.",8],
-  ["Eastern Orthodox Christianity","Christianity","Christianity","CDbe CDb ADbc A Cbd BCa BCa CB A B Ac Ad A AC CD D C A BC Dc B - - - - -","Icons, chant and the Divine Liturgy shape worship. Self-governing churches share a sacramental life through bishops and councils.",19],
-  ["Baptist Christianity","Christianity","Christianity","CEb BDa ADbc A Cbd BCa BCa CB A C Ac Cb Ac B B AE B Ab AC Dc C - - - - -","Baptist congregations differ on women in ministry and same-sex marriage. This profile emphasizes a personal profession of faith before baptism, biblical preaching and the local congregation’s authority.",10],
+  ["Roman Catholicism","Christianity","Christianity","CEbd BDa ADbc A Cbd BCa BCa CB A B Ac Ab A A BC De C A BCD Dc A - - - - -","Mass centers on the Eucharist. Bishops teach in communion with the pope, who holds a distinctive office of unity and authority.",8],
+  ["Eastern Orthodox Christianity","Christianity","Christianity","CDbe CDb ADbc A Cbd BCa BCa CB A B Ac ADb A AC CD D C A BC Dc B - - - - -","Icons, chant and the Divine Liturgy shape worship. Self-governing churches share a sacramental life through bishops and councils.",19],
+  ["Baptist Christianity","Christianity","Christianity","CEb BDa ADbc A Cbd BCa BCa CB A Cab Ac Cb Ac B B AE Bac Ab AC Dc C - - - - -","Baptist congregations differ on women in ministry and same-sex marriage. This profile emphasizes a personal profession of faith before baptism, biblical preaching and the local congregation’s authority.",10],
   ["Classical Pentecostal Christianity","Christianity","Christianity","CEbd CDb DAb A Cbd BCa BCa CB A A Ac Ca A BA B AE C A AC Dc Dc - - - - -","Expectant prayer and gifts of the Holy Spirit, including tongues and prophecy, are central here. This example draws on the Assemblies of God.",11],
-  ["Unprogrammed Christian Quakers","Christianity","Christianity","ABd BCae BCd Aec Cbd BCa BCa CB Ad AD C Ce C BE Ae AE A B DC Dc E - - - - -","Friends wait together in silence. Anyone who feels led may offer spoken ministry. The social questions reflect the example of Quakers in Britain. Other Friends may differ.",12],
-  ["Sunni Islam · Hanafi school","Islam","Islam","CEbd BDa ADb A Cbd BCa BCa CB A - Ac B A A AC D - A Ac Dc - Ab - - - -","This Sunni legal school has a rich tradition of analogy and juristic preference, allowing a stronger consideration to outweigh a general analogy. Other schools also use reasoning.",13],
-  ["Sunni Islam · Maliki school","Islam","Islam","CEbd BDa ADb A Cbd BCa BCa CB A - Ac Bd A A BC D - A Ac Dc - Ba - - - -","The inherited practice of Medina holds special weight in this Sunni school of law. Hanafi and Maliki are legal schools within the same larger tradition.",17],
-  ["Twelver Shi’a Islam","Islam","Islam","CEbd BDa ADb A Cbd BCa BCa CB A - Ac Ba A A C D - A Ac Dc - Cab - - - -","Twelvers recognize twelve Imams. In the mainstream Usuli tradition, believers seek legal guidance from qualified scholars during the last Imam’s occultation.",14],
+  ["Unprogrammed Christian Quakers","Christianity","Christianity","ABd BCae BCd Aec BCda BCa ADbc CB Ad AD C Ce C DEb Ae AE A B DC Dc E - - - - -","Friends wait together in silence. Anyone who feels led may offer spoken ministry. The social questions reflect the example of Quakers in Britain. Other Friends may differ.",12],
+  ["Sunni Islam · Hanafi school","Islam","Islam","CEbd BDa ADb A Cbd BCa BCa CB A Bc Ac B A A ACb D C A Ac Dc - Ab - - - -","This example uses traditional views on leading mixed worship and religious marriage. This Sunni legal school has a rich tradition of analogy and juristic preference, allowing a stronger consideration to outweigh a general analogy. Other schools also use reasoning.",13],
+  ["Sunni Islam · Maliki school","Islam","Islam","CEbd BDa ADb A Cbd BCa BCa CB A Bc Ac Bd A A CDb D C A Ac Dc - Ba - - - -","This example uses traditional views on leading mixed worship and religious marriage. The inherited practice of Medina holds special weight in this Sunni school of law. Hanafi and Maliki are legal schools within the same larger tradition.",17],
+  ["Twelver Shi’a Islam","Islam","Islam","CEbd BDa ADb A Cbd BCa BCa CB A Bc Ac Ba A A CD D C A Ac Dc - Cab - - - -","This example uses traditional views on leading mixed worship and religious marriage. Twelvers recognize twelve Imams. In the mainstream Usuli tradition, believers seek legal guidance from qualified scholars during the last Imam’s occultation.",14],
   ["Nizari Ismaili Islam","Islam","Islam","BCde ABcd ADb A Cbd BCa BCa CB A - Ac A A A D D - A Ac Dc - D - - - -","A living hereditary Imam guides the community and interprets the faith in contemporary circumstances. Other Ismaili communities have different arrangements.",16],
   ["Old Norse religion","Old Norse religion","Historical","- - BDa B - - - - Cda - - Dc - C - A - C - A - - A D - -","Viking Age Scandinavia. A chieftain’s hall could host blót, with offerings, feasting and ritual toasts. Local customs varied. This describes historical practice, distinct from contemporary Heathen movements.",0],
   ["Mexica (Aztec) state religion","Mexica (Aztec) state religion","Historical","- - BD B - - - - - - - AD - AC - - - C - A - - B A - -","At Tenochtitlan, the Great Temple honored the rain deity Tlaloc and the patron deity Huitzilopochtli. State rites included human sacrifice. The score reflects preferences about ceremony, never approval of violence.",1],
@@ -138,6 +138,7 @@ let answers=[],step=0
 const article=$('article')
 function show(){
  $('main').className=step===total?'results':''
+ if(step<total)clearExtra()
  if(step===total)results()
  else{
  const [topic,title,...opts]=questions[step]
@@ -146,20 +147,62 @@ function show(){
  $('h1').focus({preventScroll:true});window.scrollTo(0,0)
 }
 function pick(i){answers[step]=i;document.querySelectorAll('.choice').forEach((el,j)=>el.setAttribute('aria-pressed',j===i));$('nav .primary').disabled=false}
-function rank(){
+
+// Optional comparisons use the same point scale as the main quiz.
+const followups=[
+ {family:'Christianity',topics:[
+ ['Worship','Which moment would matter most to you at a gathering?',
+ 'Receiving a sacrament shared across a worldwide church',
+ 'Joining a sung liturgy handed down through generations',
+ 'Hearing a passage explained and deciding how to live it out',
+ 'Witnessing an unexpected spiritual gift, such as healing',
+ 'Waiting in silence until someone feels moved to speak'],
+ ['Commitment','What would mark a turning point in your spiritual life?',
+ 'Confirming my place in a church united around a central teaching office',
+ 'Growing into a sacred way of life through a local church and its ancient rites',
+ 'Choosing baptism after a personal declaration of faith',
+ 'Experiencing a distinct outpouring of the Spirit',
+ 'Recognizing an inward call that others help me discern']
+ ],keys:{'Roman Catholicism':['Abc','Ab'],'Eastern Orthodox Christianity':['Bac','Ba'],'Baptist Christianity':['C','C'],'Classical Pentecostal Christianity':['Dc','Dc'],'Unprogrammed Christian Quakers':['E','E']}},
+ {family:'Islam',topics:[
+ ['Precedent','An old rule seems unfair in an unusual case. Which precedent would you seek out?',
+ 'An exception that better serves the purpose of the rule',
+ 'The established custom of the earliest community in its home city',
+ 'A ruling from a scholar trained in the teachings of a historical line of guides',
+ 'A current interpretation from the living head of my community'],
+ ['Continuity','What would best preserve a tradition as society changes?',
+ 'A school of jurists testing principles against hypothetical cases',
+ 'Keeping a record of how the first generations actually lived',
+ 'Following a qualified scholar while awaiting the return of a spiritual leader',
+ 'Turning to a present-day spiritual successor for guidance']
+ ],keys:{'Sunni Islam · Hanafi school':['Ab','Ab'],'Sunni Islam · Maliki school':['Ba','Ba'],'Twelver Shi’a Islam':['Ca','C'],'Nizari Ismaili Islam':['D','D']}}
+]
+let comparison=null, extraAnswers=[null,null], editing=false
+function clearExtra(){comparison=null;extraAnswers=[null,null];editing=false}
+function refine(index){comparison=followups[index];editing=true;show()}
+function selectExtra(i,v){extraAnswers[i]=v;results();document.querySelector('#extra'+i+' button[aria-pressed=true]')?.focus({preventScroll:true})}
+function compareForm(){
+ article.innerHTML=`<div class="meta">Optional comparison</div><h1 tabindex="-1">A closer look</h1><p>Choose either or both. Select an answer again to clear it.</p>${comparison.topics.map(([label,title,...opts],i)=>`<section id="extra${i}"><h2>${title}</h2>${opts.map((a,v)=>`<button class="choice" aria-pressed="${extraAnswers[i]===v}" onclick="selectExtra(${i},extraAnswers[${i}]===${v}?null:${v})">${a}<span class="radio"></span></button>`).join('')}</section>`).join('')}<nav><button onclick="clearExtra();show()">Use original answers</button><button class="primary" onclick="editing=false;show()">See results</button></nav>`
+}
+function rank(omit=-1){
+ const inputs=answers.slice()
+ inputs.length=total
+ inputs.push(...extraAnswers)
+ const count=inputs.filter((v,j)=>v!=null&&j!==omit).length
  return profiles.map(({name,keys,desc,kind,family,ref})=>{
  const groups=[[],[],[]]
- answers.forEach((v,j)=>{
- if(v==null)return
+ inputs.forEach((v,j)=>{
+ if(v==null||j===omit)return
  const k='ABCDE'[v],rule=rules[j-ruleStart]
  if(rule && rule[2]!==family)return
- const key=rule?'Ab':keys[j]
+ const key=j>=total?(comparison?.keys[name]?.[j-total]||'-'):rule?'Ab':keys[j]
  if(key==='-')return
  const points=key.includes(k)?2:key.includes(k.toLowerCase())?1:0
- groups[points].push(questions[j][0]+' — '+questions[j][v+2])
+ const question=j>=total?comparison.topics[j-total]:questions[j]
+ groups[points].push(question[0]+' — '+question[v+2])
  })
- const earned=groups[2].length*2+groups[1].length,max=groups.flat().length*2
- return {name,desc,kind,ref,groups,earned,max,score:max?earned/max:-1}
+ const direct=groups.flat().length, neutral=count-direct, earned=groups[2].length*2+groups[1].length+neutral,max=direct?count*2:0
+ return {name,desc,kind,ref,groups,direct,neutral,earned,max,score:max?earned/max:-1}
  }).sort((a,b)=>b.score-a.score)
 }
 function filterResults(value){
@@ -173,9 +216,21 @@ function outlook(){
  return parts.length?'<p class="outlook">You '+parts.join(' and ')+'.</p>':''
 }
 function results(){
+ if(editing)return compareForm()
  const comparable=answers.some(v=>v!=null)
- const count=answers.filter(v=>v!=null).length,sorted=rank(),top=sorted.filter(x=>x.score===sorted[0].score && x.max)
- article.innerHTML=`<div class="meta">${count} of ${total} answered</div><h1 tabindex="-1" style="margin-top:14px">${!comparable?'No answers yet':!answers.slice(0,focusedStart+1).some(v=>v!=null)?'Your reactions':top.length>1?top.length+' paths tied for first':sorted[0].name}</h1>${outlook()}<p>${!comparable?'Answer some general questions to compare traditions.':(count<5?'With so few answers, this ranking is tentative. ':'')+'Percentages show the share of points earned on relevant answers. Ranks stay the same when filtered. Open a row to see which ones counted. Social questions reflect selected community practices. Views can differ within a tradition. Historical matches describe past practices. Cultural affinities don’t imply membership or permission to perform a ceremony.'}</p>${sources()}${comparable?`<label class="filter">Show results<select onchange="filterResults(this.value)"><option value="All">All ${profiles.length} profiles</option>${[...new Set(profiles.map(p=>p.kind))].map(kind=>'<option>'+kind+'</option>').join('')}</select></label>`:''}${!comparable?'':sorted.map(({name,score,desc,groups,earned,max,kind,ref},i)=>{if(!max)return `<details data-kind="${kind}"><summary>${name} · Unscored</summary><p>${desc} No relevant answers yet.</p></details>`;let pct=Math.round(score*100);return `<details data-kind="${kind}" ${!i&&top.length===1?'open':''}><summary><span>${pct}%</span>${sorted.findIndex(x=>x.score===score)+1}. ${name}<small class="context">${kind} · ${max/2} scored ${max===2?"answer":"answers"}</small><div class="bar"><i style="width:${pct}%"></i></div></summary><p><b>${earned} / ${max} points.</b> ${desc} ${ref==null?"":`<a href="${reading[ref]}" target="_blank" rel="noopener noreferrer">Further reading</a>`}</p>${[2,1,0].map(g=>groups[g].length?`<small><b>${['Less aligned','Partial fit','Close fit'][g]}</b> · ${groups[g].join(' · ')}</small>`:'').join('')}</details>`}).join('')}<nav><button onclick="step=0;show()">Review answers</button><button class="primary" onclick="answers=[];step=0;show()">Start over</button></nav>`
+ const count=answers.filter(v=>v!=null).length,sorted=rank(),top=sorted.filter(x=>x.max && sorted[0].score-x.score<=0.030000001)
+ const lead=sorted[0],limited=count<8||lead.direct<8
+ const fragile=top.length===1 && [...Array.from({length:total},(_,i)=>answers[i]),...extraAnswers].some((v,j)=>{
+ if(v==null)return false
+ const [first,second]=rank(j)
+ return first.name!==lead.name||first.score===second.score
+ })
+ const verdict=limited?'Too few answers for a confident match':top.length>1?'Effective tie':fragile?'Tentative lead':lead.score-sorted[1].score>=0.08 && lead.direct>=12?'Clear lead':'Moderate lead'
+ const headline=!comparable?'No answers yet':limited?'Early results':top.length>1?top.length+' close matches':lead.name
+ const option=followups.findIndex(f=>f===comparison||(!comparison&&count>=8&&sorted.some(p=>p.kind===f.family&&lead.score-p.score<=.03)&&sorted.filter(p=>p.kind===f.family&&lead.score-p.score<=.08).length>=2))
+ const panel=comparable?`<section class="outlook"><b>${verdict}</b><p>${top.length>1?'These profiles fall within 3 percentage points of the top score.':fragile?'Leaving out one answer could change the winner.':limited?'Answer more questions to help separate the matches.':'The same profile leads when any single answer is left out.'}</p>${top.length>1&&top.length<=6?top.map(p=>p.name).join(' · '):''}${option<0?'':`<button onclick="refine(${option})">${comparison?'Review follow-ups':'Refine with two optional questions'}</button>`}</section>`:''
+ 
+ article.innerHTML=`<div class="meta">${count} of ${total} answered${comparison?` · ${extraAnswers.filter(v=>v!=null).length} follow-ups`:""}</div><h1 tabindex="-1" style="margin-top:14px">${headline}</h1>${outlook()}${panel}<p>${!comparable?'Answer some general questions to compare traditions.':(count<5?'With so few answers, this ranking is tentative. ':'')+'Scores use the same total for every profile. A question with no clear match to a tradition adds one neutral point. Percentages show fit, not probability. Ranks stay the same when filtered. Open a row to see which ones counted. Social questions reflect selected community practices. Views can differ within a tradition. Historical matches describe past practices. Cultural affinities don’t imply membership or permission to perform a ceremony.'}</p>${sources()}${comparable?`<label class="filter">Show results<select onchange="filterResults(this.value)"><option value="All">All ${profiles.length} profiles</option>${[...new Set(profiles.map(p=>p.kind))].map(kind=>'<option>'+kind+'</option>').join('')}</select></label>`:''}${!comparable?'':sorted.map(({name,score,desc,groups,earned,max,kind,ref,direct,neutral},i)=>{if(!max)return `<details data-kind="${kind}"><summary>${name} · Unscored</summary><p>${desc} No relevant answers yet.</p></details>`;let pct=(score*100).toFixed(1);return `<details data-kind="${kind}" ${!i&&top.length===1?'open':''}><summary><span>${pct}%</span>${i<top.length?1:sorted.findIndex(x=>x.score===score)+1}. ${name}<small class="context">${kind} · ${direct} direct · ${neutral} neutral</small><div class="bar"><i style="width:${pct}%"></i></div></summary><p><b>${earned} / ${max} points.</b> ${neutral} from neutral answers. ${desc} ${ref==null?"":`<a href="${reading[ref]}" target="_blank" rel="noopener noreferrer">Further reading</a>`}</p>${[2,1,0].map(g=>groups[g].length?`<small><b>${['Less aligned','Partial fit','Close fit'][g]}</b> · ${groups[g].join(' · ')}</small>`:'').join('')}</details>`}).join('')}<nav><button onclick="step=0;show()">Review answers</button><button class="primary" onclick="answers=[];step=0;show()">Start over</button></nav>`
 }
 show()
 </script></html>
