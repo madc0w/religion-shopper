@@ -13,6 +13,46 @@ details a{color:#17665d}.context{font-weight:normal;color:#596965}summary span{m
 .outlook{padding:14px 18px;background:#eef5ef;color:#194e48;border-radius:12px;font-size:17px}
 header{direction:ltr;gap:18px;flex-wrap:wrap}.brand{margin-right:auto}#language{font:600 15px Arial,sans-serif;cursor:pointer;background:#fffefa;color:#163f3c;border:1px solid #becdc3;border-radius:22px;padding:9px 12px;max-width:100%}#language:focus-visible{outline:3px solid #de843e}article{min-width:0;overflow-wrap:anywhere;hyphens:auto}nav{flex-wrap:wrap}.row{flex-wrap:wrap;row-gap:5px}.choice{line-height:1.4}.primary{max-width:100%}summary span{direction:ltr;unicode-bidi:isolate}html[dir=rtl] summary span{float:left}html[dir=rtl] :is(h1,h2,.meta,.brand),html:is([lang=ja],[lang=zh-Hans]) :is(h1,h2,.meta){letter-spacing:normal}html[dir=rtl] :is(h1,h2,p,button,.choice,summary){line-height:1.55}html[dir=rtl] :is(h1,h2){font-family:Arial,sans-serif}html[dir=rtl] #helpText{direction:rtl}html[dir=rtl] .brand{letter-spacing:-1px}footer{padding:0 12px;text-align:center}#info h2{flex:1}
 @media(max-width:680px){header{display:grid;grid-template-columns:1fr auto;gap:2px 6px}header button{grid-row:2;grid-column:1/3;justify-self:end;padding:6px 0}#language{grid-area:1/2;font-size:14px;padding:7px}.brand{white-space:nowrap}nav .primary{padding:13px 15px;min-width:0}.skip{padding:8px 4px}}@media(max-width:359px){.brand{font-size:17px}.brand svg{width:24px}#language{max-width:94px}}
+
+main.results{max-width:1020px}
+.results article{padding-inline:clamp(18px,4vw,48px)}
+.profile{padding:0}
+.profile>summary{padding:18px 2px;font-size:1.07rem}
+.profile[open]>summary{color:#17665d}
+.profile[open]{padding-bottom:18px}
+.profile .context{font-size:.875rem}
+.profile .scoreline{margin:18px 0 6px}
+.profile .score-note{font-size:.92rem;margin:6px 0 18px}
+.breakdown{border-spacing:0;border-collapse:separate;width:100%;table-layout:fixed;text-align:start;line-height:1.48;border:1px solid #dfe5dd;border-radius:12px;overflow:hidden}
+.breakdown caption,.mobile-label{display:none}
+.breakdown caption{display:table-caption;position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.breakdown th,.breakdown td{padding:14px 12px;text-align:start;vertical-align:top}
+.breakdown thead,.breakdown tfoot{background:#e8f2ed;color:#174e45}
+.breakdown thead th{font-size:.92rem}
+.breakdown thead th:nth-child(1){width:35%}
+.breakdown thead th:nth-child(2){width:34%}
+.breakdown thead th:nth-child(3){width:20%}
+.breakdown tbody th{font-weight:500}
+.breakdown tbody :is(th,td){border-top:1px solid #e3e7df}
+.breakdown tbody tr:nth-child(even){background:#f8f9f5}
+.breakdown th small{font-size:.82rem;font-weight:bold;color:#356c64;margin:0 0 4px}
+.breakdown .points,.breakdown tfoot td,.breakdown thead th:last-child{font-variant-numeric:tabular-nums;font-weight:bold;text-align:end}
+.grade{font-size:.86rem;display:inline-block;padding:4px 9px;border-radius:8px;line-height:1.3}
+.g2{background:#dcefe4;color:#16543d}.g1{background:#fff0d4;color:#76500e}.g0{background:#fae5dc;color:#893c28}.gn{background:#e8ecec;color:#425355}
+.alternatives{border:0;padding:0;margin-top:8px;font-size:.88rem;color:#21675c}
+.alternatives ul{margin:6px 0;padding-inline-start:18px}
+.alternatives li+li{margin-top:5px}
+.collapse{margin:10px auto 0;color:#17665d}
+@media(max-width:760px){
+ .breakdown,.breakdown tbody,.breakdown tfoot{display:block}
+ .breakdown thead{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden}
+ .breakdown tr{display:grid;grid-template-columns:1fr auto;align-items:center;padding:16px;gap:12px}
+ .breakdown tbody tr+tr{border-top:1px solid #dfe5dd}
+ .breakdown tbody :is(th,td),.breakdown tfoot :is(th,td){border:none;padding:0;min-width:0}
+ .breakdown tbody th,.breakdown tbody td:nth-child(2){grid-column:1/-1}
+ .mobile-label{display:block;font-size:.82rem;color:#356c64;margin-bottom:3px}
+ .breakdown .points{font-size:.93rem}
+}
 </style>
 <header><div class="brand"><svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path fill="#e76b42" d="M11 26a11 11 0 0 1 22 0"/><path stroke="#e76b42" stroke-linecap="round" stroke-width="2.5" d="M22 3v7M11 6l3 6M3 14l5 4M1 23l5 1M33 6l-3 6M41 14l-5 4M43 23l-5 1"/><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 29h38M10 34h24M18 39h8"/></svg>Religion Shopper</div><button onclick="info.showModal()"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="9"/><path d="M7.5 8a2.5 2.5 0 1 1 4 2Q10 11 10 12.5M10 14v1.6"/></svg><span id="helpText"></span></button><select id="language" dir="ltr" aria-label="Language"><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="de" value="de">Deutsch</option><option lang="es" value="es">Español</option><option lang="ar" dir="rtl" value="ar">العربية</option><option lang="he" dir="rtl" value="he">עברית</option><option lang="zh" value="zh">中文</option><option lang="ja" value="ja">日本語</option></select></header>
 <main><aside aria-hidden="true"></aside><article></article></main>
@@ -771,11 +811,18 @@ function preferredLanguage(){
 }
 function changeLanguage(code){
  const filter=$('.filter select')?.value
- const expanded=Array.from(article.querySelectorAll('details'),d=>d.open)
+ const expanded=Array.from(article.querySelectorAll('article > details'),d=>d.open)
+ const nested=Array.from(article.querySelectorAll('.profile'),p=>Array.from(p.querySelectorAll('.alternatives'),d=>d.open))
  const y=window.scrollY
  localize(code)
  show()
- article.querySelectorAll('details').forEach((el,i)=>el.open=!!expanded[i])
+ article.querySelectorAll('article > details').forEach((el,i)=>{
+  el.open=!!expanded[i]
+  if(el.open&&el.classList.contains('profile')){
+   fillProfile(el)
+   el.querySelectorAll('.alternatives').forEach((d,j)=>d.open=!!nested[Number(el.dataset.index)]?.[j])
+  }
+ })
  if(filter&&$('.filter select')){$('.filter select').value=filter;filterResults(filter)}
  window.scrollTo(0,y)
  $('#language').focus({preventScroll:true})
@@ -792,25 +839,71 @@ function compareForm(){
  article.innerHTML=`<div class="meta">${ui[1][3]}</div><h1 tabindex="-1">${ui[1][4]}</h1><p>${ui[1][5]}</p>${comparison.topics.map(([label,title,...opts],i)=>`<section id="extra${i}"><h2>${title}</h2>${opts.map((a,v)=>`<button class="choice" aria-pressed="${extraAnswers[i]===v}" onclick="selectExtra(${i},extraAnswers[${i}]===${v}?null:${v})">${a}<span class="radio"></span></button>`).join('')}</section>`).join('')}<nav><button onclick="clearExtra();show()">${ui[1][6]}</button><button class="primary" onclick="editing=false;show()">${ui[0][11]}</button></nav>`
 }
 function rank(omit=-1){
- const inputs=answers.slice()
+ const inputs=answers.slice(0,total)
  inputs.length=total
  inputs.push(...extraAnswers)
- const count=inputs.filter((v,j)=>v!=null&&j!==omit).length
- return profiles.map(({name,keys,desc,kind,family,ref})=>{
- const groups=[[],[],[]]
- inputs.forEach((v,j)=>{
- if(v==null||j===omit)return
- const k='ABCDE'[v],rule=rules[j-ruleStart]
- if(rule && rule[2]!==family)return
- const key=j>=total?(comparison?.keys[name]?.[j-total]||'-'):rule?'Ab':keys[j]
- if(key==='-')return
- const points=key.includes(k)?2:key.includes(k.toLowerCase())?1:0
- const question=j>=total?comparison.topics[j-total]:questions[j]
- groups[points].push(question[0]+' — '+question[v+2])
- })
- const direct=groups.flat().length, neutral=count-direct, earned=groups[2].length*2+groups[1].length+neutral,max=direct?count*2:0
- return {name,desc,kind,ref,groups,direct,neutral,earned,max,score:max?earned/max:-1}
+ return profiles.map(({name,keys,kind,family,ref})=>{
+  const rows=[]
+  let direct=0, earned=0
+  inputs.forEach((v,j)=>{
+   if(v==null||j===omit)return
+   const rule=rules[j-ruleStart]
+   const key=j>=total?(comparison?.keys[name]?.[j-total]||'-'):
+    rule?(rule[2]===family?'Ab':'-'):keys[j]
+   const letter='ABCDE'[v]
+   const points=key==='-'?1:key.includes(letter)?2:key.includes(letter.toLowerCase())?1:0
+   if(key!=='-')direct++
+   earned+=points
+   if(omit<0)rows.push({j,v,key,points})
+  })
+  const count=inputs.reduce((n,v,i)=>n+Number(i!==omit&&v!=null),0)
+  const max=direct?count*2:0
+  return {name,kind,ref,rows,direct,neutral:count-direct,earned,max,score:max?earned/max:-1}
  }).sort((a,b)=>b.score-a.score)
+}
+const tableCopy={
+ en:['Your answer','Match','Total','Closest answers','Neutral means this profile has no specific position in the quiz. It adds one point, just like a partial match.','No points are counted until an answer applies directly.','Close details'],
+ fr:['Votre réponse','Affinité','Total','Réponses les plus proches','Une réponse neutre signifie que le quiz ne précise pas de position pour ce profil. Elle vaut un point, comme une correspondance partielle.','Aucun point ne compte sans réponse directement pertinente.','Fermer le détail'],
+ de:['Ihre Antwort','Passung','Gesamt','Am besten passende Antworten','Neutral bedeutet, dass das Quiz hier keine Position für dieses Profil festlegt. Wie eine teilweise Übereinstimmung zählt das einen Punkt.','Ohne direkt relevante Antwort werden keine Punkte gewertet.','Details schließen'],
+ es:['Tu respuesta','Afinidad','Total','Respuestas más afines','Neutral significa que el cuestionario no asigna una postura concreta a este perfil. Suma un punto, igual que una coincidencia parcial.','Sin respuestas directamente pertinentes no se cuentan puntos.','Cerrar detalles'],
+ ar:['إجابتك','التوافق','المجموع','الإجابات الأقرب','المحايد يعني أن الاختبار لا يحدد موقفًا لهذا الخيار في هذه المسألة. ويضيف نقطة واحدة مثل التوافق الجزئي.','لا تُحسب النقاط حتى تكون هناك إجابة ذات صلة مباشرة.','إغلاق التفاصيل'],
+ zh:['你的回答','契合度','总计','最契合的回答','中性表示测验未给此选项设定具体立场，和部分契合一样计1分。','有直接相关的回答后才会计分。','收起详情'],
+ ja:['あなたの回答','一致度','合計','最もよく合う回答','中立は、この候補に特定の立場を設定していないことを示します。部分一致と同じく1点です。','直接関連する回答がある場合のみ採点します。','詳細を閉じる'],
+ he:['התשובה שלך','התאמה','סך הכול','התשובות המתאימות ביותר','ניטרלי פירושו שהשאלון אינו מייחס לפרופיל עמדה מסוימת בנושא. תשובה כזו מוסיפה נקודה אחת כמו התאמה חלקית.','הניקוד יתחיל רק כשיש תשובה בעלת קשר ישיר.','סגירת הפרטים']
+}
+let rankedProfiles=[]
+function scoreTable(profile){
+ const {rows,earned,max,neutral,name}=profile
+ const [answerLabel,matchLabel,totalLabel,closest,neutralNote,noScore,close]=tableCopy[$('#language').value]
+ const [controls,,,summary,labels]=ui
+ const headings=[controls[5],answerLabel,matchLabel,labels[6]]
+ const body=rows.map(({j,v,key,points})=>{
+  const extra=j>=total
+  const [topic,prompt,...options]=extra?comparison.topics[j-total]:questions[j]
+  const number=extra?summary[1]+' '+(j-total+1):j+1
+  const text=!extra&&j>=ruleStart?practices[j-ruleStart][1]+' '+prompt:prompt
+  const grade=key==='-'?labels[5]:labels[9+points]
+  const best=points===2?[]:options.filter((_,i)=>key.includes('ABCDE'[i]))
+  const alternatives=best.length?`<details class="alternatives"><summary>${closest}</summary><ul>${best.map(s=>'<li>'+s+'</li>').join('')}</ul></details>`:''
+  return `<tr><th scope="row"><small>${number} · ${topic}</small>${text}</th>
+   <td><b class="mobile-label" aria-hidden="true">${answerLabel}</b>${options[v]}${alternatives}</td>
+   <td><b class="grade g${key==='-'?'n':points}">${grade}</b></td>
+   <td class="points"><b class="mobile-label" aria-hidden="true">${labels[6]}</b><bdi dir="ltr">${max?points+' / 2':'—'}</bdi></td></tr>`
+ }).join('')
+ return `<table class="breakdown"><caption>${displayName(name)}</caption>
+  <thead><tr>${headings.map(h=>'<th scope="col">'+h+'</th>').join('')}</tr></thead>
+  <tbody>${body}</tbody><tfoot><tr><th scope="row" colspan="3">${totalLabel}${max?' · '+percent(earned/max):''}</th><td><bdi dir="ltr">${max?earned+' / '+max:'—'}</bdi></td></tr></tfoot></table>
+  <button class="collapse" onclick="collapseProfile(this)">${close}</button>`
+}
+function collapseProfile(button){
+ const box=button.closest('.profile')
+ box.open=false
+ box.querySelector('summary').focus()
+ box.scrollIntoView({block:'nearest'})
+}
+function fillProfile(el){
+ const area=el.querySelector('.table-area')
+ if(el.open&&area&&!area.hasChildNodes())area.innerHTML=scoreTable(rankedProfiles[Number(el.dataset.index)])
 }
 function filterResults(value){
  for(const el of document.querySelectorAll('details[data-kind]')) el.hidden=value!=='All' && el.dataset.kind!==value
@@ -835,11 +928,19 @@ function results(){
  const option=followups.findIndex(f=>f===comparison||(!comparison&&count>=8&&sorted.some(p=>p.kind===f.family&&lead.score-p.score<=.03)&&sorted.filter(p=>p.kind===f.family&&lead.score-p.score<=.08).length>=2))
  const panel=comparable?`<section class="outlook"><b>${verdict}</b><p>${t[top.length>1?8:fragile?9:limited?10:11]}</p>${top.length>1&&top.length<=6?top.map(p=>displayName(p.name)).join(' · '):''}${option<0?'':`<button onclick="refine(${option})">${more[comparison?7:8]}</button>`}</section>`:''
  const filter=`<label class="filter">${labels[0]}<select onchange="filterResults(this.value)"><option value="All">${labels[1]} (${profiles.length})</option>${kinds.map(k=>'<option value="'+k+'">'+category(k)+'</option>').join('')}</select></label>`
- const list=sorted.map(({name,score,groups,earned,max,kind,ref,direct,neutral},i)=>{
- const [title,desc]=profileText.get(name)
- if(!max)return `<details data-kind="${kind}"><summary>${title} · ${labels[2]}</summary><p>${desc} ${labels[3]}</p></details>`
- const place=i<top.length?1:sorted.findIndex(x=>x.score===score)+1
- return `<details data-kind="${kind}" ${!i&&top.length===1?'open':''}><summary><span>${percent(score)}</span>${place}. ${title}<small class="context">${category(kind)} · ${labels[4]} ${direct} · ${labels[5]} ${neutral}</small><div class="bar"><i style="width:${score*100}%"></i></div></summary><p><b>${labels[6]} <bdi dir="ltr">${earned} / ${max}</bdi></b> · ${labels[7]} ${neutral}</p><p>${desc} ${ref==null?"":`<a href="${reading[ref]}" target="_blank" rel="noopener noreferrer">${labels[8]}</a>`}</p>${[2,1,0].map(g=>groups[g].length?`<small><b>${labels[9+g]}</b> · ${groups[g].join(' · ')}</small>`:'').join('')}</details>`
+ rankedProfiles=sorted
+ const copy=tableCopy[$('#language').value]
+ const list=sorted.map(({name,score,earned,max,kind,ref,direct,neutral},i)=>{
+  const [title,desc]=profileText.get(name)
+  const place=i<top.length?1:sorted.findIndex(x=>x.score===score)+1
+  const mark=max?percent(score):labels[2]
+  return `<details class="profile" data-kind="${kind}" data-index="${i}" ontoggle="fillProfile(this)">
+   <summary><span>${mark}</span>${max?place+'. ':''}${title}<small class="context">${category(kind)} · ${labels[4]} ${direct} · ${labels[5]} ${neutral}</small>${max?`<div class="bar"><i style="width:${score*100}%"></i></div>`:''}</summary>
+   <p>${desc} ${ref==null?'':`<a href="${reading[ref]}" target="_blank" rel="noopener noreferrer">${labels[8]}</a>`}</p>
+   <p class="scoreline">${max?`<b>${labels[6]} <bdi dir="ltr">${earned} / ${max}</bdi></b> · ${labels[7]} ${neutral}` : labels[3]}</p>
+   ${neutral?'<p class="score-note">'+copy[max?4:5]+'</p>':''}
+   <div class="table-area"></div>
+  </details>`
  }).join('')
  article.innerHTML=`<div class="meta">${summary[0]} <bdi dir="ltr">${count} / ${total}</bdi>${comparison?' · '+summary[1]+' '+extraAnswers.filter(v=>v!=null).length:''}</div><h1 tabindex="-1" style="margin-top:14px">${headline}</h1>${outlook()}${panel}<p>${!comparable?summary[2]:(count<5?summary[3]+' ':'')+summary[4]}</p>${sources()}${comparable?filter+list:''}<nav><button onclick="step=0;show()">${labels[12]}</button><button class="primary" onclick="answers=[];step=0;show()">${labels[13]}</button></nav>`
 }
