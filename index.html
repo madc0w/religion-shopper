@@ -53,10 +53,23 @@ main.results{max-width:1020px}
  .mobile-label{display:block;font-size:.82rem;color:#356c64;margin-bottom:3px}
  .breakdown .points{font-size:.93rem}
 }
+#welcome{background:#fffefa;width:min(92vw,570px);overflow-wrap:anywhere;padding-block-start:18px}
+#welcome h2{line-height:1.13;margin:6px 0 16px;outline:none}
+#welcome .row button{margin-inline-end:-9px}
+#welcome .facts,#welcome form{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#welcome .facts span{background:#e5f2eb;color:#17665d;border-radius:20px;padding:5px 11px;font-size:14px;font-weight:bold}
+#welcome p{margin:16px 0}
+#welcome .example{background:#fff0df;border-radius:12px;padding:12px 16px;font-size:15px}
+#welcome form{gap:10px 16px;margin-top:22px}
+#welcome small{color:#576963;flex:1 1 155px}
+.header-help{display:flex;align-items:center;gap:18px;flex-wrap:wrap;justify-content:flex-end}
+@media(max-width:850px){header{display:grid;grid-template-columns:1fr auto;gap:2px 6px}.header-help{grid-area:2/1/3/3;gap:0 16px}.language-picker{grid-area:1/2}.header-help button{padding:6px 0}}
+@media(max-width:480px){#welcome h2{font-size:26px}#welcome p{margin:12px 0}#welcome form{margin-top:16px}#welcome .primary{width:100%;padding:13px}#welcome small{text-align:center}.header-help{justify-content:space-between}.header-help button{font-size:13px}}
 </style>
-<header><div class="brand"><svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path fill="#e76b42" d="M11 26a11 11 0 0 1 22 0"/><path stroke="#e76b42" stroke-linecap="round" stroke-width="2.5" d="M22 3v7M11 6l3 6M3 14l5 4M1 23l5 1M33 6l-3 6M41 14l-5 4M43 23l-5 1"/><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 29h38M10 34h24M18 39h8"/></svg>Religion Shopper</div><button onclick="info.showModal()"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="9"/><path d="M7.5 8a2.5 2.5 0 1 1 4 2Q10 11 10 12.5M10 14v1.6"/></svg><span id="helpText"></span></button><span class="language-picker"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg><select id="language" dir="ltr" aria-label="Language"><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="de" value="de">Deutsch</option><option lang="es" value="es">Español</option><option lang="ar" dir="rtl" value="ar">العربية</option><option lang="he" dir="rtl" value="he">עברית</option><option lang="zh" value="zh">中文</option><option lang="ja" value="ja">日本語</option></select></span></header>
+<header><div class="brand"><svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path fill="#e76b42" d="M11 26a11 11 0 0 1 22 0"/><path stroke="#e76b42" stroke-linecap="round" stroke-width="2.5" d="M22 3v7M11 6l3 6M3 14l5 4M1 23l5 1M33 6l-3 6M41 14l-5 4M43 23l-5 1"/><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 29h38M10 34h24M18 39h8"/></svg>Religion Shopper</div><div class="header-help"><button id="what" aria-haspopup="dialog" onclick="openWelcome()"></button><button onclick="info.showModal()"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="9"/><path d="M7.5 8a2.5 2.5 0 1 1 4 2Q10 11 10 12.5M10 14v1.6"/></svg><span id="helpText"></span></button></div><span class="language-picker"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/></svg><select id="language" dir="ltr" aria-label="Language"><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="de" value="de">Deutsch</option><option lang="es" value="es">Español</option><option lang="ar" dir="rtl" value="ar">العربية</option><option lang="he" dir="rtl" value="he">עברית</option><option lang="zh" value="zh">中文</option><option lang="ja" value="ja">日本語</option></select></span></header>
 <main><aside aria-hidden="true"></aside><article></article></main>
 <footer><svg width="15" height="16" viewBox="0 0 16 17" stroke="currentColor" fill="none" stroke-width="1.4"><rect x="2" y="7" width="12" height="9" rx="2"/><path d="M5 7V4a3 3 0 0 1 6 0v3M8 10v3"/></svg><span id="privacy"></span></footer>
+<dialog id="welcome" aria-labelledby="welcomeTitle"></dialog>
 <dialog id="info" aria-labelledby="infoTitle"></dialog>
 <script>
 const $=s=>document.querySelector(s)
@@ -783,6 +796,29 @@ const catalogs={
 const originals={questions:questions.slice(),topics:followups.map(f=>f.topics)}
 const kinds=[...new Set(profiles.map(p=>p.kind))]
 let ui, practices, profileText
+const welcomeCopy={
+ en:['What is this?','Which beliefs fit you?','{q} questions','About 5–10 minutes','Explore what matters to you, from faith and doubt to how people should live together. Choose the closest answer or skip a question. You may also get two optional follow-ups.','At the end, you’ll see {n} profiles ranked by how well they fit your answers, including “No religion”. Open any profile to see how each answer contributed.','Example','48 out of 60 points means an 80% match. It’s a starting point for exploration, not a verdict on what you believe.','Start quiz'],
+ fr:['Qu’est-ce que c’est ?','Quelles convictions vous correspondent ?','{q} questions','Environ 5 à 10 min','De la foi au doute en passant par la vie en société, explorez ce qui compte pour vous. Choisissez la réponse la plus proche de votre avis ou passez la question. Deux questions facultatives peuvent suivre.','Vous verrez ensuite {n} profils classés par affinité avec vos réponses, dont « Sans religion ». Ouvrez un profil pour voir le détail des points par réponse.','Exemple','48 points sur 60 donnent 80 % d’affinité. Ce résultat vous invite à explorer des pistes sans définir vos convictions.','Commencer'],
+ de:['Was ist das?','Welche Überzeugungen passen zu dir?','{q} Fragen','Etwa 5–10 Minuten','Was ist dir wichtig, wenn es um Glauben, Zweifel und das Zusammenleben geht? Wähle die passendste Antwort oder überspringe die Frage. Es können zwei freiwillige Zusatzfragen folgen.','Am Ende siehst du {n} Profile, darunter „Keine Religion“, nach Übereinstimmung mit deinen Antworten geordnet. Öffne ein Profil, um die Punkte pro Antwort zu sehen.','Beispiel','48 von 60 Punkten ergeben 80 % Übereinstimmung. Das Ergebnis gibt dir Anregungen und legt dich auf keinen Glauben fest.','Quiz starten'],
+ es:['¿Qué es esto?','¿Qué creencias encajan contigo?','{q} preguntas','Unos 5–10 minutos','Explora lo que te importa, desde la fe y la duda hasta la convivencia. Elige la respuesta que más se acerque a tu opinión o salta la pregunta. Puede que aparezcan dos preguntas opcionales más.','Al final verás {n} perfiles ordenados por afinidad con tus respuestas, incluida la opción «Sin religión». Abre cualquier perfil para ver los puntos de cada respuesta.','Ejemplo','48 de 60 puntos equivalen a un 80 % de afinidad. El resultado te da pistas para explorar sin definir tus creencias.','Empezar'],
+ ar:['ما هذا؟','ما المعتقدات الأقرب إليك؟','{q} سؤالًا','من 5 إلى 10 دقائق تقريبًا','استكشف ما يهمك، من الإيمان والشك إلى طريقة العيش مع الآخرين. اختر الإجابة الأقرب إلى رأيك أو تخطَّ السؤال. قد يظهر أيضًا سؤالان إضافيان اختياريان.','في النهاية سترى {n} خيارًا مرتبة حسب توافقها مع إجاباتك، من بينها «بلا دين». افتح أي خيار لمعرفة نقاط كل إجابة.','مثال','الحصول على 48 نقطة من أصل 60 يعني توافقًا بنسبة 80٪. النتيجة نقطة انطلاق للاستكشاف ولا تحدد معتقداتك.','ابدأ الاختبار'],
+ he:['מה זה?','אילו אמונות מתאימות לך?','{q} שאלות','כ־5 עד 10 דקות','מה חשוב לך בנושאים כמו אמונה, ספק וחיים משותפים? אפשר לבחור בתשובה הקרובה ביותר לדעתך או לדלג על השאלה. ייתכן שיופיעו גם שתי שאלות המשך לבחירה.','בסיום יוצגו {n} אפשרויות לפי מידת ההתאמה לתשובות שלך, כולל ״ללא דת״. אפשר לפתוח כל אפשרות ולראות כמה נקודות קיבלה כל תשובה.','דוגמה','48 נקודות מתוך 60 משקפות התאמה של 80%. התוצאה היא נקודת מוצא להמשך החיפוש ואינה קובעת במה להאמין.','להתחלת השאלון'],
+ zh:['这是什么？','哪些信仰与你的想法相契合？','共 {q} 题','约 5–10 分钟','从信仰与怀疑到人与人如何相处，看看自己最看重什么。请选择最接近你想法的答案，也可以跳过。之后可能还有两道选答题。','完成后，你会看到包括“无宗教信仰”在内的 {n} 个选项，按与你的答案的契合度排序。展开任一选项，即可查看每道题的得分。','示例','满分 60 分，得到 48 分表示契合度为 80%。结果仅供探索参考，不能替你定义自己的信仰。','开始答题'],
+ ja:['これは何？','あなたの考えに合う信仰は？','全{q}問','約5〜10分','信仰や疑い、人との関わり方など、あなたが大切にしていることを探ります。自分の考えに最も近い答えを選んでください。質問は飛ばせます。任意の追加質問が2問出ることもあります。','最後に「無宗教」を含む{n}の選択肢が、あなたの回答との一致度が高い順に並びます。各項目を開くと、回答ごとの得点を確認できます。','例','60点満点で48点なら、一致度は80％です。結果は考えを深めるきっかけであり、あなたの信仰を決めるものではありません。','始める']
+}
+function openWelcome(first=false){
+ const dialog=$('#welcome')
+ const [label,title,count,time,about,result,example,score,start]=welcomeCopy[$('#language').value]
+ const controls=ui[0]
+ dialog.innerHTML=`<div class="row"><strong class="meta" dir="ltr">Religion Shopper</strong><button aria-label="${controls[2]}" onclick="this.closest('dialog').close()">×</button></div>
+ <h2 id="welcomeTitle" tabindex="-1" autofocus>${title}</h2>
+ <div class="facts"><span>${count.replace('{q}',total)}</span><span>${time}</span></div>
+ <p>${about}</p><p>${result.replace('{n}',profiles.length)}</p>
+ <p class="example"><strong>${example}</strong> · ${score}</p>
+ <form method="dialog"><button class="primary">${first?start:controls[3]}</button><small>${controls[4]}</small></form>`
+ dialog.showModal()
+ dialog.scrollTop=0
+}
 function localize(code){
  const lang=code==='zh'?'zh-Hans':code
  document.documentElement.lang=lang
@@ -797,6 +833,7 @@ function localize(code){
  profileText=new Map(profiles.map((p,i)=>[p.name,code==='en'?[p.name,p.desc]:rows[35+i]]))
  $('#language').value=code
  $('#language').setAttribute('aria-label',controls[0])
+ $('#what').textContent=welcomeCopy[code][0]
  $('#helpText').textContent=controls[1]
  $('#privacy').textContent=controls[4]
  $('#info').innerHTML=`<div class="row"><h2 id="infoTitle">${controls[1]}</h2><button aria-label="${controls[2]}" onclick="info.close()">×</button></div>${help.map((s,i)=>[2,6].includes(i)?'<h3>'+s+'</h3>':'<p>'+s+'</p>').join('')}<button class="primary" onclick="info.close()">${controls[3]}</button>`
@@ -945,4 +982,5 @@ function results(){
  article.innerHTML=`<div class="meta">${summary[0]} <bdi dir="ltr">${count} / ${total}</bdi>${comparison?' · '+summary[1]+' '+extraAnswers.filter(v=>v!=null).length:''}</div><h1 tabindex="-1" style="margin-top:14px">${headline}</h1>${outlook()}${panel}<p>${!comparable?summary[2]:(count<5?summary[3]+' ':'')+summary[4]}</p>${sources()}${comparable?filter+list:''}<nav><button onclick="step=0;show()">${labels[12]}</button><button class="primary" onclick="answers=[];step=0;show()">${labels[13]}</button></nav>`
 }
 show()
+openWelcome(true)
 </script></html>
