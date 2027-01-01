@@ -879,7 +879,7 @@ $('#language').onchange=e=>changeLanguage(e.target.value)
 localize(preferredLanguage())
 const displayName=name=>profileText.get(name)[0]
 const category=kind=>ui[5][kinds.indexOf(kind)]
-function percent(n){return new Intl.NumberFormat(document.documentElement.lang,{style:'percent',minimumFractionDigits:1,maximumFractionDigits:1}).format(n)}
+function percent(n){return new Intl.NumberFormat(document.documentElement.lang,{style:'percent',maximumFractionDigits:0}).format(n)}
 function clearExtra(){comparison=null;extraAnswers=[null,null];editing=false}
 function refine(index){comparison=followups[index];editing=true;show()}
 function selectExtra(i,v){extraAnswers[i]=v;results();document.querySelector('#extra'+i+' button[aria-pressed=true]')?.focus({preventScroll:true})}
@@ -978,10 +978,10 @@ function explainLead(sorted,limited,tied,fragile,wideGap,t){
  if(tied)return t[8]
  const [first,next]=sorted
  const [comparisonText,gapNote,countNote]=leadCopy[$('#language').value]
- const number=(n,digits=0)=>'<bdi>'+n.toLocaleString(document.documentElement.lang,{maximumFractionDigits:digits})+'</bdi>'
+ const number=n=>'<bdi>'+n.toLocaleString(document.documentElement.lang,{maximumFractionDigits:0})+'</bdi>'
  const match=p=>'<bdi>'+displayName(p.name)+' ('+percent(p.score)+')</bdi>'
  const diff=first.earned-next.earned
- const summary=comparisonText.replace('{first}',match(first)).replace('{next}',match(next)).replace('{gap}',number(100*diff/first.max,1))
+ const summary=comparisonText.replace('{first}',match(first)).replace('{next}',match(next)).replace('{gap}',number(100*diff/first.max))
  if(fragile)return summary+' '+t[9]
  const notes=[]
  if(!wideGap)notes.push(gapNote)
