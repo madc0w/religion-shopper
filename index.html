@@ -4,30 +4,20 @@
 <link rel="icon" type="image/svg+xml" sizes="any" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2048%2048%22%3E%3Crect%20width%3D%2248%22%20height%3D%2248%22%20rx%3D%2211%22%20fill%3D%22%23f8f6f0%22%2F%3E%3Cpath%20fill%3D%22%23e76b42%22%20d%3D%22M12%2027a12%2012%200%200%201%2024%200Z%22%2F%3E%3Cg%20stroke-linecap%3D%22round%22%20stroke-width%3D%223.5%22%3E%3Cpath%20stroke%3D%22%23e76b42%22%20d%3D%22M24%205v5M12%209l3%204M36%209l-3%204M5%2020l4%201M43%2020l-4%201%22%2F%3E%3Cpath%20stroke%3D%22%23163f3c%22%20d%3D%22M6%2031h36M13%2037h22M21%2043h6%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f8f6f0;color:#163f3c;font:16px/1.45 Arial,sans-serif}header,nav,.row,.brand,button,footer{display:flex;align-items:center}header,nav,.row{justify-content:space-between}header{max-width:1220px;margin:auto;padding:28px 5%}.brand{gap:11px;font:bold 27px Georgia;letter-spacing:-1px}button{background:none;border:0;color:inherit;font:600 15px Arial;cursor:pointer;gap:8px;justify-content:center;padding:10px 0}button:hover,summary:hover{color:#bd4d2e}button:focus-visible,summary:focus-visible{outline:3px solid #de843e;outline-offset:3px}
-main{width:min(1040px,92%);margin:clamp(20px,5vh,65px) auto 0;display:grid;grid-template-columns:37% 1fr;box-shadow:0 12px 40px #3638210c,0 2px 6px #36382109;border-radius:26px;overflow:hidden;background:#fffefa;border:1px solid #e8e5da}aside{position:relative;background:#ffd6ab}aside svg{position:absolute;width:100%;height:100%}article{padding:42px clamp(28px,4vw,60px)}.meta{font-weight:bold;font-size:13px;letter-spacing:1.55px;text-transform:uppercase;color:#256c63}.topic{font-size:14px;color:#727972}.track{display:flex;gap:5px;margin:12px 0 32px}.track i{height:5px;flex:1;background:#e8e9e2;border-radius:5px}.track .on{background:#23776c}h1:focus{outline:none}h1,h2{font:normal clamp(32px,3vw,42px)/1.12 Georgia;letter-spacing:-1.35px;margin:0}p{color:#596965;margin:11px 0 24px}.choice{width:100%;border:1px solid #dcded6;border-radius:13px;justify-content:start;padding:14px 18px;font:16px/1.3 Arial;gap:15px;text-align:left;background:white;min-height:59px;margin:10px 0}.choice:hover,.choice[aria-pressed=true]{border-color:#23776c;background:#eef7f3;color:#14483e}.choice[aria-pressed=true]{box-shadow:inset 0 0 0 1px #23776c}.radio{margin-left:auto;border:1.6px solid #b6c0ba;border-radius:50%;width:19px;height:19px;flex:none}[aria-pressed=true] .radio{border:6px solid #23776c}svg{flex:none}nav{margin-top:30px;gap:20px}.primary{background:#17665d;color:white;padding:16px 31px;border-radius:30px;min-width:132px}.primary:hover{background:#104b45;color:white}.primary:disabled{opacity:.55;cursor:default}.skip{margin-left:auto;color:#61716d;padding:12px}footer{justify-content:center;gap:7px;margin:26px 0;color:#66736c;font-size:14px}dialog{max-height:90vh;overflow:auto;border:none;border-radius:20px;max-width:min(92vw,480px);padding:36px;color:inherit}dialog::backdrop{background:#102e2a76}dialog h2{font-size:30px;margin:0}dialog h3{margin:22px 0 6px;font-size:18px}dialog p{margin:10px 0 15px}dialog .row button{font:26px Arial;width:40px;height:40px}dialog{max-width:min(92vw,600px);padding:clamp(20px,5vw,36px)}.results{display:block;max-width:790px;margin-top:12px}.results aside{display:none}details{border-top:1px solid #dedfd7;padding:15px 0}summary{cursor:pointer;font-weight:bold}summary span{float:right;color:#18685d}details p{margin:10px 0}details small{font-size:15px;display:block;margin:7px 0}h2{font-size:28px;margin:20px 0}.bar{height:5px;background:#e8e9e2;margin-top:10px}.bar i{display:block;height:100%;background:#318575}.results nav{flex-wrap:wrap}
+main{width:min(1040px,92%);margin:clamp(20px,5vh,65px) auto 0;display:grid;grid-template-columns:37% 1fr;box-shadow:0 12px 40px #3638210c,0 2px 6px #36382109;border-radius:26px;overflow:hidden;background:#fffefa;border:1px solid #e8e5da}aside{position:relative;background:#ffd6ab}aside svg{position:absolute;width:100%;height:100%}article{padding:42px clamp(28px,4vw,60px)}.meta{font-weight:bold;font-size:13px;letter-spacing:1.55px;text-transform:uppercase;color:#256c63}.topic{font-size:14px;color:#727972}.track{display:flex;gap:5px;margin:12px 0 32px}.track i{height:5px;flex:1;background:#e8e9e2;border-radius:5px}.track .on{background:#23776c}h1:focus{outline:none}h1,h2{font:normal clamp(32px,3vw,42px)/1.12 Georgia;letter-spacing:-1.35px;margin:0}p{color:#596965;margin:11px 0 24px}.choice{width:100%;border:1px solid #dcded6;border-radius:13px;justify-content:start;padding:14px 18px;font:16px/1.3 Arial;gap:15px;text-align:start;background:white;min-height:59px;margin:10px 0}.choice:hover,.choice[aria-pressed=true]{border-color:#23776c;background:#eef7f3;color:#14483e}.choice[aria-pressed=true]{box-shadow:inset 0 0 0 1px #23776c}.radio{margin-inline-start:auto;border:1.6px solid #b6c0ba;border-radius:50%;width:19px;height:19px;flex:none}[aria-pressed=true] .radio{border:6px solid #23776c}svg{flex:none}nav{margin-top:30px;gap:20px}.primary{background:#17665d;color:white;padding:16px 31px;border-radius:30px;min-width:132px}.primary:hover{background:#104b45;color:white}.primary:disabled{opacity:.55;cursor:default}.skip{margin-inline-start:auto;color:#61716d;padding:12px}footer{justify-content:center;gap:7px;margin:26px 0;color:#66736c;font-size:14px}dialog{max-height:90vh;overflow:auto;border:none;border-radius:20px;max-width:min(92vw,480px);padding:36px;color:inherit}dialog::backdrop{background:#102e2a76}dialog h2{font-size:30px;margin:0}dialog h3{margin:22px 0 6px;font-size:18px}dialog p{margin:10px 0 15px}dialog .row button{font:26px Arial;width:40px;height:40px}dialog{max-width:min(92vw,600px);padding:clamp(20px,5vw,36px)}.results{display:block;max-width:790px;margin-top:12px}.results aside{display:none}details{border-top:1px solid #dedfd7;padding:15px 0}summary{cursor:pointer;font-weight:bold}summary span{float:right;color:#18685d}details p{margin:10px 0}details small{font-size:15px;display:block;margin:7px 0}h2{font-size:28px;margin:20px 0}.bar{height:5px;background:#e8e9e2;margin-top:10px}.bar i{display:block;height:100%;background:#318575}.results nav{flex-wrap:wrap}
 @media(max-width:780px){main{display:block;max-width:580px;margin-top:5px;border-radius:18px}aside{height:clamp(105px,19vh,165px)}article{padding:24px}header{padding:18px 4%}.brand{font-size:22px;gap:6px}.brand svg{width:32px}header button{font-size:14px}.track{margin:9px 0 20px}.choice{padding:11px 13px;gap:11px;min-height:52px}nav{margin-top:20px;gap:8px}.primary{padding:14px 22px;min-width:106px}p{margin:9px 0 18px}footer{font-size:13px}h1{font-size:31px}}
 @media(max-width:380px){header button svg{display:none}article{padding:18px}.brand{font-size:20px}}
-blockquote{margin:18px 0;padding:12px 16px;border-left:3px solid #e76b42;background:#faf3e9;font:20px/1.35 Georgia}.sources{color:#17665d}.sources section{margin-top:22px}.sources a{color:inherit}.sources small{color:#394e4b}.meta{letter-spacing:1px}.topic{text-align:right}.track{gap:3px}
-details a{color:#17665d}.context{font-weight:normal;color:#596965}summary span{margin-left:10px}.track{gap:2px}.results summary{line-height:1.55}.results small{line-height:1.55}@media(max-width:480px){.topic{font-size:13px}.meta{font-size:12px;letter-spacing:0}.row{gap:10px}.track{gap:1px}}
+blockquote{margin:18px 0;padding:12px 16px;border-inline-start:3px solid #e76b42;background:#faf3e9;font:20px/1.35 Georgia}.sources{color:#17665d}.sources section{margin-top:22px}.sources a{color:inherit}.sources small{color:#394e4b}.meta{letter-spacing:1px}.topic{text-align:right}.track{gap:3px}
+details a{color:#17665d}.context{font-weight:normal;color:#596965}summary span{margin-inline-start:10px}.track{gap:2px}.results summary{line-height:1.55}.results small{line-height:1.55}@media(max-width:480px){.topic{font-size:13px}.meta{font-size:12px;letter-spacing:0}.row{gap:10px}.track{gap:1px}}
 .filter{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:16px 0;border-top:1px solid #dedfd7}.filter select{font:inherit;color:inherit;background:#fff;border:1px solid #bdcbc3;border-radius:10px;padding:9px;max-width:100%}
 .outlook{padding:14px 18px;background:#eef5ef;color:#194e48;border-radius:12px;font-size:17px}
+header{direction:ltr;gap:18px;flex-wrap:wrap}.brand{margin-right:auto}#language{font:600 15px Arial,sans-serif;cursor:pointer;background:#fffefa;color:#163f3c;border:1px solid #becdc3;border-radius:22px;padding:9px 12px;max-width:100%}#language:focus-visible{outline:3px solid #de843e}article{min-width:0;overflow-wrap:anywhere;hyphens:auto}nav{flex-wrap:wrap}.row{flex-wrap:wrap;row-gap:5px}.choice{line-height:1.4}.primary{max-width:100%}summary span{direction:ltr;unicode-bidi:isolate}html[dir=rtl] summary span{float:left}html[dir=rtl] :is(h1,h2,.meta,.brand),html:is([lang=ja],[lang=zh-Hans]) :is(h1,h2,.meta){letter-spacing:normal}html[dir=rtl] :is(h1,h2,p,button,.choice,summary){line-height:1.55}html[dir=rtl] :is(h1,h2){font-family:Arial,sans-serif}html[dir=rtl] #helpText{direction:rtl}html[dir=rtl] .brand{letter-spacing:-1px}footer{padding:0 12px;text-align:center}#info h2{flex:1}
+@media(max-width:680px){header{display:grid;grid-template-columns:1fr auto;gap:2px 6px}header button{grid-row:2;grid-column:1/3;justify-self:end;padding:6px 0}#language{grid-area:1/2;font-size:14px;padding:7px}.brand{white-space:nowrap}nav .primary{padding:13px 15px;min-width:0}.skip{padding:8px 4px}}@media(max-width:359px){.brand{font-size:17px}.brand svg{width:24px}#language{max-width:94px}}
 </style>
-<header><div class="brand"><svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path fill="#e76b42" d="M11 26a11 11 0 0 1 22 0"/><path stroke="#e76b42" stroke-linecap="round" stroke-width="2.5" d="M22 3v7M11 6l3 6M3 14l5 4M1 23l5 1M33 6l-3 6M41 14l-5 4M43 23l-5 1"/><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 29h38M10 34h24M18 39h8"/></svg>Religion Shopper</div><button onclick="info.showModal()"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="9"/><path d="M7.5 8a2.5 2.5 0 1 1 4 2Q10 11 10 12.5M10 14v1.6"/></svg>How it works</button></header>
+<header><div class="brand"><svg width="44" height="40" viewBox="0 0 44 40" aria-hidden="true"><path fill="#e76b42" d="M11 26a11 11 0 0 1 22 0"/><path stroke="#e76b42" stroke-linecap="round" stroke-width="2.5" d="M22 3v7M11 6l3 6M3 14l5 4M1 23l5 1M33 6l-3 6M41 14l-5 4M43 23l-5 1"/><path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 29h38M10 34h24M18 39h8"/></svg>Religion Shopper</div><button onclick="info.showModal()"><svg width="19" height="19" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="10" cy="10" r="9"/><path d="M7.5 8a2.5 2.5 0 1 1 4 2Q10 11 10 12.5M10 14v1.6"/></svg><span id="helpText"></span></button><select id="language" dir="ltr" aria-label="Language"><option lang="en" value="en">English</option><option lang="fr" value="fr">Français</option><option lang="de" value="de">Deutsch</option><option lang="es" value="es">Español</option><option lang="ar" dir="rtl" value="ar">العربية</option><option lang="zh" value="zh">中文</option><option lang="ja" value="ja">日本語</option></select></header>
 <main><aside aria-hidden="true"></aside><article></article></main>
-<footer><svg width="15" height="16" viewBox="0 0 16 17" stroke="currentColor" fill="none" stroke-width="1.4"><rect x="2" y="7" width="12" height="9" rx="2"/><path d="M5 7V4a3 3 0 0 1 6 0v3M8 10v3"/></svg>Your answers stay in this browser.</footer>
-<dialog id="info" aria-labelledby="infoTitle">
-<div class="row"><h2 id="infoTitle">How it works</h2><button aria-label="Close" onclick="info.close()">×</button></div>
-<p>Choose the answers that feel closest to you across <span id="questionCount"></span> questions. You can skip questions or go back. The quiz keeps your answers in this browser’s memory. Reloading clears them.</p>
-<p>AI created Religion Shopper, including the questions, the <span id="profileCount"></span> profiles and the scoring rules. Each profile is a broad sketch. Beliefs and practices vary even within a single community.</p>
-<h3>How scoring works</h3>
-<p>Each answer earns two points for a close fit, one for a partial fit or zero for a mismatch. A question with no clear connection to a profile adds one neutral point, pulling its score toward 50%. Skips don’t count. Profiles with no directly relevant answers stay unranked.</p>
-<p>The last four scenarios explore specific teachings. The results reveal their sources. Each scenario counts directly for the tradition it illustrates and as neutral for the others.</p>
-<p>Profiles within three percentage points of the leader share first place. Confidence depends on how many answers apply, the gap between scores and whether removing one answer changes the winner. Some close matches offer two optional follow-ups. Reviewing the main quiz resets them.</p>
-<h3>How we tested the quiz</h3>
-<p>AI answered the quiz in character as 20 fictional people, including two Catholics with different social views. We recorded each set of answers before scoring it, then checked whether the intended tradition came first. The intended tradition came first in 17 of 20 cases. After we adjusted the scoring and replayed the same answers, it earned the highest score in all 20. Three were close enough to share first place.</p>
-<p>We also removed one answer at a time and recalculated the rankings. In 549 runs, the intended tradition led outright 541 times and tied on points eight times. We used these same personas to improve the quiz, so the results tell us how it performed on those examples. They don’t establish how accurately it matches real people.</p>
-<button class="primary" onclick="info.close()">Got it</button>
-</dialog>
+<footer><svg width="15" height="16" viewBox="0 0 16 17" stroke="currentColor" fill="none" stroke-width="1.4"><rect x="2" y="7" width="12" height="9" rx="2"/><path d="M5 7V4a3 3 0 0 1 6 0v3M8 10v3"/></svg><span id="privacy"></span></footer>
+<dialog id="info" aria-labelledby="infoTitle"></dialog>
 <script>
 const $=s=>document.querySelector(s)
 let seed=23
@@ -137,12 +127,12 @@ for(const [topic] of rules)questions.push([topic,'How would you feel about this 
  'Comfortable with it for others, but reluctant to follow it myself',
  'Troubled. I disagree with the idea itself'])
 const total=questions.length
-$('#questionCount').textContent=total
-$('#profileCount').textContent=profiles.length
+
 function sources(){
- return '<details class="sources"><summary>Where the teachings come from</summary>'+rules.map(([topic,line,name,ref,url,note,practice,teaching],i)=>{
+ const t=ui[1]
+ return '<details class="sources"><summary>'+t[0]+'</summary>'+practices.map(([topic,line,name,ref,practice,teaching],i)=>{
  const v=answers[ruleStart+i]
- return `<section><b>${topic} · ${name}</b><p>${line}</p><small><b>${practice}</b> · ${teaching} ${note} <a href="${url}" target="_blank" rel="noopener noreferrer">${ref}</a></small><p>${v==null?'Skipped':'Your reaction — '+questions[ruleStart+i][v+2]}</p></section>`
+ return `<section><b>${topic} · ${name}</b><p>${line}</p><small><b>${practice}</b> · ${teaching} <a href="${rules[i][4]}" target="_blank" rel="noopener noreferrer">${ref}</a></small><p>${v==null?t[1]:t[2]+' — '+questions[ruleStart+i][v+2]}</p></section>`
  }).join('')+'</details>'
 }
 const icons=['M12 2a10 10 0 1 0 .01 0M16 8l-2.5 5.5L8 16l2.5-5.5Z','M9 13a4 4 0 1 0 0-8 4 4 0 0 0 0 8M2 21v-2a7 5 0 0 1 14 0v2M16 5a4 4 0 0 1 0 8M18 15q4 1 4 6','M12 20Q2 20 2 10q8 0 10 10Q22 20 22 10q-8 0-10 10ZM8 11Q8 7 12 3q4 4 4 8','M10 4Q9 12 2 13q7 1 8 9 1-8 8-9-7-1-8-9ZM19 2v6m-3-3h6','M3 21Q3 16 11 15T17 9M6 4l4 4m-4 0 4-4M18 3a3 3 0 1 0 .01 0']
@@ -153,8 +143,8 @@ function show(){
  if(step<total)clearExtra()
  if(step===total)results()
  else{
- const [topic,title,...opts]=questions[step]
- article.innerHTML=`<div class="row"><span class="meta">Question ${step+1} of ${total}</span><span class="topic">${topic}</span></div><div class="track">${questions.map((_,i)=>'<i class="'+(i<=step?'on':'')+'"></i>').join('')}</div><h1 tabindex="-1">${title}</h1>${step>=ruleStart?'<blockquote>'+rules[step-ruleStart][1]+'</blockquote>':step>focusedStart?'<p>Choose the closest fit, or skip if none appeals to you.</p>':'<p>Choose the one that feels closest to you.</p>'}${opts.map((opt,i)=>`<button class="choice" aria-pressed="${answers[step]===i}" onclick="pick(${i})">${step===0?`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="${['#cc632f','#297e76','#9561a0','#cd8722','#517dad'][i]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[i]}"/></svg>`:''}${opt}<span class="radio"></span></button>`).join('')}<nav>${step?'<button onclick="step--;show()">Back</button>':''}<button class="skip" onclick="answers[step]=null;step++;show()">Skip</button><button class="primary" ${answers[step]==null?'disabled':''} onclick="step++;show()">${step===total-1?'See results':'Next'}</button></nav>`
+ const [topic,title,...opts]=questions[step],t=ui[0]
+ article.innerHTML=`<div class="row"><span class="meta">${t[5]} <bdi dir="ltr">${step+1} / ${total}</bdi></span><span class="topic">${topic}</span></div><div class="track">${questions.map((_,i)=>'<i class="'+(i<=step?'on':'')+'"></i>').join('')}</div><h1 tabindex="-1">${title}</h1>${step>=ruleStart?'<blockquote>'+practices[step-ruleStart][1]+'</blockquote>':step>focusedStart?'<p>'+t[7]+'</p>':'<p>'+t[6]+'</p>'}${opts.map((opt,i)=>`<button class="choice" aria-pressed="${answers[step]===i}" onclick="pick(${i})">${step===0?`<svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="${['#cc632f','#297e76','#9561a0','#cd8722','#517dad'][i]}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${icons[i]}"/></svg>`:''}${opt}<span class="radio"></span></button>`).join('')}<nav>${step?'<button onclick="step--;show()">'+t[8]+'</button>':''}<button class="skip" onclick="answers[step]=null;step++;show()">${t[9]}</button><button class="primary" ${answers[step]==null?'disabled':''} onclick="step++;show()">${step===total-1?t[11]:t[10]}</button></nav>`
  }
  $('h1').focus({preventScroll:true});window.scrollTo(0,0)
 }
@@ -190,11 +180,537 @@ const followups=[
  ],keys:{'Sunni Islam · Hanafi school':['Ab','Ab'],'Sunni Islam · Maliki school':['Ba','Ba'],'Twelver Shi’a Islam':['Ca','C'],'Nizari Ismaili Islam':['D','D']}}
 ]
 let comparison=null, extraAnswers=[null,null], editing=false
+
+// Rows contain the questions, shared reaction choices, four sources,
+// comparison questions, profiles, then interface and help text.
+const catalogs={
+ en:[
+  "Language|How it works|Close|Got it|Your answers stay in this browser.|Question|Choose the one that feels closest to you.|Choose the closest fit, or skip if none appeals to you.|Back|Skip|Next|See results",
+  "Where the teachings come from|Skipped|Your reaction|Optional comparison|A closer look|Choose either or both. Select an answer again to clear it.|Use original answers|Review follow-ups|Refine with two optional questions",
+  "Too few answers for a confident match|Effective tie|Tentative lead|Clear lead|Moderate lead|No answers yet|Early results|Close matches|These profiles fall within 3 percentage points of the top score.|Leaving out one answer could change the winner.|Answer more questions to help separate the matches.|The same profile leads when any single answer is left out.",
+  "Answered|Follow-ups|Answer some general questions to compare traditions.|With so few answers, this ranking is tentative.|Scores use the same total for every profile. A question with no clear match to a tradition adds one neutral point. Percentages show fit, not probability. Ranks stay the same when filtered. Open a row to see which answers counted. Social questions reflect selected community practices. Views can differ within a tradition. Historical matches describe past practices. Cultural affinities don’t imply membership or permission to perform a ceremony.",
+  "Show results|All profiles|Unscored|No relevant answers yet.|Direct|Neutral|Points|Neutral points|Further reading|Less aligned|Partial fit|Close fit|Review answers|Start over",
+  "Living traditions|Unaffiliated|Christianity|Islam|Historical|Indigenous traditions|Modern Paganism|Nontheistic Satanism",
+  "Choose the answers that feel closest to you across 30 questions. You can skip questions or go back. The quiz keeps your answers in this browser’s memory. Reloading clears them.|AI created Religion Shopper, including the questions, the 34 profiles and the scoring rules. Each profile is a broad sketch. Beliefs and practices vary even within a single community.|How scoring works|Each answer earns two points for a close fit, one for a partial fit or zero for a mismatch. A question with no clear connection to a profile adds one neutral point, pulling its score toward 50%. Skips don’t count. Profiles with no directly relevant answers stay unranked.|The last four scenarios explore specific teachings. The results reveal their sources. Each scenario counts directly for the tradition it illustrates and as neutral for the others.|Profiles within three percentage points of the leader share first place. Confidence depends on how many answers apply, the gap between scores and whether removing one answer changes the winner. Some close matches offer two optional follow-ups. Reviewing the main quiz resets them.|How we tested the quiz|AI answered the quiz in character as 20 fictional people, including two Catholics with different social views. We recorded each set of answers before scoring it, then checked whether the intended tradition came first. The intended tradition came first in 17 of 20 cases. After we adjusted the scoring and replayed the same answers, it earned the highest score in all 20. Three were close enough to share first place.|We also removed one answer at a time and recalculated the rankings. In 549 runs, the intended tradition led outright 541 times and tied on points eight times. We used these same personas to improve the quiz, so the results tell us how it performed on those examples. They don’t establish how accurately it matches real people."
+ ],
+ fr:[
+  "Incertitude|Si votre vision du monde laissait les grandes questions sans réponse, comment le vivriez-vous ?|Très bien. Je préfère attendre plutôt que de conclure trop vite|Assez bien, si j’ai des repères pour vivre|Je veux des certitudes sur quelques points essentiels|Le mystère a une valeur en soi|Je veux une explication cohérente de notre raison d’être et de notre destination",
+  "Raison|Une croyance doit-elle vous sembler rationnelle pour que vous l’adoptiez ?|Oui, il me faut des raisons que d’autres peuvent examiner|Elle doit être logique, même sans preuve|Une expérience personnelle peut me convaincre sans explication|Je peux me fier à une révélation ou à une tradition avant de la comprendre|Une métaphore peut avoir du sens sans être un fait",
+  "Sens|D’où vient le sens de la vie ?|D’un but préexistant qu’on découvre|Des liens et des responsabilités qui nous façonnent|De la compréhension de soi et de nos souffrances|D’un lien avec le sacré|Du sens que nous choisissons de lui donner",
+  "Réalité|Qu’y a-t-il, selon vous, derrière l’univers ?|Un Dieu personnel unique|Plusieurs divinités ou expressions du divin|Une unité profonde ou un ordre sacré|Je ne vois pas la nécessité d’un créateur|Je laisse la question ouverte",
+  "Vérité|Deux maîtres se contredisent. Qu’est-ce qui vous convaincrait le plus ?|Des preuves vérifiables par autrui|Mon expérience des deux pratiques|L’accord avec une révélation à laquelle je crois|Le meilleur argument après un débat ouvert",
+  "Esprit critique|Un maître attribue une guérison spectaculaire à un rite. Comment réagir ?|Chercher des causes ordinaires et ce qui réfuterait cette thèse|Écouter le récit sans conclure sur la cause|En explorer le sens dans notre foi|Laisser chacun se prononcer",
+  "Honnêteté intellectuelle|Votre communauté vous demande d’affirmer ce que vous ne croyez plus. Que lui devez-vous ?|Une remise en question franche de cette croyance|Une explication de ce que je peux encore affirmer symboliquement|Le silence par courtoisie, le temps de réfléchir|Je devrais pouvoir rester sans profession de foi",
+  "Relativisme moral|Deux sociétés jugent un même acte différemment. Peuvent-elles avoir raison toutes les deux ?|Oui, le bien et le mal dépendent de la culture|Oui, si toutes deux respectent certaines limites universelles|Non, les mêmes principes valent partout malgré les circonstances|J’ignore si des normes universelles existent",
+  "Mort|Que reste-t-il après la mort ?|Un moi qui vit auprès de Dieu|Une continuité entre les vies, avec une libération possible|Un lien entre vivants et ancêtres|Je laisse la question ouverte et me concentre sur cette vie|Notre influence sur autrui, sans conscience",
+  "Égalité|Femmes et hommes devraient-ils avoir les mêmes possibilités de diriger une communauté religieuse ?|Oui, toutes les fonctions devraient être ouvertes aux deux|Les deux peuvent diriger, avec certaines fonctions réservées|Chaque communauté locale devrait décider|Je préfère un groupe sans dirigeants officiels",
+  "Éthique|Qu’est-ce qu’une vie bonne, même si personne n’en entend parler ?|Servir autrui par dévotion|Causer le moins de souffrance possible|Rendre le monde un peu plus juste|Vivre en harmonie avec la nature",
+  "Autorité|Si des personnes sincères s’opposent, quel avis doit primer ?|Celui d’une personne ou d’un conseil investi d’une autorité spirituelle|Celui de spécialistes de la tradition|Celui de la communauté après avoir écouté chacun|Celui des anciens dépositaires du savoir|Le jugement réfléchi de chacun",
+  "Famille|Si votre couple avait deux croyances différentes, comment élèveriez-vous vos enfants ?|Dans une foi, en respectant l’autre|En pratiquant les deux à la maison|En présentant plusieurs croyances et en les laissant choisir|Sans religion, sauf à leur demande",
+  "Rite|Une cérémonie peut-elle avoir de la valeur si vous doutez des croyances qui la fondent ?|Oui, le sacré peut dépasser ma compréhension|Seulement si j’assume mon engagement|Oui, elle me relie aux générations précédentes|Oui, un symbole peut exprimer une vérité sans être littéral|Je préfère marquer l’occasion à ma façon",
+  "Interprétation|Comment trancher entre plusieurs lectures plausibles d’un récit sacré ?|En débattre ouvertement|Partir du sens premier des mots|Examiner les lectures des générations passées|Consulter une personne chargée de transmettre la tradition|Laisser chaque lecteur trouver son propre sens",
+  "Devoir|Que devons-nous encore aux morts ?|Un récit fidèle de leur vie|Rester à l’écoute de leurs conseils|Continuer à veiller sur eux par des offrandes|Prier pour eux|Poursuivre les projets qui leur tenaient à cœur",
+  "Mariage|Un couple de même sexe souhaite se marier dans votre communauté. Que faire ?|Offrir la même cérémonie qu’aux autres couples|Laisser chaque communauté locale décider|Accueillir le couple mais réserver le mariage religieux aux couples homme-femme|Confier tous les mariages aux autorités civiles",
+  "Appartenance|Qu’est-ce qui devrait unir une communauté en désaccord ?|Une foi et un culte communs|La volonté de décider ensemble|Une histoire et des coutumes communes|L’envie de continuer à réfléchir ensemble|L’amitié me suffit",
+  "Entraide|Des familles du quartier n’ont plus de quoi manger. Quelle priorité pour votre communauté ?|Demander une part fixe de leurs revenus à ceux qui le peuvent|Organiser un repas gratuit partagé|Laisser chacun décider discrètement de son don|Militer pour de meilleurs salaires ou des aides sociales",
+  "Héritage|Quel lien avec le passé vous attire le plus ?|Comprendre les pratiques d’une époque précise|Faire revivre des coutumes dans une nouvelle communauté|Préserver une tradition vivante liée à un peuple et à un lieu|Partager une foi qui traverse les cultures|Construire ma propre vision sans filiation religieuse",
+  "Direction|Quel modèle de direction spirituelle préférez-vous ?|Une communauté mondiale avec un seul chef spirituel|Des communautés autonomes dont les responsables décident ensemble|Un groupe local autonome exigeant un engagement personnel|Des responsables qui encouragent l’expression spontanée d’intuitions spirituelles|Une écoute mutuelle sans orateur désigné",
+  "Interprétation|Face à un problème nouveau, qui devrait interpréter un enseignement ancien ?|Des spécialistes qui comparent les cas et envisagent des exceptions|Des spécialistes de la vie de la première communauté|Des spécialistes des enseignements d’une lignée de guides vénérés|Un guide vivant dont la charge se transmet dans la famille",
+  "Réciprocité|Quels devoirs pourrions-nous avoir envers ce qui nous dépasse ?|Rendre aux puissances qui soutiennent la communauté ce qu’elles nous donnent|Préserver l’ordre cosmique par des actes sacrés|Chercher conseil dans des signes souvent négligés|Veiller sur nos ancêtres|Traiter la nature vivante comme notre famille",
+  "Temps sacré|Qu’est-ce qui rendrait un moment sacré pour vous ?|Une ville remerciant sa divinité protectrice|Une trêve pour célébrer les fruits de la terre|Une famille entretenant la mémoire de ses ancêtres|Renouer des liens de fidélité autour d’un repas|Réfléchir au jugement de notre vie après la mort",
+  "Symboles|D’où vient la force d’un symbole ?|Il accorde nos intentions aux cycles naturels|Il renoue avec des pratiques oubliées|Il exprime notre lien avec la nature|Il fait d’un geste de désobéissance une revendication de justice|Il libère des émotions habituellement refoulées",
+  "Indépendance|Qu’attendez-vous d’une contestation de l’autorité religieuse ?|Défendre l’autonomie corporelle, les faits et la compassion|Pouvoir poursuivre mes envies et mes ambitions|Pouvoir faire revivre ou inventer des rites|Rester sans appartenance religieuse",
+  "Que vous inspirerait cet engagement ?|De l’enthousiasme, je l’accepterais volontiers|L’idéal m’attire, la règle stricte me gêne|Je le respecte chez les autres, mais j’hésiterais à le suivre|L’idée même me dérange",
+  "Temps|Réserver régulièrement du temps sans travail ni courses, quitte à refuser un travail rémunéré.|Judaïsme|Exode 20, 8–11|Repos hebdomadaire|Consacrer le septième jour au repos. Le sabbat inclut les membres du foyer. Les chrétiens interprètent ce texte de diverses façons.",
+  "Dévotion|Chaque année, pendant une période donnée, renoncer ensemble à un confort quotidien par dévotion.|Islam|Coran 2, 183–187|Jeûne|Pendant le ramadan, s’abstenir de manger et de boire de l’aube au coucher du soleil, avec des dispenses en cas de maladie ou de voyage.",
+  "Bienveillance|Souhaiter du bien à quelqu’un qui vous a fait du tort exprès, même sans excuses.|Christianisme|Matthieu 5, 44|Amour des ennemis|Dans le sermon sur la montagne, Jésus invite à aimer ses ennemis et à prier pour ses persécuteurs.",
+  "Lucidité|Renoncer à un plaisir qui risque de troubler votre jugement, même quand vous pensez vous maîtriser.|Bouddhisme|Cinquième précepte|Substances intoxicantes|Éviter ce qui altère le discernement. Les pratiques des laïcs varient.",
+  "Culte|Quel moment d’une réunion compterait le plus pour vous ?|Recevoir un sacrement commun à une Église mondiale|Chanter une liturgie transmise de génération en génération|Écouter l’explication d’un texte et décider comment le vivre|Être témoin d’un don spirituel inattendu comme une guérison|Attendre en silence que quelqu’un se sente appelé à parler",
+  "Engagement|Quel serait un tournant dans votre vie spirituelle ?|Confirmer ma place dans une Église unie autour d’une autorité doctrinale|Grandir dans les rites anciens d’une Église locale|Choisir le baptême après une profession de foi|Ressentir une effusion de l’Esprit|Discerner avec d’autres un appel intérieur",
+  "Précédent|Une règle ancienne paraît injuste dans un cas rare. Quel précédent chercher ?|Une exception plus fidèle au but de la règle|La coutume de la communauté d’origine dans sa ville|L’avis d’un spécialiste des enseignements d’une lignée de guides|L’interprétation du chef actuel de ma communauté",
+  "Continuité|Que privilégier pour préserver une tradition quand la société change ?|Des juristes confrontant les principes à des cas hypothétiques|La mémoire des pratiques des premières générations|Un savant qualifié en attendant le retour d’un guide spirituel|Un successeur spirituel vivant",
+  "Judaïsme|Étude de la Torah, débat, vie communautaire et calendrier commun. La pratique varie selon les communautés.",
+  "Hindouisme|Dévotion, méditation, textes variés et libération du cycle des renaissances se déclinent en de nombreuses écoles.",
+  "Bouddhisme|Méditation, compassion et libération des renaissances. Certaines écoles privilégient la dévotion, d’autres approches laïques écartent la renaissance.",
+  "Sikhisme|Dévotion à un Dieu unique, souvenir du divin, lecture du Guru Granth Sahib et service communautaire.",
+  "Jaïnisme|Non-violence envers le vivant, discipline et libération. Les vœux monastiques diffèrent des engagements laïcs.",
+  "Taoïsme|Harmonie avec le Tao, contemplation et rites. Les courants philosophiques et les temples ont des pratiques diverses.",
+  "Shinto|Sanctuaires, fêtes et respect des kami liés aux lieux et à la nature. La participation peut aussi être culturelle.",
+  "Foi bahá’íe|Unité de Dieu et de l’humanité, origine commune des religions, prière et service.",
+  "Rastafari|Né en Jamaïque dans les années 1930, ce mouvement associe Jah, identité africaine, résistance à l’oppression et discussions collectives. Les avis divergent sur la divinité de Haïlé Sélassié.",
+  "Universalisme unitarien|Vie communautaire, liberté de conscience et justice sociale accueillent des convictions religieuses et humanistes.",
+  "Sans religion|Sans affiliation, vous gardez toute liberté sur le divin, l’éthique, la spiritualité et les liens sociaux.",
+  "Catholicisme romain|L’eucharistie est au cœur de la messe. Les évêques enseignent en communion avec le pape, garant de l’unité.",
+  "Christianisme orthodoxe|Icônes, chants et divine liturgie relient des Églises autonomes par leurs évêques et leurs sacrements.",
+  "Christianisme baptiste|Profession de foi avant le baptême, prédication biblique et autonomie locale. Les avis sur le ministère féminin et le mariage varient.",
+  "Pentecôtisme classique|Prière et dons de l’Esprit, dont les langues et la prophétie. Profil inspiré des Assemblées de Dieu.",
+  "Quakers chrétiens sans liturgie fixée|Dans le silence, chacun peut se sentir appelé à parler. Les questions sociales reflètent les quakers britanniques.",
+  "Islam sunnite · école hanafite|L’analogie et la préférence juridique permettent des exceptions motivées. Ce profil retient une conception traditionnelle du culte mixte et du mariage.",
+  "Islam sunnite · école malikite|Cette école juridique privilégie la pratique transmise à Médine. Profil traditionnel pour le culte mixte et le mariage.",
+  "Islam chiite duodécimain|Douze imams. Pendant l’occultation du dernier, les usulis consultent des savants qualifiés. Profil traditionnel pour le culte et le mariage.",
+  "Ismaélisme nizârite|Un imam vivant, héritier de sa lignée, interprète la foi pour le présent. D’autres ismaéliens s’organisent autrement.",
+  "Religion nordique ancienne|Dans la Scandinavie viking, le blót pouvait réunir offrandes, banquets et toasts. Ce profil concerne les pratiques historiques.",
+  "Religion d’État aztèque (mexica)|À Tenochtitlan, le Grand Temple honorait Tlaloc et Huitzilopochtli. Les rites incluaient des sacrifices humains. Le score mesure l’intérêt cérémoniel sans supposer d’adhésion à la violence.",
+  "Religion de l’Égypte antique|Ce profil funéraire évoque Maât, la vérité et l’ordre, et la pesée du cœur. Les croyances ont changé au fil des millénaires.",
+  "Chine des Shang · culte royal des ancêtres|Les devins interprétaient les fissures d’os ou de carapaces chauffés. Les sources royales éclairent peu la vie populaire.",
+  "Chine des Han · rites funéraires|Des familles déposaient des maisons et greniers miniatures dans les tombes pour subvenir aux besoins des morts.",
+  "Religion civique grecque antique|Les fêtes, processions et offrandes aux divinités protectrices liaient la cité au culte. Les rites privés pouvaient différer.",
+  "Traditions yorùbá · Ifá|En Afrique de l’Ouest et dans la diaspora, la divination mobilise un vaste répertoire oral de vers. Ifá est une tradition parmi d’autres.",
+  "Traditions māories · whakapapa et atua|En Nouvelle-Zélande, la généalogie relie les personnes aux atua, aux forêts et aux mers. Les usages varient selon les iwi et hapū.",
+  "Traditions autochtones hawaïennes · Makahiki|Le lever des Pléiades annonce une saison dédiée à Lono, avec offrandes de récolte, jeux et repos.",
+  "Wicca|Magie rituelle, saisons et nature sacrée. Certains honorent une Déesse et un Dieu, d’autres pratiquent en solitaire.",
+  "Néopaganisme germanique|Renaissance moderne de traditions germaniques et nordiques, offrandes, réciprocité et ancêtres. Le degré de reconstruction varie.",
+  "Druidisme moderne|Fêtes saisonnières, poésie et soin de la nature, avec des visions diverses du divin.",
+  "Satanisme humaniste · The Satanic Temple|Satan symbolise la résistance à l’arbitraire. Compassion, autonomie corporelle, justice et ouverture aux preuves scientifiques.",
+  "Satanisme de LaVey · Church of Satan|Satan symbolise l’individualisme, la fierté et les plaisirs terrestres. Les rites peuvent libérer les émotions dans cette tradition athée.",
+  "Langue|Mode d’emploi|Fermer|Compris|Vos réponses restent dans ce navigateur.|Question|Choisissez la réponse qui vous correspond le mieux.|Choisissez la réponse la plus proche ou passez la question.|Retour|Passer|Suivant|Voir les résultats",
+  "Origine des enseignements|Question passée|Votre réaction|Comparaison facultative|Pour aller plus loin|Répondez à une ou deux questions. Touchez à nouveau une réponse pour l’effacer.|Garder les réponses initiales|Revoir les questions complémentaires|Affiner avec deux questions facultatives",
+  "Trop peu de réponses pour conclure|Quasi-égalité|Avance fragile|Avance nette|Avance modérée|Aucune réponse|Premiers résultats|Profils proches|Ces profils sont à trois points de pourcentage ou moins du premier.|Retirer une réponse pourrait changer le résultat.|Répondez à davantage de questions pour départager les profils.|Le même profil reste en tête quelle que soit la réponse retirée.",
+  "Réponses|Compléments|Répondez à quelques questions générales pour comparer les traditions.|Ce classement repose sur peu de réponses.|Le total possible est identique pour tous. Une question sans lien clair vaut un point neutre. Le pourcentage indique une affinité, pas une probabilité. Le filtre conserve les rangs. Ouvrez un profil pour voir le détail. Les pratiques sociales varient. Les profils historiques décrivent le passé. Une affinité ne confère ni appartenance ni droit de pratiquer un rite.",
+  "Afficher|Tous les profils|Non classé|Aucune réponse pertinente.|Directes|Neutres|Points|Points neutres|En savoir plus|Faible affinité|Affinité partielle|Forte affinité|Revoir les réponses|Recommencer",
+  "Traditions vivantes|Sans affiliation|Christianisme|Islam|Traditions historiques|Traditions autochtones|Paganisme moderne|Satanisme non théiste",
+  "Pour chacune des 30 questions, choisissez la réponse qui vous correspond le mieux. Vous pouvez passer ou revenir en arrière. Actualiser la page efface les réponses conservées en mémoire.|L’IA a créé Religion Shopper, ses questions, ses 34 profils et ses règles de calcul. Ces portraits sont schématiques. Les pratiques varient même au sein d’une communauté.|Calcul des scores|Accord fort, partiel ou faible : 2, 1 ou 0 point. Sans lien clair, un point neutre rapproche le score de 50 %. Les questions passées ne comptent pas. Sans réponse pertinente, le profil reste non classé.|Les quatre derniers scénarios illustrent des enseignements révélés avec leurs sources dans les résultats. Ils comptent directement pour la tradition concernée et restent neutres pour les autres.|Les profils à trois points de pourcentage ou moins du premier partagent sa place. La confiance dépend du nombre de réponses pertinentes, de l’écart et de l’effet du retrait d’une réponse. Revoir le quiz efface les deux réponses complémentaires facultatives proposées en cas de proximité.|Nos essais|L’IA a incarné 20 personnages fictifs, dont deux catholiques aux opinions sociales différentes. Nous avons enregistré leurs réponses avant le calcul. La tradition prévue arrivait en tête dans 17 cas sur 20, puis dans les 20 après ajustement avec les mêmes réponses. Trois résultats étaient assez serrés pour partager la première place.|En retirant une réponse à la fois, nous avons obtenu 541 victoires et 8 égalités sur 549 essais. Ces personnages ont aussi servi à régler le quiz. Les résultats ne mesurent donc pas la précision auprès de personnes réelles."
+ ],
+ de:[
+  "Ungewissheit|Wie gut kommen Sie damit zurecht, wenn Ihr Weltbild große Lebensfragen offenlässt?|Sehr gut. Lieber eine offene Frage als eine voreilige Antwort|Ganz gut, solange ich Orientierung für mein Leben habe|Bei einigen Grundfragen wünsche ich Gewissheit|Das Geheimnisvolle hat für mich einen eigenen Wert|Ich möchte schlüssig verstehen, warum wir hier sind und wohin wir gehen",
+  "Vernunft|Wie wichtig ist eine rationale Erklärung, bevor Sie etwas glauben?|Unverzichtbar. Andere müssen meine Gründe prüfen können|Es muss logisch stimmig sein, auch ohne Beweis|Eigene Erfahrungen können mich auch ohne Erklärung überzeugen|Ich kann auf Offenbarung oder Tradition vertrauen, bevor ich sie verstehe|Eine Metapher kann wertvoll sein, ohne eine Tatsache zu beschreiben",
+  "Sinn|Woher kommt der Sinn eines Lebens?|Wir entdecken eine vorgegebene Bestimmung|Aus Beziehungen und Verantwortung|Aus dem Verständnis unserer selbst und unseres Leidens|Aus der Verbindung zum Heiligen|Wir geben dem Leben selbst Sinn",
+  "Wirklichkeit|Was steht Ihrer Ansicht nach hinter dem Universum?|Ein persönlicher Gott|Mehrere Gottheiten oder Erscheinungsformen des Göttlichen|Eine tiefe Einheit oder heilige Ordnung|Ich brauche keinen Schöpfer anzunehmen|Das lasse ich offen",
+  "Wahrheitssuche|Zwei Lehrende widersprechen sich. Was wiegt für Sie am schwersten?|Unabhängig überprüfbare Belege|Meine Erfahrung mit beiden Praktiken|Die Übereinstimmung mit einer Offenbarung, der ich vertraue|Das stärkste Argument nach offener Debatte",
+  "Skepsis|Eine Lehrperson führt eine erstaunliche Genesung auf ein Ritual zurück. Wie sollte die Gruppe reagieren?|Alltägliche Erklärungen suchen und fragen, was die Behauptung widerlegen würde|Zuhören und die Ursache offenlassen|Die Bedeutung für unseren Glauben erkunden|Jeden selbst urteilen lassen",
+  "Ehrlichkeit|Sie sollen etwas bekennen, das Sie nicht mehr glauben. Was schulden Sie der Gemeinschaft?|Offenen Widerspruch|Eine Erklärung, was ich symbolisch noch bejahen kann|Höfliches Schweigen, bis ich meine Zweifel geklärt habe|Ich sollte auch ohne Bekenntnis dazugehören dürfen",
+  "Moral|Zwei Gesellschaften bewerten dieselbe Tat unterschiedlich. Können beide recht haben?|Ja, Gut und Böse hängen von der Kultur ab|Ja, sofern beide allgemeine Grenzen achten|Nein, dieselben Grundsätze gelten überall trotz unterschiedlicher Umstände|Ich weiß nicht, ob es allgemeingültige Maßstäbe gibt",
+  "Sterblichkeit|Was bleibt nach dem Tod?|Ein Ich, das bei Gott weiterlebt|Ein Zusammenhang zwischen mehreren Leben mit der Möglichkeit der Befreiung|Ein Band zwischen Lebenden und Vorfahren|Ich lasse das offen und konzentriere mich auf dieses Leben|Unser Einfluss auf andere, aber kein Bewusstsein",
+  "Geschlechterrollen|Sollten Frauen und Männer dieselben Chancen auf religiöse Leitungsämter haben?|Ja, alle Ämter sollten beiden offenstehen|Beide sollten leiten können, einzelne Ämter dürfen vorbehalten bleiben|Jede Ortsgemeinde sollte selbst entscheiden|Ich bevorzuge eine Gruppe ohne formelle Leitung",
+  "Ethik|Was macht ein gutes Leben aus, selbst wenn niemand davon erfährt?|Anderen aus Hingabe dienen|Möglichst wenig Leid verursachen|Die Welt etwas gerechter machen|Im Einklang mit der Natur leben",
+  "Autorität|Aufrichtige Menschen sind uneins. Wessen Urteil sollte am meisten zählen?|Das einer geistlichen Autorität oder eines Rats|Das von Fachleuten für die Auslegung der Tradition|Das der Gemeinschaft, nachdem alle zu Wort kamen|Das der Ältesten mit überliefertem Wissen|Das wohlüberlegte Urteil jedes Einzelnen",
+  "Familie|Wie würden Sie Kinder erziehen, wenn Sie als Paar unterschiedliche Überzeugungen hätten?|In einem Glauben verwurzeln und den anderen achten|Beide Traditionen zu Hause leben|Verschiedene Glaubensrichtungen vorstellen und die Kinder entscheiden lassen|Ohne Religion, solange sie nicht danach fragen",
+  "Rituale|Kann eine Zeremonie trotz Zweifeln am Glauben wertvoll sein?|Ja, Heiliges kann mein Verständnis übersteigen|Nur wenn ich hinter meinem Versprechen stehe|Ja, sie verbindet mich mit früheren Generationen|Ja, ein Symbol kann etwas Wahres ausdrücken, ohne wörtlich zu stimmen|Ich gestalte den Anlass lieber selbst",
+  "Auslegung|Eine heilige Geschichte hat mehrere plausible Deutungen. Wie entscheiden wir?|Die Lesarten offen diskutieren|Vom Wortlaut ausgehen|Frühere Auslegungen untersuchen|Jemanden fragen, der die Tradition weitergibt|Jeder darf eine eigene Bedeutung finden",
+  "Pflicht|Was schulden wir den Toten?|Eine ehrliche Erinnerung an ihr Leben|Offenheit für ihren Rat|Weitere Fürsorge durch Gaben|Gebete für ihr Wohlergehen|Ihre Anliegen weiterführen",
+  "Ehe|Ein gleichgeschlechtliches Paar möchte in Ihrer Gemeinde heiraten. Was sollte geschehen?|Dieselbe Trauung wie für jedes andere Paar|Die Ortsgemeinde entscheidet|Das Paar willkommen heißen, aber religiöse Trauungen Mann und Frau vorbehalten|Eheschließungen für alle den Standesämtern überlassen",
+  "Zugehörigkeit|Was sollte eine Gemeinschaft bei Meinungsverschiedenheiten zusammenhalten?|Gemeinsamer Glaube und Gottesdienst|Die Verpflichtung, gemeinsam zu entscheiden|Geschichte und örtliche Bräuche|Die Bereitschaft, gemeinsam weiterzufragen|Freundschaft reicht mir",
+  "Hilfe|Mehrere Familien können sich keine Lebensmittel leisten. Was sollte Ihre Gemeinschaft zuerst tun?|Wer kann, gibt einen festen Einkommensanteil|Ein kostenloses gemeinsames Essen organisieren|Jeder bestimmt seine Spende selbst im Stillen|Sich für bessere Löhne oder Sozialleistungen einsetzen",
+  "Vergangenheit|Welcher Bezug zur Vergangenheit interessiert Sie am meisten?|Die Praxis einer bestimmten Epoche verstehen|Alte Bräuche in einer neuen Gemeinschaft wiederbeleben|Eine lebendige Tradition eines Volkes und Ortes bewahren|Einen kulturübergreifenden Glauben leben|Meine eigene Sicht ohne religiöse Bindung entwickeln",
+  "Leitung|Welche geistliche Leitung spricht Sie an?|Eine weltweite Gemeinschaft mit einem Oberhaupt|Eigenständige Gemeinden, deren Leitungen gemeinsam entscheiden|Eine selbstverwaltete Ortsgruppe mit persönlicher Verpflichtung|Leitende, die spontane geistliche Eingebungen fördern|Gemeinsames Zuhören ohne feste Redner",
+  "Auslegung|Wer sollte alte Lehren auf neue Probleme anwenden?|Gelehrte, die Fälle vergleichen und Ausnahmen prüfen|Gelehrte, die das Leben der ersten Gemeinde betrachten|Gelehrte, die den Lehren einer verehrten Reihe von geistlichen Führern folgen|Eine lebende Leitfigur mit vererbtem Amt",
+  "Gegenseitigkeit|Welche Pflicht haben wir gegenüber dem, was über uns hinausgeht?|Den Mächten etwas zurückgeben, die uns tragen|Die kosmische Ordnung durch heilige Handlungen erhalten|Auf Hinweise in unscheinbaren Zeichen achten|Für die Vorfahren sorgen|Die Natur als Verwandtschaft betrachten",
+  "Heilige Zeit|Was macht einen Anlass für Sie heilig?|Eine Stadt dankt ihrer Schutzgottheit|Eine Waffenruhe zum Erntedank|Eine Familie hält das Andenken ihrer Vorfahren wach|Ein gemeinsames Mahl erneuert die Treue|Über das Urteil nach dem Tod nachdenken",
+  "Symbole|Was gibt einem Symbol Kraft?|Es verbindet Absichten mit natürlichen Zyklen|Es belebt vergessene Praktiken|Es beschreibt unser Verhältnis zur Natur in Worten oder Bildern|Es macht aus Ungehorsam eine Forderung nach Gerechtigkeit|Es bringt unterdrückte Gefühle zum Ausdruck",
+  "Unabhängigkeit|Was sollte Kritik an religiöser Autorität bewirken?|Körperliche Selbstbestimmung schützen und Raum für Belege und Mitgefühl schaffen|Eigene Interessen, Freuden und Ziele verfolgen können|Alte Riten wiederbeleben oder neue erfinden können|Ohne religiöse Zugehörigkeit leben können",
+  "Wie fühlen Sie sich bei dieser Verpflichtung?|Sie begeistert mich. Ich würde sie gern eingehen|Das Ideal gefällt mir, eine strenge Regel weniger|Für andere in Ordnung, selbst zögere ich|Schon die Idee widerstrebt mir",
+  "Zeit|Regelmäßig Zeit ohne Arbeit und Besorgungen einplanen, auch wenn dadurch Einkommen wegfällt.|Judentum|Exodus 20,8–11|Wöchentliche Ruhe|Jeden siebten Tag heiligen und ruhen. Das Sabbatgebot gilt auch für den Haushalt. Christen deuten es unterschiedlich.",
+  "Hingabe|Jedes Jahr eine Zeit lang gemeinsam aus Hingabe auf einen Alltagskomfort verzichten.|Islam|Koran 2,183–187|Fasten|Im Ramadan von der Morgendämmerung bis Sonnenuntergang weder essen noch trinken. Ausnahmen gelten etwa bei Krankheit oder Reisen.",
+  "Wohlwollen|Menschen Gutes wünschen, die Ihnen absichtlich geschadet haben, selbst ohne Entschuldigung.|Christentum|Matthäus 5,44|Feindesliebe|In der Bergpredigt fordert Jesus dazu auf, Feinde zu lieben und für Verfolger zu beten.",
+  "Klarheit|Auf einen Genuss verzichten, der das Urteilsvermögen trüben kann, auch wenn Sie sich sicher fühlen.|Buddhismus|Fünfte Übungsregel|Rauschmittel|Mittel meiden, die das Urteil beeinträchtigen. Laien handhaben diese Regel unterschiedlich.",
+  "Gottesdienst|Welcher Moment einer Zusammenkunft wäre Ihnen am wichtigsten?|Ein Sakrament der weltweiten Kirche empfangen|Eine überlieferte Liturgie mitsingen|Eine Auslegung hören und überlegen, wie ich danach leben kann|Eine unerwartete Geistesgabe wie Heilung erleben|Schweigen, bis sich jemand zum Sprechen berufen fühlt",
+  "Bindung|Was wäre ein geistlicher Wendepunkt für Sie?|Meinen Platz in einer Kirche mit zentralem Lehramt bestätigen|Durch alte Riten in einer Ortskirche geistlich wachsen|Nach persönlichem Bekenntnis die Taufe wählen|Ein besonderes Wirken des Geistes erleben|Mit anderen einen inneren Ruf erkennen",
+  "Präzedenzfall|Eine alte Regel wirkt im Sonderfall ungerecht. Welches Vorbild suchen Sie?|Eine Ausnahme, die dem Zweck besser dient|Den Brauch der ersten Gemeinde in ihrer Heimatstadt|Das Urteil eines Gelehrten einer historischen Lehrtradition|Eine aktuelle Deutung des lebenden Oberhaupts",
+  "Fortbestand|Wie bleibt eine Tradition im Wandel erhalten?|Rechtsgelehrte prüfen Grundsätze an hypothetischen Fällen|Die Praxis der ersten Generationen dokumentieren|Bis zur Rückkehr eines geistlichen Führers einem Gelehrten folgen|Rat bei einem heutigen geistlichen Nachfolger suchen",
+  "Judentum|Torastudium, Diskussion, Gemeinschaft und ein gemeinsamer Festkalender. Praxis und Auslegung variieren.",
+  "Hinduismus|Hingabe, Meditation, vielfältige Schriften und Befreiung aus dem Kreislauf der Wiedergeburten prägen unterschiedliche Schulen.",
+  "Buddhismus|Meditation, Mitgefühl und Befreiung. Einige Schulen betonen Hingabe, säkulare Ansätze lassen die Wiedergeburt teils offen.",
+  "Sikhismus|Hingabe an einen Gott, Gedenken an das Göttliche, Guru Granth Sahib und Dienst an der Gemeinschaft.",
+  "Jainismus|Gewaltlosigkeit gegenüber Lebewesen, Selbstdisziplin und Befreiung. Für Laien und Ordensleute gelten unterschiedliche Verpflichtungen.",
+  "Daoismus|Einklang mit dem Dao, Betrachtung und Rituale. Philosophische Schulen und Tempeltraditionen unterscheiden sich.",
+  "Shintō|Schreinbesuche, Feste und Achtung vor den Kami bestimmter Orte und Naturerscheinungen. Teilnahme kann auch kulturell sein.",
+  "Bahá’í-Religion|Ein Gott, die Einheit der Menschheit und der gemeinsame Ursprung der Religionen sowie Gebet und Dienst.",
+  "Rastafari|In den 1930er Jahren in Jamaika entstanden. Hingabe an Jah, afrikanische Identität, Widerstand gegen Unterdrückung und gemeinsames Nachdenken. Ansichten zu Haile Selassies Göttlichkeit variieren.",
+  "Unitarischer Universalismus|Gemeindeleben, Glaubensfreiheit und soziale Gerechtigkeit verbinden religiöse und humanistische Überzeugungen.",
+  "Keine Religion|Ohne religiöse Bindung bleiben Gottesfrage, Spiritualität, ethisches Engagement und Gemeinschaft Ihnen überlassen.",
+  "Römisch-katholische Kirche|Die Eucharistie steht im Zentrum der Messe. Die Bischöfe lehren in Gemeinschaft mit dem Papst, der eine besondere Autorität hat.",
+  "Östlich-orthodoxes Christentum|Ikonen, Gesang und göttliche Liturgie prägen den Gottesdienst. Eigenständige Kirchen teilen durch ihre Bischöfe ein sakramentales Leben.",
+  "Baptismus|Persönliches Bekenntnis vor der Taufe, biblische Predigt und selbstständige Gemeinden. Ansichten zu Frauen im Amt und Ehe variieren.",
+  "Klassische Pfingstbewegung|Gebet und Geistesgaben wie Zungenrede und Prophetie. Vorbild sind die Assemblies of God.",
+  "Christliche Quäker mit freier Andacht|In der Stille kann sich jeder zum Sprechen berufen fühlen. Die sozialen Fragen orientieren sich an britischen Quäkern.",
+  "Sunnitischer Islam · hanafitische Schule|Analogieschlüsse und juristische Abwägung erlauben begründete Ausnahmen. Traditionelle Sicht auf gemischtes Gebet und Ehe.",
+  "Sunnitischer Islam · malikitische Schule|Besonderes Gewicht hat die überlieferte Praxis Medinas. Traditionelle Sicht auf gemischtes Gebet und Ehe.",
+  "Zwölfer-Schia|Zwölf Imame. In der Verborgenheit des letzten folgen Usuliten qualifizierten Gelehrten. Traditionelles Profil für Gebet und Ehe.",
+  "Nizaritisches Ismailitentum|Ein lebender Imam in erblicher Nachfolge deutet den Glauben für die Gegenwart. Andere ismailitische Gemeinschaften sind anders organisiert.",
+  "Altnordische Religion|Im wikingerzeitlichen Skandinavien konnten Opfergaben, Festmahl und Trinksprüche zum Blót gehören. Hier geht es um historische Bräuche.",
+  "Staatsreligion der Mexica (Azteken)|Der Haupttempel in Tenochtitlan ehrte Tlaloc und Huitzilopochtli. Es gab Menschenopfer. Die Wertung unterstellt keine Zustimmung zu Gewalt.",
+  "Altägyptische Religion|Im Mittelpunkt stehen Maat als Wahrheit und Ordnung sowie das Wiegen des Herzens nach dem Tod. Die Religion wandelte sich über Jahrtausende.",
+  "Shang-China · königlicher Ahnenkult|Am Hof deuteten Wahrsager Risse in erhitzten Knochen oder Panzern. Die Quellen verraten wenig über einfache Haushalte.",
+  "Han-China · Bestattungskultur|Manche Familien gaben den Toten Miniaturhäuser und Speicher zur Versorgung im Jenseits mit.",
+  "Bürgerkulte der griechischen Antike|Feste, Prozessionen und Gaben für Schutzgottheiten verbanden Kult und Stadtleben. Hauskulte und Mysterien unterschieden sich davon.",
+  "Yorùbá-Traditionen · Ifá|In Westafrika und der Diaspora deuten ausgebildete Personen Zeichen mit einem großen mündlichen Versbestand. Ifá ist eine von vielen Traditionen.",
+  "Māori-Traditionen · Whakapapa und Atua|In Aotearoa Neuseeland verbindet Abstammung Menschen mit Atua, Wäldern und Meeren. Iwi und Hapū pflegen unterschiedliche Bräuche.",
+  "Indigene Traditionen Hawaiis · Makahiki|Der Aufgang der Plejaden eröffnet eine Zeit für Lono mit Erntegaben, Spielen und Ruhe.",
+  "Wicca|Rituelle Magie, Jahreskreis und heilige Natur. Manche verehren Göttin und Gott, andere praktizieren allein.",
+  "Modernes germanisches Heidentum|Wiederbelebung nordischer und germanischer Traditionen mit Gaben, Gegenseitigkeit und Ahnenverehrung. Die Rekonstruktion ist unterschiedlich eng.",
+  "Modernes Druidentum|Jahresfeste, Dichtung und Naturschutz bei unterschiedlichen Vorstellungen vom Göttlichen.",
+  "Humanistischer Satanismus · The Satanic Temple|Satan steht für Widerstand gegen Willkür. Mitgefühl, Selbstbestimmung, Gerechtigkeit und wissenschaftliche Erkenntnisse sind zentral.",
+  "LaVey-Satanismus · Church of Satan|Satan symbolisiert Individualismus, Stolz und Lebensgenuss. Rituale können in dieser atheistischen Tradition Gefühle freisetzen.",
+  "Sprache|So funktioniert’s|Schließen|Verstanden|Ihre Antworten bleiben in diesem Browser.|Frage|Wählen Sie, was am besten zu Ihnen passt.|Wählen Sie die passendste Antwort oder überspringen Sie die Frage.|Zurück|Überspringen|Weiter|Ergebnisse",
+  "Herkunft der Lehren|Übersprungen|Ihre Reaktion|Freiwilliger Vergleich|Genauer hinsehen|Beantworten Sie eine oder beide Fragen. Erneutes Auswählen löscht die Antwort.|Ursprüngliche Antworten nutzen|Zusatzfragen prüfen|Mit zwei Zusatzfragen verfeinern",
+  "Zu wenige Antworten für ein sicheres Ergebnis|Nahezu gleichauf|Unsicherer Vorsprung|Klarer Vorsprung|Mäßiger Vorsprung|Noch keine Antworten|Erste Ergebnisse|Enge Übereinstimmungen|Diese Profile liegen höchstens drei Prozentpunkte hinter dem höchsten Wert.|Ohne eine Antwort könnte ein anderes Profil vorn liegen.|Weitere Antworten helfen beim Vergleich.|Unabhängig davon, welche einzelne Antwort entfällt, bleibt das gleiche Profil vorn.",
+  "Beantwortet|Zusatzfragen|Beantworten Sie einige allgemeine Fragen zum Vergleich.|Bei so wenigen Antworten ist die Rangfolge vorläufig.|Alle Profile haben dieselbe Höchstpunktzahl. Ohne klaren Bezug gibt es einen neutralen Punkt. Prozentwerte zeigen Ähnlichkeit, keine Wahrscheinlichkeit. Filter lassen die Ränge unverändert. Öffnen Sie eine Zeile für Details. Soziale Ansichten variieren. Historische Profile beziehen sich auf die Vergangenheit. Nähe bedeutet weder Mitgliedschaft noch die Erlaubnis, Zeremonien durchzuführen.",
+  "Anzeigen|Alle Profile|Ohne Rang|Noch keine passenden Antworten.|Direkt|Neutral|Punkte|Neutrale Punkte|Mehr erfahren|Geringe Übereinstimmung|Teilweise passend|Gut passend|Antworten prüfen|Neu beginnen",
+  "Lebendige Traditionen|Ohne Zugehörigkeit|Christentum|Islam|Historische Traditionen|Indigene Traditionen|Modernes Heidentum|Nichttheistischer Satanismus",
+  "Bei 30 Fragen können Sie zurückgehen oder Fragen überspringen. Ihre Antworten bleiben im Arbeitsspeicher des Browsers und verschwinden beim Neuladen.|KI erstellte Religion Shopper mit Fragen, 34 Profilen und Bewertungsregeln. Die Profile sind grobe Skizzen. Auch innerhalb einer Gemeinde gibt es Unterschiede.|So zählen die Punkte|Gute, teilweise oder fehlende Übereinstimmung ergibt zwei, einen oder null Punkte. Ein fehlender Bezug zählt als ein neutraler Punkt und zieht das Ergebnis in Richtung 50 %. Übersprungene Fragen zählen nicht. Ohne direkte Antworten bleibt ein Profil ohne Rang.|Die letzten vier Beispiele veranschaulichen Lehren. Ihre Quellen erscheinen im Ergebnis. Sie zählen direkt für die jeweilige Tradition und sonst neutral.|Bis drei Prozentpunkte Abstand teilen sich Profile den ersten Platz. Die Sicherheit hängt von der Zahl relevanter Antworten, dem Abstand und der Wirkung einer ausgelassenen Antwort ab. Bei knappen Ergebnissen sind zwei Zusatzfragen möglich. Die Überprüfung der Hauptfragen setzt sie zurück.|So haben wir getestet|Eine KI beantwortete die Fragen für 20 fiktive Personen, darunter zwei Katholiken mit unterschiedlichen gesellschaftlichen Ansichten. Wir hielten die Antworten vor der Auswertung fest. Das erwartete Profil lag zunächst 17-mal vorn, nach Anpassung mit denselben Antworten 20-mal. Dreimal war der Abstand klein genug für einen geteilten ersten Platz.|Wir ließen jeweils eine Antwort aus. Bei 549 Durchläufen lag das erwartete Profil 541-mal allein vorn und achtmal punktgleich. Da dieselben Beispiele zur Verbesserung dienten, belegt das keine Trefferquote bei echten Menschen."
+ ],
+ es:[
+  "Incertidumbre|¿Cómo te sentirías si tu visión del mundo dejara sin respuesta las grandes preguntas de la vida?|Muy a gusto. Prefiero una pregunta abierta a una respuesta precipitada|Bastante bien, si tengo alguna orientación para vivir|Necesito certezas en algunas cuestiones fundamentales|El misterio tiene valor en sí mismo|Quiero una explicación coherente de por qué estamos aquí y adónde vamos",
+  "Razón|¿Cuánto importa que una creencia tenga sentido racional antes de aceptarla?|Es esencial. Necesito razones que otros puedan examinar|Debe ser lógica aunque no pueda demostrarla|Una experiencia personal puede convencerme sin explicación|Puedo confiar en una revelación o tradición antes de entenderla|Puedo valorar una metáfora sin tomarla como un hecho",
+  "Sentido|¿De dónde viene el sentido de la vida?|De descubrir un propósito que siempre estuvo ahí|De los vínculos y las responsabilidades que nos forman|De entendernos y comprender por qué sufrimos|De una conexión con lo sagrado|Del significado que elegimos darle",
+  "Realidad|¿Qué crees que hay detrás del universo, si es que hay algo?|Un único Dios personal|Varias divinidades o expresiones de lo divino|Una unidad profunda o un orden sagrado|No veo necesario suponer un creador|Dejaría abierta la pregunta",
+  "Verdad|Dos maestros se contradicen. ¿Qué tendría más peso para ti?|Pruebas que otros puedan verificar por su cuenta|Lo que descubra al probar ambas prácticas|La concordancia con una revelación en la que confío|El mejor argumento tras un debate abierto",
+  "Escepticismo|Alguien atribuye una recuperación asombrosa a un ritual. ¿Cómo debería responder el grupo?|Buscar explicaciones corrientes y preguntar qué refutaría la afirmación|Escuchar sin dar por sentada la causa|Explorar su significado dentro de nuestra fe|Dejar que cada persona decida",
+  "Honestidad intelectual|¿Qué le debes a una comunidad que te pide afirmar algo en lo que ya no crees?|Cuestionar la creencia con franqueza|Explicar qué puedo seguir afirmando simbólicamente|Guardar silencio por cortesía mientras aclaro mis dudas|Debería poder pertenecer sin profesar una creencia",
+  "Relativismo moral|Dos sociedades juzgan el mismo acto de forma distinta. ¿Pueden tener razón ambas?|Sí, el bien y el mal dependen de la cultura|Sí, si ambas respetan ciertos límites universales|No, los mismos principios se aplican en todas partes aunque cambien las circunstancias|No sé si existen normas morales universales",
+  "Mortalidad|¿Qué crees que sobrevive a la muerte?|Un yo que sigue viviendo con Dios|Una continuidad entre vidas con posibilidad de liberación|Un vínculo entre vivos y antepasados|Lo dejo abierto y me concentro en esta vida|Nuestra influencia en otros, sin experiencia consciente",
+  "Género|¿Deberían mujeres y hombres tener las mismas oportunidades de dirigir una comunidad religiosa?|Sí, cualquier cargo debería estar abierto a ambos|Ambos pueden dirigir, aunque algunos cargos se reserven a un género|Que decida cada comunidad local|Prefiero un grupo sin líderes formales",
+  "Ética|¿Qué hace buena una vida aunque nadie se entere?|Servir a otros por devoción|Causar el mínimo sufrimiento posible|Hacer el mundo un poco más justo|Vivir en equilibrio con la naturaleza",
+  "Autoridad|Cuando personas sinceras discrepan, ¿qué criterio debería pesar más?|El de una persona o consejo con autoridad espiritual|El de especialistas en interpretar la tradición|El de la comunidad tras escuchar a todos|El de los mayores que conservan saberes heredados|El juicio meditado de cada persona",
+  "Familia|Si tu pareja y tú tuvierais creencias distintas, ¿cómo educaríais a vuestros hijos?|En una fe, respetando la otra|Practicando ambas tradiciones en casa|Presentando varias creencias y dejando que elijan|Sin religión salvo que la pidan",
+  "Ritual|¿Puede tener valor una ceremonia si dudas de las creencias que la sustentan?|Sí, lo sagrado puede superar mi comprensión|Solo si puedo asumir el compromiso que hago|Sí, me conecta con quienes me precedieron|Sí, un símbolo puede expresar una verdad sin ser literal|Prefiero celebrar la ocasión a mi manera",
+  "Interpretación|Si un relato sagrado admite varias lecturas plausibles, ¿cómo decidir su significado?|Debatir las lecturas abiertamente|Empezar por el sentido llano de las palabras|Consultar cómo lo entendieron generaciones anteriores|Preguntar a quien transmite la tradición|Que cada lector encuentre su propio sentido",
+  "Deber|¿Qué seguimos debiendo a los muertos?|Un relato honesto de quiénes fueron|Disposición a escuchar sus consejos|Seguir cuidándolos con regalos u ofrendas|Oraciones por su bienestar|Continuar la labor que les importaba",
+  "Matrimonio|Una pareja del mismo sexo quiere casarse en tu comunidad. ¿Qué debería pasar?|Ofrecer la misma ceremonia que a cualquier pareja|Que decida cada congregación local|Acoger a la pareja pero reservar la boda religiosa a un hombre y una mujer|Dejar todos los matrimonios en manos de las autoridades civiles",
+  "Pertenencia|¿Qué debería mantener unida a una comunidad cuando hay desacuerdos?|Una fe y un culto comunes|El compromiso de decidir juntos|La historia y las costumbres locales|La voluntad de seguir haciéndonos preguntas juntos|Me basta la amistad",
+  "Solidaridad|Varias familias no pueden pagar la comida. ¿Qué debería hacer primero tu comunidad?|Pedir a quienes puedan una parte fija de sus ingresos|Organizar una comida gratuita para todos|Que cada persona decida en privado cuánto dar|Promover cambios salariales o en las ayudas públicas",
+  "Pasado y presente|¿Qué relación con el pasado te interesa más?|Entender las prácticas de una época concreta|Recuperar costumbres antiguas en una comunidad nueva|Mantener viva una tradición ligada a un pueblo y un lugar|Participar en una fe que atraviesa culturas|Formar mi propia visión sin necesidad de un linaje religioso",
+  "Liderazgo|¿Qué modelo de liderazgo espiritual te atrae?|Una comunidad mundial con una sola cabeza espiritual|Comunidades autónomas cuyos líderes deciden juntos|Un grupo local autónomo que pide un compromiso personal|Líderes que fomentan expresiones espontáneas de inspiración espiritual|Escucha compartida sin portavoz designado",
+  "Interpretación|¿A quién seguirías al aplicar una enseñanza antigua a un problema nuevo?|A estudiosos que comparan casos y consideran excepciones|A quienes estudian cómo vivía la primera comunidad|A quienes siguen las enseñanzas de una sucesión de guías venerados|A un guía vivo con una responsabilidad hereditaria",
+  "Reciprocidad|¿Qué obligación podríamos tener hacia algo que nos trasciende?|Corresponder a los poderes que sostienen nuestra comunidad|Mantener el orden del cosmos con actos sagrados|Buscar orientación en señales que podrían pasar inadvertidas|Cuidar a nuestros antepasados|Tratar a la naturaleza como familia",
+  "Tiempo sagrado|¿Qué haría sagrada una ocasión para ti?|Toda una ciudad agradece a su protector|Una tregua para celebrar los frutos de la tierra|Una familia conserva la memoria de sus antepasados|Renovar lazos de lealtad compartiendo una comida|Reflexionar sobre el juicio de una vida tras la muerte",
+  "Símbolos|¿Qué da fuerza a un símbolo?|Armoniza nuestras intenciones con los ciclos naturales|Recupera prácticas olvidadas|Expresa nuestro vínculo con la naturaleza en palabras o imágenes|Convierte la desobediencia en una exigencia de justicia|Permite expresar emociones que solemos reprimir",
+  "Independencia|¿Qué querrías lograr al cuestionar la autoridad religiosa?|Proteger la autonomía corporal y dar cabida a las pruebas y la compasión|Perseguir libremente mis intereses, placeres y ambiciones|Poder recuperar o inventar prácticas sagradas|Vivir sin afiliación religiosa",
+  "¿Cómo te sentirías ante este compromiso?|Me inspira y lo asumiría con gusto|El ideal me atrae, pero me incomoda una regla estricta|Lo respeto en otros, pero dudaría en hacerlo|Estoy en desacuerdo con la idea misma",
+  "Tiempo|Reservar tiempo regularmente sin trabajo ni recados, aunque implique rechazar trabajo remunerado.|Judaísmo|Éxodo 20, 8–11|Descanso semanal|Santificar el séptimo día y descansar. El descanso sabático incluye a toda la casa. Los cristianos lo interpretan de distintas maneras.",
+  "Devoción|Renunciar junto con otros a una comodidad cotidiana durante un periodo cada año por devoción.|Islam|Corán 2, 183–187|Ayuno|Durante el ramadán se evita comer y beber desde el alba hasta la puesta del sol, con excepciones por enfermedad o viaje.",
+  "Buena voluntad|Desear el bien a quien te hizo daño a propósito, aunque nunca se disculpe.|Cristianismo|Mateo 5, 44|Amor al enemigo|En el sermón del monte, Jesús pide amar a los enemigos y rezar por los perseguidores.",
+  "Claridad|Renunciar a un placer que pueda nublar tu juicio, incluso cuando sientas que lo controlas.|Budismo|Quinto precepto|Sustancias intoxicantes|Evitar sustancias que afecten al juicio. La práctica laica varía.",
+  "Culto|¿Qué momento de una reunión te importaría más?|Recibir un sacramento de una Iglesia mundial|Participar en una liturgia cantada heredada|Escuchar un pasaje explicado y decidir cómo vivirlo|Presenciar un don espiritual inesperado como una curación|Esperar en silencio hasta que alguien sienta el impulso de hablar",
+  "Compromiso|¿Qué marcaría un giro en tu vida espiritual?|Confirmar mi lugar en una Iglesia con autoridad doctrinal central|Crecer con los antiguos ritos de una iglesia local|Elegir el bautismo tras profesar mi fe|Experimentar una efusión del Espíritu|Reconocer con ayuda un llamado interior",
+  "Precedente|Una norma antigua parece injusta en un caso raro. ¿Qué precedente buscarías?|Una excepción más fiel al propósito de la norma|La costumbre original de la primera comunidad en su ciudad|El dictamen de un experto en las enseñanzas de un linaje de guías|La interpretación actual de quien dirige mi comunidad",
+  "Continuidad|¿Cómo preservar una tradición cuando cambia la sociedad?|Juristas que prueban principios en casos hipotéticos|Documentar cómo vivían las primeras generaciones|Seguir a un erudito mientras se espera el retorno de un guía espiritual|Consultar a un sucesor espiritual vivo",
+  "Judaísmo|Estudio de la Torá, debate, vida comunitaria y calendario compartido. La observancia varía.",
+  "Hinduismo|Devoción, meditación, textos diversos y liberación del ciclo de renacimientos en distintas escuelas.",
+  "Budismo|Meditación, compasión y liberación. Algunas escuelas resaltan la devoción y algunos enfoques laicos dejan abierto el renacimiento.",
+  "Sijismo|Devoción a un solo Dios, recuerdo de lo divino, Guru Granth Sahib y servicio a la comunidad.",
+  "Jainismo|No violencia hacia los seres vivos, disciplina y liberación. Los compromisos laicos difieren de los votos monásticos.",
+  "Taoísmo|Armonía con el Tao, contemplación y rituales. Hay diferencias entre corrientes filosóficas y templos.",
+  "Sintoísmo|Santuarios, fiestas y respeto a los kami de lugares y fenómenos naturales. La participación también puede ser cultural.",
+  "Fe bahá’í|Un solo Dios, unidad de la humanidad, origen común de las religiones, oración y servicio.",
+  "Rastafari|Nacido en Jamaica en los años treinta, une devoción a Jah, identidad africana, resistencia a la opresión y diálogo colectivo. Hay distintas visiones de la divinidad de Haile Selassie.",
+  "Universalismo unitario|Vida comunitaria, libertad de conciencia y justicia social con convicciones religiosas y humanistas diversas.",
+  "Sin religión|La falta de afiliación deja abierta la cuestión de los dioses. Puedes cultivar espiritualidad, compromiso ético y comunidad por tu cuenta.",
+  "Catolicismo romano|La eucaristía centra la misa. Los obispos enseñan en comunión con el papa, que ejerce una autoridad singular.",
+  "Cristianismo ortodoxo oriental|Iconos, cantos y Divina Liturgia marcan el culto. Iglesias autónomas comparten la vida sacramental mediante sus obispos.",
+  "Cristianismo bautista|Fe personal antes del bautismo, predicación bíblica y autonomía local. Las posturas sobre liderazgo femenino y matrimonio varían.",
+  "Pentecostalismo clásico|Oración y dones del Espíritu como las lenguas y la profecía. Ejemplo basado en las Asambleas de Dios.",
+  "Cuáqueros cristianos de culto no programado|En silencio, cualquiera puede sentir el llamado a hablar. Las respuestas sociales reflejan a los cuáqueros británicos.",
+  "Islam suní · escuela hanafí|La analogía y la preferencia jurídica permiten excepciones razonadas. Perfil tradicional sobre culto mixto y matrimonio.",
+  "Islam suní · escuela malikí|La práctica heredada de Medina tiene especial peso. Perfil tradicional sobre culto mixto y matrimonio.",
+  "Chiismo duodecimano|Reconoce doce imanes. Durante la ocultación del último, los usulíes consultan a eruditos cualificados. Perfil tradicional sobre culto y matrimonio.",
+  "Ismailismo nizarí|Un imán vivo de linaje hereditario interpreta la fe para el presente. Otras ramas ismailíes se organizan de forma distinta.",
+  "Religión nórdica antigua|El blót en la Escandinavia vikinga podía incluir ofrendas, banquetes y brindis. Se describen prácticas históricas.",
+  "Religión estatal mexica (azteca)|El Templo Mayor de Tenochtitlan honraba a Tláloc y Huitzilopochtli. Hubo sacrificios humanos. La afinidad ritual no implica aprobar la violencia.",
+  "Religión del antiguo Egipto|Este perfil funerario destaca a Maat, la verdad y el orden, y el pesaje del corazón. La religión cambió durante milenios.",
+  "China Shang · ritos reales ancestrales|En la corte se interpretaban grietas en huesos y caparazones calentados. Las fuentes dicen poco sobre los hogares comunes.",
+  "China Han · costumbres funerarias|Algunas familias depositaban casas y graneros en miniatura en las tumbas para sostener a sus muertos en el más allá.",
+  "Religión cívica griega antigua|Fiestas, procesiones y ofrendas a deidades protectoras unían culto y ciudad. Había prácticas domésticas y mistéricas distintas.",
+  "Tradiciones yorùbá · Ifá|En África occidental y la diáspora, especialistas interpretan signos con un amplio repertorio oral de versos. Ifá es una de muchas tradiciones.",
+  "Tradiciones maoríes · whakapapa y atua|En Aotearoa Nueva Zelanda, la genealogía une personas, atua, bosques y mares. Las prácticas varían entre iwi y hapū.",
+  "Tradiciones nativas de Hawái · Makahiki|La aparición de las Pléyades anuncia una temporada dedicada a Lono, con ofrendas de cosecha, juegos y descanso.",
+  "Wicca|Magia ritual, ciclos estacionales y naturaleza sagrada. Algunas personas veneran a una Diosa y un Dios, otras practican a solas.",
+  "Paganismo germánico moderno|Recuperación de tradiciones germánicas y nórdicas con ofrendas, reciprocidad y respeto ancestral. El grado de reconstrucción varía.",
+  "Druidismo moderno|Fiestas estacionales, poesía y cuidado de la naturaleza con distintas ideas sobre las divinidades.",
+  "Satanismo humanista · The Satanic Temple|Satán representa la resistencia a la arbitrariedad. Importan la compasión, la autonomía corporal, la justicia y las pruebas científicas.",
+  "Satanismo de LaVey · Church of Satan|Satán simboliza individualismo, orgullo y disfrute terrenal. El ritual puede servir de desahogo en esta tradición atea.",
+  "Idioma|Cómo funciona|Cerrar|Entendido|Tus respuestas se quedan en este navegador.|Pregunta|Elige la respuesta más cercana a tu opinión.|Elige la opción más cercana o salta la pregunta.|Atrás|Saltar|Siguiente|Ver resultados",
+  "Origen de las enseñanzas|Sin responder|Tu reacción|Comparación opcional|Más detalles|Responde una o ambas. Vuelve a elegir una respuesta para borrarla.|Usar respuestas originales|Revisar preguntas adicionales|Afinar con dos preguntas opcionales",
+  "Faltan respuestas para un resultado fiable|Empate práctico|Ventaja incierta|Ventaja clara|Ventaja moderada|Aún no hay respuestas|Primeros resultados|Perfiles cercanos|Estos perfiles están a tres puntos porcentuales o menos del primero.|Quitar una respuesta podría cambiar el primer puesto.|Responde más preguntas para distinguir los perfiles.|El mismo perfil sigue en cabeza al quitar cualquier respuesta individual.",
+  "Respuestas|Adicionales|Responde algunas preguntas generales para comparar tradiciones.|Con tan pocas respuestas el orden es provisional.|Todos los perfiles tienen el mismo máximo. Una pregunta sin relación clara aporta un punto neutral. El porcentaje indica afinidad, no probabilidad. El filtro conserva las posiciones. Abre una fila para ver los detalles. Las posturas sociales varían. Los perfiles históricos describen el pasado. La afinidad no otorga pertenencia ni permiso para realizar ceremonias.",
+  "Mostrar|Todos los perfiles|Sin clasificar|Aún no hay respuestas pertinentes.|Directas|Neutrales|Puntos|Puntos neutrales|Más información|Poca afinidad|Afinidad parcial|Afinidad alta|Revisar respuestas|Empezar de nuevo",
+  "Tradiciones vivas|Sin afiliación|Cristianismo|Islam|Tradiciones históricas|Tradiciones indígenas|Paganismo moderno|Satanismo no teísta",
+  "Puedes saltar cualquiera de las 30 preguntas o volver atrás. Las respuestas se guardan en la memoria del navegador y se borran al recargar.|La IA creó Religion Shopper, sus preguntas, los 34 perfiles y las reglas de puntuación. Son retratos generales. Hay diferencias incluso dentro de una comunidad.|Cómo se puntúa|Una afinidad alta, parcial o baja vale dos, uno o cero puntos. Sin relación clara se suma un punto neutral, que acerca el resultado al 50 %. Las preguntas omitidas no cuentan. Sin respuestas directas el perfil queda sin clasificar.|Los últimos cuatro casos ilustran enseñanzas cuyas fuentes aparecen en los resultados. Cuentan directamente para su tradición y como neutrales para las demás.|Los perfiles a tres puntos porcentuales o menos del máximo comparten el primer puesto. La confianza depende de las respuestas pertinentes, la diferencia y el efecto de quitar una respuesta. Si hay poca diferencia se ofrecen dos preguntas opcionales. Revisar el cuestionario principal las reinicia.|Cómo lo probamos|La IA respondió como 20 personas ficticias, entre ellas dos católicos con opiniones sociales distintas. Registramos las respuestas antes de puntuarlas. La tradición prevista quedó primera en 17 casos y, tras ajustar las reglas con las mismas respuestas, en los 20. En tres se compartió el primer puesto por el estrecho margen.|Quitamos una respuesta cada vez. En 549 pruebas hubo 541 primeros puestos en solitario y ocho empates exactos. Usamos esos mismos ejemplos para mejorar el cuestionario, por lo que las pruebas no determinan su precisión con personas reales."
+ ],
+ ar:[
+  "عدم اليقين|ما مدى ارتياحك لرؤية للعالم تترك أسئلة الحياة الكبرى بلا إجابة؟|مرتاح جدًا. أفضل سؤالًا مفتوحًا على إجابة متسرعة|مرتاح إلى حد ما إذا وجدت ما يرشدني في حياتي|أريد إجابات حاسمة عن بعض الأسئلة الأساسية|أرى في الغموض قيمة في حد ذاته|أريد تفسيرًا متماسكًا لسبب وجودنا وإلى أين نتجه",
+  "العقل|ما أهمية أن يكون المعتقد منطقيًا قبل أن تقبله؟|ضرورة أساسية. أحتاج إلى أسباب يمكن للآخرين فحصها|يجب أن يكون متسقًا منطقيًا ولو تعذر إثباته|قد تقنعني تجربة شخصية أعجز عن تفسيرها|أستطيع الوثوق بوحي أو تقليد قبل أن أفهمه|قد أقدّر الفكرة مجازًا دون اعتبارها حقيقة",
+  "المعنى|من أين تستمد الحياة معناها؟|من اكتشاف غاية موجودة أصلًا|من العلاقات والمسؤوليات التي تشكّلنا|من فهم أنفسنا وأسباب معاناتنا|من صلة بشيء مقدس|من المعنى الذي نختاره لها",
+  "الوجود|ما الذي يقف وراء الكون في رأيك؟|إله واحد يمكن أن تربطني به علاقة شخصية|آلهة متعددة أو تجليات مختلفة للألوهية|وحدة عميقة أو نظام مقدس|لا أرى ضرورة لافتراض خالق|أترك السؤال مفتوحًا",
+  "البحث عن الحقيقة|إذا تعارض قول معلّمين، فما الذي يرجّح أحدهما لديك؟|أدلة يمكن للآخرين التحقق منها باستقلال|ما أكتشفه بتجربة كل ممارسة بنفسي|مدى توافق القول مع وحي أثق به|أقوى حجة بعد نقاش مفتوح",
+  "التفكير النقدي|نسب معلّم شفاءً مذهلًا إلى طقس. كيف ينبغي للجماعة أن تتصرف؟|البحث عن تفسيرات عادية وما قد يدحض الادعاء|سماع القصة دون حسم السبب|استكشاف معناها في إطار إيماننا|ترك الحكم لكل فرد",
+  "الأمانة الفكرية|ماذا تدين لجماعة تطلب منك تأكيد ما لم تعد تؤمن به؟|مناقشة المعتقد بصراحة|شرح ما لا أزال أقبله رمزيًا|التزام الصمت احترامًا للآخرين حتى أتبين شكوكي|ينبغي أن يكون الانتماء ممكنًا دون إعلان الإيمان",
+  "النسبية الأخلاقية|مجتمعان يحكمان على الفعل نفسه بشكل مختلف. هل يمكن أن يكون كلاهما على حق؟|نعم، فالخير والشر يتبعان معايير الثقافة|نعم، إذا احترما حدودًا إنسانية عامة|لا، فالمبادئ واحدة رغم اختلاف الظروف|لا أدري إن كانت هناك معايير أخلاقية عالمية",
+  "الموت|ما الذي يبقى بعد الموت في رأيك؟|ذات تواصل الحياة مع الله|استمرار بين حيوات متعاقبة مع إمكانية التحرر|رابطة بين الأحياء والأسلاف|أترك الأمر مفتوحًا وأركز على هذه الحياة|أثرنا في الآخرين دون بقاء الوعي",
+  "أدوار الجنسين|هل يجب أن تتساوى فرص النساء والرجال في قيادة الجماعة الدينية؟|نعم، ينبغي إتاحة جميع المناصب للجنسين|لكليهما حق القيادة مع إمكان تخصيص بعض الأدوار لأحدهما|تقرر كل جماعة محلية بنفسها|أفضل جماعة بلا قيادة رسمية",
+  "الأخلاق|ما الذي يجعل الحياة طيبة حتى لو لم يسمع بها أحد؟|خدمة الآخرين بدافع التعبد|التسبب بأقل قدر من المعاناة|جعل العالم أكثر عدلًا|العيش في توازن مع الطبيعة",
+  "المرجعية|عندما يختلف أناس مخلصون، لمن تكون الكلمة الأرجح؟|لشخص أو مجلس ذي سلطة روحية|لعلماء متخصصين في تفسير التراث|للجماعة بعد الاستماع إلى الجميع|للكبار الذين يحملون المعرفة الموروثة|لكل شخص بعد تفكير",
+  "الأسرة|إذا اختلفت معتقداتكما، كيف تربيان أطفالكما؟|على دين واحد مع احترام الآخر|بممارسة التقليدين في البيت|بتعريفهم بمعتقدات متعددة وترك الاختيار لهم|دون تربية دينية إلا إذا طلبوها",
+  "الطقوس|هل للمراسم قيمة إذا كنت تشك في معتقداتها؟|نعم، قد يحدث أمر مقدس يتجاوز فهمي|فقط إذا كنت مقتنعًا بما ألتزم به|نعم، فهي تصلني بمن سبقوني|نعم، قد يعبّر الرمز عن حقيقة دون أن يكون حرفيًا|أفضل إحياء المناسبة بطريقتي",
+  "التفسير|كيف نختار بين تفسيرات معقولة متعددة لقصة مقدسة؟|نناقش القراءات علنًا|نبدأ بالمعنى الظاهر للكلمات|ننظر كيف فهمتها الأجيال السابقة|نسأل من اؤتمن على نقل التراث|لكل قارئ أن يجد معناه الخاص",
+  "الواجب|ماذا يبقى علينا تجاه الموتى؟|رواية حياتهم بأمانة|الاستعداد للإصغاء إلى إرشادهم|رعايتهم بالهدايا والقرابين|الدعاء لهم بالخير|متابعة العمل الذي اهتموا به",
+  "الزواج|يريد شخصان من الجنس نفسه الزواج في جماعتك. ما الذي ينبغي فعله؟|إقامة المراسم نفسها كأي زوجين|ترك القرار لكل جماعة محلية|الترحيب بهما مع قصر الزواج الديني على رجل وامرأة|ترك الزواج للسلطات المدنية للجميع",
+  "الانتماء|ما الذي يجمع الناس عند الاختلاف؟|إيمان وعبادات مشتركة|الالتزام باتخاذ القرار معًا|تاريخ وعادات محلية مشتركة|الرغبة في مواصلة التساؤل معًا|تكفيني الصداقة",
+  "التكافل|تعجز أسر عن شراء الطعام. ماذا تفعل جماعتك أولًا؟|طلب نسبة ثابتة من دخل القادرين|تنظيم وجبة مجانية يتشاركها الجميع|ترك مقدار التبرع لكل شخص في خصوصية|المطالبة بتغيير الأجور أو الدعم العام",
+  "الماضي والحاضر|أي صلة بالماضي تهمك أكثر؟|فهم ممارسات حقبة تاريخية محددة|إحياء عادات قديمة في جماعة جديدة|حفظ تقليد حي مرتبط بشعب ومكان|المشاركة في إيمان يتجاوز الثقافات|بناء رؤيتي دون حاجة إلى إرث ديني",
+  "القيادة|أي نموذج للقيادة الروحية يروق لك؟|جماعة عالمية لها قائد روحي واحد|جماعات مستقلة يجتمع قادتها لاتخاذ القرارات|جماعة محلية تدير نفسها وتطلب التزامًا شخصيًا|قادة يشجعون التعبير العفوي عن الإلهام الروحي|إصغاء مشترك بلا متحدث محدد",
+  "التأويل|من تتبع حين تواجه تعاليم قديمة مشكلة جديدة؟|علماء يقارنون الحالات وينظرون في الاستثناءات|علماء يبدؤون بحياة الجماعة الأولى|علماء يسترشدون بتعاليم سلسلة من القادة الموقرين|مرشد حي تتوارث أسرته المسؤولية",
+  "المعاملة بالمثل|ما واجبنا تجاه ما يتجاوز ذواتنا؟|رد الجميل للقوى التي تدعم جماعتنا|صون النظام الكوني بأفعال مقدسة|التماس الإرشاد في علامات قد تفوتنا|رعاية الأسلاف|معاملة الطبيعة الحية كأنها من أهلنا",
+  "الوقت المقدس|ما الذي يضفي القداسة على مناسبة في نظرك؟|مدينة بأكملها تشكر حاميها|هدنة للاحتفال بخيرات الأرض|أسرة تحيي ذكرى أسلافها|تجديد روابط الوفاء على مائدة مشتركة|التفكير في الحساب بعد الموت",
+  "الرموز|من أين يستمد الرمز قوته؟|يوائم نوايانا مع دورات الطبيعة|يعيد صلتنا بممارسات منسية|يعبّر عن علاقتنا بالطبيعة بالكلمات أو الصور|يحوّل علامة العصيان إلى مطالبة بالعدالة|يتيح التعبير عن مشاعر نكبتها عادة",
+  "الاستقلال|ماذا تريد من تحدي السلطة الدينية؟|حماية حرية التصرف بالجسد وإفساح مجال للأدلة والرحمة|حرية السعي وراء اهتماماتي وملذاتي وطموحاتي|إتاحة إحياء ممارسات مقدسة أو ابتكارها|التحرر من أي انتماء ديني",
+  "ما شعورك حيال هذا الالتزام؟|يلهمني وأرحب به|تجذبني الفكرة لكن القاعدة الصارمة تقلقني|أتقبله للآخرين وأتردد في اتباعه|أختلف مع الفكرة ذاتها",
+  "الوقت|تخصيص وقت منتظم بعيدًا عن العمل والمهمات حتى لو اضطررت إلى رفض عمل مأجور.|اليهودية|الخروج ٢٠، ٨–١١|الراحة الأسبوعية|تقديس اليوم السابع والراحة فيه. يشمل السبت أهل البيت، ويختلف المسيحيون في تطبيق هذا النص.",
+  "التعبد|التخلي مع الآخرين عن إحدى وسائل الراحة اليومية فترة من كل عام تعبيرًا عن الإخلاص.|الإسلام|البقرة ١٨٣–١٨٧|الصوم|الامتناع عن الطعام والشراب في رمضان من الفجر حتى الغروب مع رخص تشمل المرض والسفر.",
+  "حسن النية|تمنّي الخير لمن تعمد إيذاءك حتى لو لم يعتذر.|المسيحية|متى ٥، ٤٤|محبة الأعداء|في الموعظة على الجبل يدعو يسوع إلى محبة الأعداء والصلاة لأجل المضطهِدين.",
+  "صفاء الذهن|التخلي عن متعة قد تضعف حكمك حتى عندما تشعر بأنك مسيطر.|البوذية|الوصية الخامسة|المسكرات|الامتناع عما يغيّب التمييز. يختلف التطبيق بين عامة الأتباع.",
+  "العبادة|أي لحظة في اللقاء تعني لك أكثر؟|تلقي سر مقدس تشترك فيه كنيسة عالمية|المشاركة في تراتيل متوارثة|سماع تفسير نص واختيار كيفية تطبيقه|شهود موهبة روحية مفاجئة كالشفاء|الانتظار بصمت حتى يشعر أحد بدافع للكلام",
+  "الالتزام|ما الذي يشكل منعطفًا في حياتك الروحية؟|تأكيد مكاني في كنيسة ذات مرجعية تعليمية مركزية|النمو في كنيسة محلية وطقوسها القديمة|اختيار المعمودية بعد إعلان الإيمان شخصيًا|اختبار فيض خاص للروح|تمييز نداء داخلي بمساعدة الآخرين",
+  "السابقة|قاعدة قديمة تبدو جائرة في حالة نادرة. أي سابقة تبحث عنها؟|استثناء يحقق غرض القاعدة على نحو أفضل|عرف الجماعة الأولى في مدينتها|حكم عالم درس تعاليم سلسلة تاريخية من المرشدين|تفسير معاصر من قائد الجماعة الحي",
+  "الاستمرار|ما الذي يصون التراث مع تغير المجتمع؟|فقهاء يختبرون المبادئ بحالات افتراضية|توثيق حياة الأجيال الأولى|اتباع عالم مؤهل بانتظار عودة قائد روحي|الرجوع إلى خلف روحي معاصر",
+  "اليهودية|دراسة التوراة والنقاش والحياة الجماعية والتقويم المشترك. تختلف الممارسات بين الجماعات.",
+  "الهندوسية|التعبد والتأمل وتنوع النصوص والتحرر من دورة الولادات في مدارس متعددة.",
+  "البوذية|التأمل والرحمة والتحرر. تركز بعض المدارس على التعبد وتترك بعض المقاربات العلمانية مسألة الولادة من جديد مفتوحة.",
+  "السيخية|التعبد لإله واحد وذكره وقراءة غورو غرانث صاحب وخدمة المجتمع.",
+  "الجينية|اللاعنف تجاه الكائنات والانضباط والتحرر. تختلف التزامات العامة عن نذور الرهبان.",
+  "الطاوية|الانسجام مع الطاو والتأمل والطقوس. تتنوع المدارس الفلسفية وتقاليد المعابد.",
+  "الشنتو|زيارة المزارات والاحتفالات وتوقير الكامي المرتبطة بالأماكن والطبيعة. قد تكون المشاركة ثقافية أيضًا.",
+  "البهائية|وحدة الله والبشرية والأصل المشترك للأديان مع الصلاة والخدمة.",
+  "الراستافاري|نشأت في جامايكا في ثلاثينيات القرن العشرين. تجمع عبادة جاه والهوية الأفريقية ومقاومة القمع والحوار. تختلف الآراء حول ألوهية هيلا سيلاسي.",
+  "التوحيدية الكونية|حياة جماعية وحرية الاعتقاد وعدالة اجتماعية تجمع معتقدات دينية وإنسانية متنوعة.",
+  "بلا دين|غياب الانتماء الديني يترك مسألة الإيمان بالإله مفتوحة. يمكنك اختيار ممارساتك الروحية والأخلاقية والاجتماعية.",
+  "الكاثوليكية الرومانية|الإفخارستيا محور القداس. يعلّم الأساقفة في شركة مع البابا الذي يتمتع بسلطة خاصة.",
+  "المسيحية الأرثوذكسية الشرقية|الأيقونات والترانيم والقداس الإلهي أساس العبادة. تشترك الكنائس المستقلة في حياة الأسرار عبر الأساقفة.",
+  "المسيحية المعمدانية|إعلان الإيمان قبل المعمودية والوعظ الكتابي والاستقلال المحلي. تختلف المواقف من قيادة النساء والزواج.",
+  "الخمسينية الكلاسيكية|الصلاة ومواهب الروح كالنبوة والتكلم بألسنة. المثال مستوحى من كنائس جمعيات الله.",
+  "الكويكرز المسيحيون ذوو العبادة الحرة|يصمت المجتمعون حتى يشعر أحدهم بدافع للكلام. تعكس المسائل الاجتماعية مثال الكويكرز في بريطانيا.",
+  "الإسلام السني · المذهب الحنفي|للقِياس والاستحسان دور في الاستثناءات المعللة. يتبنى المثال رؤية تقليدية لإمامة الجماعة المختلطة والزواج.",
+  "الإسلام السني · المذهب المالكي|لعمل أهل المدينة وزن خاص. يتبنى المثال رؤية تقليدية لإمامة الجماعة المختلطة والزواج.",
+  "الشيعة الاثنا عشرية|يؤمنون باثني عشر إمامًا. في غيبة الأخير يرجع الأصوليون إلى الفقهاء المؤهلين. المثال تقليدي في الإمامة والزواج.",
+  "الإسماعيلية النزارية|إمام حي يتوارث الإمامة ويشرح الدين في ضوء العصر. تختلف جماعات إسماعيلية أخرى.",
+  "الديانة الإسكندنافية القديمة|شملت طقوس البلوت في عصر الفايكنغ القرابين والولائم والأنخاب. هذا وصف تاريخي.",
+  "ديانة دولة الأزتك (المشيكا)|كُرّم تلالوك وويتزيلوبوتشتلي في معبد تينوتشتيتلان. شملت الطقوس تضحيات بشرية. التقارب لا يعني تأييد العنف.",
+  "الديانة المصرية القديمة|يركز المثال الجنائزي على ماعت والحق والنظام ووزن القلب بعد الموت. تغيرت المعتقدات عبر آلاف السنين.",
+  "الصين في عهد شانغ · طقوس الأسلاف الملكية|فسّر العرّافون تشققات العظام والأصداف المسخنة. لا تكشف سجلات البلاط الكثير عن عامة الأسر.",
+  "الصين في عهد هان · عادات الدفن|وضعت أسر نماذج مصغرة للمنازل ومخازن الحبوب في القبور لتأمين حاجات الموتى.",
+  "ديانة المدن اليونانية القديمة|ربطت الأعياد والمواكب والقرابين للآلهة الحامية بين المدينة والعبادة. اختلفت الطقوس المنزلية والسرية.",
+  "تقاليد اليوروبا · إيفا|في غرب أفريقيا والشتات يفسر مختصون العلامات بتراث شعري شفهي واسع. إيفا جزء من تقاليد أوسع.",
+  "تقاليد الماوري · واكابابا وأتوا|في نيوزيلندا تربط الأنساب البشر بالأتوا والغابات والبحار. تختلف الممارسات بين الجماعات والعشائر.",
+  "تقاليد هاواي الأصلية · ماكاهيكي|يبشر ظهور الثريا بموسم مكرس للونو يشمل قرابين الحصاد والألعاب والراحة.",
+  "الويكا|السحر الطقسي والفصول وقداسة الطبيعة. يكرّم بعضهم إلهة وإلهًا ويمارس آخرون بمفردهم.",
+  "الوثنية الجرمانية الحديثة|إحياء للتقاليد الجرمانية والإسكندنافية مع القرابين وتبادل الواجبات وتكريم الأسلاف. تختلف درجة إعادة البناء.",
+  "الدرويدية الحديثة|أعياد موسمية وشعر ورعاية الطبيعة مع اختلاف المعتقدات حول الآلهة.",
+  "الشيطانية الإنسانية · المعبد الشيطاني|الشيطان رمز لمقاومة التعسف. التركيز على الرحمة والاستقلال الجسدي والعدالة والأدلة العلمية.",
+  "شيطانية لافي · كنيسة الشيطان|يرمز الشيطان للفردية والاعتزاز والاستمتاع بالحياة. قد تساعد الطقوس على التنفيس في هذا التقليد الإلحادي.",
+  "اللغة|كيف يعمل الاختبار؟|إغلاق|فهمت|تبقى إجاباتك في هذا المتصفح.|السؤال|اختر الإجابة الأقرب إليك.|اختر الأقرب أو تخطّ السؤال إن لم يناسبك شيء.|رجوع|تخطّ|التالي|عرض النتائج",
+  "مصادر التعاليم|بلا إجابة|ردك|مقارنة اختيارية|نظرة أقرب|أجب عن سؤال واحد أو كليهما. اختر الإجابة مرة أخرى لإلغائها.|استخدام الإجابات الأصلية|مراجعة الأسئلة الإضافية|تدقيق النتيجة بسؤالين اختياريين",
+  "الإجابات قليلة للحكم بثقة|تعادل تقريبي|تقدم غير مؤكد|تقدم واضح|تقدم متوسط|لا إجابات بعد|نتائج أولية|نتائج متقاربة|الفارق عن أعلى نتيجة لا يتجاوز ثلاث نقاط مئوية.|حذف إجابة واحدة قد يغير المتصدر.|أجب عن أسئلة أخرى للتمييز بين النتائج.|يبقى المتصدر نفسه عند حذف أي إجابة واحدة.",
+  "الإجابات|الأسئلة الإضافية|أجب عن بعض الأسئلة العامة للمقارنة.|الترتيب مبدئي لقلة الإجابات.|الحد الأقصى واحد للجميع. إذا غابت صلة واضحة تضاف نقطة محايدة. النسبة تقيس التوافق لا الاحتمال. التصفية لا تغير الترتيب. افتح الصف للتفاصيل. تتنوع المواقف الاجتماعية. تصف النتائج التاريخية ممارسات الماضي. التقارب لا يمنح عضوية أو إذنًا بأداء طقوس.",
+  "عرض النتائج|جميع الخيارات|بلا ترتيب|لا إجابات ذات صلة بعد.|مباشرة|محايدة|النقاط|نقاط محايدة|للمزيد|توافق ضعيف|توافق جزئي|توافق كبير|مراجعة الإجابات|البدء من جديد",
+  "تقاليد حية|بلا انتماء|المسيحية|الإسلام|تقاليد تاريخية|تقاليد الشعوب الأصلية|الوثنية الحديثة|الشيطانية غير التأليهية",
+  "اختر ما يناسبك من بين ٣٠ سؤالًا. يمكنك التخطي أو الرجوع. تُحفظ إجاباتك في ذاكرة المتصفح وتُمحى عند إعادة تحميل الصفحة.|أنشأ الذكاء الاصطناعي تطبيق Religion Shopper وأسئلته وخياراته الـ٣٤ وقواعد التقييم. هذه أوصاف عامة. تختلف الممارسات حتى داخل الجماعة الواحدة.|حساب النقاط|للتوافق الكبير نقطتان وللجزئي نقطة ولعدم التوافق صفر. عند غياب صلة واضحة تضاف نقطة محايدة تقرّب النتيجة من ٥٠٪. لا تُحسب الأسئلة المتروكة. لا يُرتّب خيار بلا إجابات مباشرة.|تعرض الحالات الأربع الأخيرة تعاليم تظهر مصادرها في النتائج. تُحسب مباشرة للتقليد المعني وبشكل محايد للبقية.|تتقاسم الخيارات الصدارة إذا لم تتجاوز الفجوة ثلاث نقاط مئوية. تعتمد الثقة على عدد الإجابات ذات الصلة والفارق وأثر حذف إجابة واحدة. قد يظهر سؤالان اختياريان عند التقارب. مراجعة الاختبار الأساسي تمحو إجابتيهما.|كيف اختبرنا التطبيق|أجاب الذكاء الاصطناعي بأدوار ٢٠ شخصية خيالية بينها كاثوليكيان مختلفان اجتماعيًا. سجلنا الإجابات قبل حساب النقاط. تصدر الخيار المتوقع في ١٧ حالة ثم في العشرين بعد تعديل القواعد وإعادة استخدام الإجابات نفسها. تقاسمت النتائج المتقاربة الصدارة في ثلاث حالات.|حذفنا إجابة واحدة كل مرة. في ٥٤٩ تجربة تصدر الخيار المتوقع منفردًا ٥٤١ مرة وتعادل بالنقاط ثماني مرات. استخدمنا الشخصيات نفسها لتحسين الاختبار، فلا تثبت هذه النتائج دقته مع أشخاص حقيقيين."
+ ],
+ zh:[
+  "不确定性|如果一种世界观没有回答人生中最重要的问题，你能接受吗？|完全可以。我宁愿保留疑问，也不愿草率下结论|只要能指引我如何生活，就可以接受|有些根本问题我想得到明确答案|奥秘本身就有价值|我希望对我们为何在此、将去往何方有一套连贯的解释",
+  "理性|接受一种信念之前，它在理性上说得通有多重要？|至关重要。我需要别人也能检验的理由|即使无法证明，也必须逻辑自洽|即使无法解释，亲身经历也能说服我|我可以先信任启示或传统，再慢慢理解|即使不当成事实，我也能欣赏其中的比喻",
+  "意义|人生的意义从何而来？|发现本来就存在的使命|塑造我们的关系和责任|了解自己和痛苦的根源|与神圣事物的联系|我们自己赋予人生的意义",
+  "实在|你认为宇宙背后有什么？|一位具有人格的神|多位神灵或神性的多种表现|内在的统一性或神圣秩序|我认为无须假设有造物主|我愿保留这个问题",
+  "求真|两位老师的主张相互矛盾。你最看重什么？|他人能独立验证的证据|分别尝试两种做法后的亲身发现|与我信赖的启示相符的程度|公开辩论后最有力的论证",
+  "质疑|一位老师把奇迹般的康复归功于仪式。大家应如何回应？|寻找日常原因，并思考怎样才能推翻这种说法|听取故事，暂不判断原因|探讨这件事在信仰中的意义|让每个人自行判断",
+  "思想诚实|团体要求你肯定一项你已不再相信的信条。你认为自己有何义务？|坦诚质疑这项信条|解释我在象征意义上仍能认同什么|出于尊重，先保持沉默并梳理疑问|即使不表明信仰，我也应该有权留下",
+  "道德相对主义|两个社会对同一行为评价不同。双方都可能对吗？|是，善恶取决于文化标准|是，前提是双方都遵守某些普遍底线|否，尽管情况不同，道德原则处处相同|我不确定是否有普遍的道德标准",
+  "死亡|你认为人死后还有什么延续？|与神同在的自我|生命之间的延续，以及获得解脱的可能|生者与祖先之间的联系|我暂不下结论，专注于今生|我们对别人的影响，但不再有意识体验",
+  "性别角色|女性和男性应该有同等机会领导宗教团体吗？|是，所有职位都应向双方开放|双方都可领导，但有些职位可限于某一性别|由各地团体自行决定|我更喜欢没有正式领袖的团体",
+  "伦理|即使无人知晓，什么仍能让人生美好？|出于虔诚服务他人|尽量少造成痛苦|让世界更公平一点|与自然和谐相处",
+  "权威|当真诚的人得出相反结论时，应该最看重谁的判断？|受托掌握精神权威的个人或议会|受过传统诠释训练的学者|听取所有人意见后的团体|传承世代智慧的长者|每个人深思熟虑后的判断",
+  "家庭|如果你和伴侣信仰不同，会怎样教育孩子？|扎根于一种信仰，同时尊重另一种|在家实践两种传统|介绍多种信念，让孩子选择|除非孩子主动要求，否则不作宗教教育",
+  "仪式|如果你怀疑仪式背后的信念，仪式仍有真正的价值吗？|有，神圣之事可能超出我的理解|只有在我认同所作承诺时才有|有，它把我和前人联系起来|有，象征不必是字面事实也能表达真理|我更愿意用自己的方式纪念",
+  "诠释|一个神圣故事有几种合理的理解，应如何判断？|公开辩论不同解读|从字面意义入手|了解历代读者如何理解|请教受托传承的人|每位读者都可以找到自己的意义",
+  "责任|我们对逝者还有什么责任？|如实讲述他们的生平|愿意聆听他们的指引|通过礼物或供品继续照料他们|为他们祈福|延续他们在意的事业",
+  "婚姻|一对同性伴侣想在你的团体结婚。应该怎么办？|提供和其他伴侣相同的婚礼|由各地团体决定|欢迎他们，但宗教婚礼只为一男一女举行|所有婚姻都交由民政机构办理",
+  "归属|当意见不合时，什么能让团体保持团结？|共同信仰和敬拜方式|共同决策的承诺|共同历史与地方习俗|愿意一起继续探究|友谊就足够了",
+  "互助|当地有几户人家买不起食物。团体首先应该做什么？|请有能力的人捐出固定比例的收入|安排大家共享免费餐食|让每个人私下决定捐多少|推动改善工资或公共救助",
+  "过去与现在|你对哪种与过去的联系最感兴趣？|了解某个历史时期的实践|在新团体里复兴古老习俗|延续植根于某一民族和地方的传统|参与跨越文化界限的活态信仰|不依赖宗教传承，建立自己的世界观",
+  "领导|你喜欢哪种精神领导方式？|由一位精神领袖带领全球团体|各自独立的团体由领袖共同决策|地方团体自治，每位成员亲自作出承诺|领袖鼓励人们自发表达灵性感悟|共同倾听，不指定发言人",
+  "诠释|当古老教导遇上新问题时，你会听取谁的意见？|比较相似案例并考虑例外的学者|首先考察早期团体生活方式的学者|以历代受尊崇的领袖教导为依据的学者|由家族世代传承职责的在世导师",
+  "互惠|我们对自身以外的世界可能负有什么责任？|回报支持团体的力量|通过神圣行为维护宇宙秩序|从容易忽略的征兆中寻找指引|照顾先人|视自然万物为亲人",
+  "神圣时刻|什么会让你感到某个时刻很神圣？|全城感谢守护神|暂停冲突，庆祝大地的馈赠|一家人共同缅怀祖先|通过聚餐重申忠诚|思考死后如何评判一生",
+  "象征|象征的力量从何而来？|让意愿与自然周期一致|重新连接被遗忘的实践|用语言或图像表达我们与自然的关系|把反抗的标志变成对正义的诉求|表达平时压抑的情感",
+  "独立|你希望挑战宗教权威能带来什么？|保护身体自主权，尊重证据与同情心|自由追求兴趣、快乐和抱负|让人复兴或创造神圣实践|让我不受任何宗教归属的约束",
+  "你对这样的承诺有何感受？|很受鼓舞，我乐意接受|认同理想，但对严格规定感到不安|尊重他人的选择，自己却会犹豫|我不认同这个想法本身",
+  "时间|定期留出一段时间不工作、不办杂事，即使需要推掉有报酬的工作。|犹太教|出埃及记 20:8–11|每周休息|每逢第七天，守为圣日并休息。安息日也适用于家中其他人。基督徒对此有不同理解。",
+  "虔诚|每年有一段时间，与他人一起放弃某种日常享受，以表虔诚。|伊斯兰教|古兰经 2:183–187|斋戒|斋月期间从黎明到日落不吃不喝，生病或旅行等情况可获豁免。",
+  "善意|即使故意伤害你的人从不道歉，也常常祝愿对方过得好。|基督教|马太福音 5:44|爱仇敌|在登山宝训中，耶稣教人爱仇敌，为迫害自己的人祈祷。",
+  "清醒|即使感觉能自控，也放弃可能影响判断的享受。|佛教|五戒之第五戒|致醉之物|避免使人神志不清的物质。在家信众的具体实践有所不同。",
+  "敬拜|聚会中你最看重哪一刻？|领受普世教会共享的圣事|参与世代相传的礼仪咏唱|听人讲解经文并决定如何实践|见证医治等意外的属灵恩赐|静候有人感到应当发言",
+  "承诺|什么会成为你精神生活的转折点？|确认自己属于由中央训导权维系的教会|通过地方教会的古老礼仪成长|亲自表明信仰后选择受洗|体验圣灵的特别浇灌|在他人帮助下辨认内心的呼唤",
+  "先例|一条古老规则在特殊情况下似乎不公。你会寻找哪种先例？|更能体现规则本意的例外|最初团体在故乡的惯例|精通历代导师教义的学者的裁决|当今领袖对问题的解释",
+  "延续|社会变化时如何保存传统？|让法学家用假设案例检验原则|记录早期几代人的实际生活|等待精神领袖归来期间跟随合格的学者|向当代的精神继承人请教",
+  "犹太教|研习《托拉》、辩论、团体生活和共同节历。各社群的实践有所不同。",
+  "印度教|不同学派涵盖虔敬、冥想、多种经典和从轮回中解脱。",
+  "佛教|注重禅修、慈悲和解脱。部分宗派强调虔敬，世俗取向者有时暂不讨论轮回。",
+  "锡克教|敬奉唯一的神、忆念神、研读《古鲁·格兰特·萨希卜》并服务社会。",
+  "耆那教|对生命不施暴、自律与解脱。在家信众和出家人的誓愿有所不同。",
+  "道教|顺应道、静观与仪式并重。哲学流派和宫观传统各有特色。",
+  "神道|参拜神社、参加祭典，敬重与自然和地方相关的神灵。参与也可出于文化认同。",
+  "巴哈伊信仰|独一的神、人类一家、宗教同源，以及祈祷和服务。",
+  "拉斯塔法里运动|源于20世纪30年代的牙买加，结合对雅的信仰、非洲认同、反抗压迫和集体讨论。对海尔·塞拉西的神性看法不一。",
+  "一神普救派|重视团体生活、信仰自由和社会正义，接纳多种宗教与人文主义观点。",
+  "无宗教归属|不归属任何宗教，仍可对神的存在持开放态度，自主选择精神实践、伦理承诺和社群。",
+  "罗马天主教|感恩圣事是弥撒的中心。主教们与教宗共融，教宗负有维护合一的特殊职责。",
+  "东正教|圣像、圣咏和神圣礼仪构成敬拜生活。各自治教会通过主教共享圣事生活。",
+  "浸信会|强调受洗前亲自认信、圣经讲道和地方自治。对女性任职和婚姻的看法不一。",
+  "古典五旬节派|重视祷告、说方言和预言等圣灵恩赐。此处参考神召会。",
+  "无固定礼序的基督教贵格会|在静默中等候，任何人都可受感发言。社会议题参考英国贵格会。",
+  "逊尼派伊斯兰教 · 哈乃斐学派|重视类比和法学择善，可因更强理由而破例。此处采用较传统的男女共同礼拜与婚姻观。",
+  "逊尼派伊斯兰教 · 马立克学派|尤其重视麦地那传承的实践。此处采用较传统的男女共同礼拜与婚姻观。",
+  "什叶派十二伊玛目派|承认十二位伊玛目。末位隐遁期间，乌苏里派向合格学者求教。此处的礼拜与婚姻观较传统。",
+  "尼扎里伊斯玛仪派|由世袭的在世伊玛目为当代生活诠释信仰。其他伊斯玛仪社群有所不同。",
+  "古诺斯宗教|维京时代斯堪的纳维亚的祭礼可能包括供品、宴饮和祝酒。这里描述的是历史实践。",
+  "墨西加（阿兹特克）国教|特诺奇蒂特兰大神庙供奉特拉洛克和维齐洛波奇特利。国家仪式曾有人祭。得分不代表认可暴力。",
+  "古埃及宗教|以葬俗为例，关注象征真理和秩序的玛阿特及死后的心脏称量。信仰历经数千年变迁。",
+  "商代中国 · 王室祭祖|商代晚期的占卜者解读受热甲骨上的裂纹。王室记录较少反映普通家庭生活。",
+  "汉代中国 · 民间葬俗|东汉一些家庭将房屋和粮仓模型放入墓中，为逝者的来世提供所需。",
+  "古希腊城邦宗教|公共节庆、游行和对守护神的献礼联系了城邦与信仰。家庭祭祀和秘仪另有传统。",
+  "约鲁巴传统 · 伊法|在西非和海外社群，受训的占卜者依据丰富的口传诗文解释征兆。伊法只是其中一种传统。",
+  "毛利传统 · 谱系与神灵|在新西兰，谱系将人、神灵、森林与海洋联系起来。不同部族和氏族的实践各异。",
+  "夏威夷原住民传统 · 玛卡希基|昴星团升起，宣告献给洛诺的季节来临，伴随收获祭献、游戏和休息。",
+  "威卡教|重视仪式魔法、季节节庆与神圣自然。有人敬奉女神和男神，也有人独自实践。",
+  "现代日耳曼异教|复兴日耳曼和北欧传统，重视献礼、互惠与敬祖。各群体复原古俗的程度不同。",
+  "现代德鲁伊教|结合季节庆典、诗歌和自然关怀，对神灵有不同理解。",
+  "人文主义撒旦教 · 撒旦圣殿|撒旦象征反抗专断权威。强调同情、身体自主、正义与科学证据。",
+  "拉维撒旦教 · 撒旦教会|撒旦象征个人主义、自豪和现世享受。在这一无神论传统中，仪式可帮助释放情绪。",
+  "语言|使用说明|关闭|知道了|答案仅保留在此浏览器中。|问题|请选择最符合你想法的一项。|请选择最接近的一项，或跳过本题。|上一步|跳过|下一步|查看结果",
+  "教导的出处|已跳过|你的感受|可选比较|深入了解|可回答一道或两道题。再次选择即可取消。|使用原答案|查看补充题|通过两道可选题细分",
+  "答案太少，难以判断|近似并列|暂时领先|明显领先|适度领先|尚未作答|初步结果|相近选项|这些选项与最高分相差不超过3个百分点。|去掉一个答案可能改变首位。|请多回答几题以区分结果。|去掉任一答案，首位都不变。",
+  "已答|补充题|请先回答一些通用问题以比较不同传统。|答案较少，排名仅供参考。|各项满分相同。无明确关联的问题计1个中性分。百分比表示契合度，并非概率。筛选不改变排名。展开查看计分详情。各社群的社会观点有差异。历史选项描述过去的实践。文化上的契合不代表成员身份或举行仪式的许可。",
+  "显示结果|全部选项|未排名|还没有相关答案。|直接相关|中性|得分|中性分|延伸阅读|契合度低|部分契合|高度契合|查看答案|重新开始",
+  "当代传统|无宗教归属|基督教|伊斯兰教|历史传统|原住民传统|现代异教|非有神论撒旦教",
+  "共30题，选择最符合你想法的答案。可以跳过或返回。答案保存在浏览器内存中，刷新后清除。|Religion Shopper 的问题、34个选项及计分规则由人工智能生成。每项仅为概述，即使同一社群内部也有差异。|计分方式|高度契合、部分契合、不契合分别得2、1、0分。无明确关联时得1个中性分，使分数趋近50%。跳过不计分。没有直接相关答案的选项不排名。|最后四道情境题取材于具体教导，结果页会显示出处。仅对应传统直接计分，其他计中性分。|与最高分相差不超过3个百分点即并列第一。可信程度取决于相关答案数、分差和去掉一个答案的影响。结果接近时可能有两道可选补充题。返回主测验会重置补充题。|测试过程|人工智能模拟20位虚构人物，包括两位社会观点不同的天主教徒。我们先记录答案再计分。预期传统在17次测试中居首。调整规则后用同一批答案重测，20次均获最高分，其中3次因分差小而并列。|我们每次去掉一个答案重算。549次中，预期传统541次单独领先，8次同分。由于这些样本也用于改进测验，结果不能证明对真人的匹配准确率。"
+ ],
+ ja:[
+  "不確かさ|世界観が人生の大きな問いに答えを出さなくても平気ですか？|平気だ。急いで結論を出すより問いを残したい|生き方の指針があれば、ある程度は平気だ|基本的な問いには確かな答えがほしい|神秘そのものに価値がある|なぜここにいてどこへ向かうのか、筋の通った説明がほしい",
+  "理性|何かを信じる前に、理屈が通っていることはどれほど重要ですか？|不可欠だ。他の人も検討できる根拠がほしい|証明できなくても論理的な整合性は必要だ|説明できなくても自分の体験で納得できる|理解する前に啓示や伝統を信頼できる|事実として受け入れなくても比喩として価値を認められる",
+  "意味|人生の意味はどこから生まれますか？|元からある目的を見つけること|自分を形作る関係や責任|自分自身と苦しみの原因を理解すること|聖なるものとのつながり|自分で選んで与える意味",
+  "実在|宇宙の背後には何があると思いますか？|唯一の人格神|多くの神々や神性のさまざまな現れ|根底にある一体性や聖なる秩序|創造主を想定する必要は感じない|結論を保留したい",
+  "真理の探究|二人の師の言うことが食い違ったら、何を最も重視しますか？|他の人も独立して検証できる証拠|両方を実践して自分で得た気づき|信頼する啓示とどれだけ一致するか|公開の議論で最も説得力のあった主張",
+  "懐疑|ある師が劇的な回復を儀式のおかげだと言います。皆でどう応じるべきですか？|日常的な原因を探り、何が反証になるか考える|話を聞き、原因の判断は保留する|信仰の中での意味を探る|各自の判断に委ねる",
+  "知的誠実さ|もう信じていないことを公言するよう求める共同体に、どう応じますか？|その信念を率直に問い直す|象徴的な意味で今も肯定できる部分を説明する|疑問を整理する間は礼儀として黙っている|信仰を告白せずに所属する自由がほしい",
+  "道徳的相対主義|二つの社会が同じ行為を違って評価します。両方とも正しいことはありますか？|ある。善悪は文化によって決まる|普遍的な一線を両方が守る場合に限りある|ない。事情は違っても同じ原則が当てはまる|普遍的な道徳基準があるかどうかわからない",
+  "死|死後に何が残ると思いますか？|神と共に生きる自己|生と生の連なりと解脱の可能性|生きている人と祖先の絆|答えを保留して今の人生に集中する|人に与えた影響は残るが意識は消える",
+  "性別と役割|宗教団体の指導者になる機会は男女平等であるべきですか？|すべての役職を両方に開くべきだ|両方が指導できるが、一部の役職には性別の条件があってもよい|地域の団体ごとに決めればよい|正式な指導者がいない集まりがよい",
+  "倫理|誰にも知られなくても、人生をよいものにするのは何ですか？|信仰から人に尽くすこと|苦しみをできるだけ生まないこと|世界を少しでも公正にすること|自然と調和して生きること",
+  "権威|誠実な人同士が正反対の結論に至ったら、誰の判断を重視しますか？|宗教的な権限を託された人や評議会|伝統の解釈を専門とする学者|全員の話を聞いた上での共同体|代々の知恵を受け継ぐ長老|一人ひとりが熟考した判断",
+  "家庭|パートナーと信仰が違ったら、子どもをどう育てますか？|一方を尊重しつつ、もう一方を基盤にする|家庭で両方の伝統を実践する|複数の考えを紹介して子どもに選ばせる|本人が望まない限り宗教を教えない",
+  "儀式|背景にある信仰に疑問があっても儀式に価値はありますか？|ある。理解を超えた聖なることが起こり得る|自分の誓いに納得できる場合に限る|ある。先人とつながれる|ある。象徴は文字どおりの事実でなくても真実を伝える|自分なりの形で節目を迎えたい",
+  "解釈|聖なる物語に妥当な読み方がいくつもあったら、どう決めますか？|異なる読み方を公に議論する|言葉の素直な意味から始める|歴代の読者の解釈を調べる|伝統の継承を託された人に尋ねる|読者がそれぞれ意味を見いだす",
+  "務め|亡くなった人に対して、今も果たすべきことは何ですか？|その人の姿を正直に伝える|導きに耳を傾ける|供え物などで世話を続ける|安らぎを祈る|大切にしていた仕事を引き継ぐ",
+  "結婚|同性の二人があなたの共同体で式を挙げたいと言います。どうしますか？|他のカップルと同じ結婚式を行う|地域の集まりごとに決める|二人を歓迎するが宗教上の結婚式は男女に限る|すべての結婚を行政に委ねる",
+  "帰属|意見が割れたとき、共同体を結ぶのは何ですか？|共通の信仰と礼拝|一緒に決めるという約束|共通の歴史と地域の習慣|共に問い続ける姿勢|友情だけで十分",
+  "助け合い|町で食費を賄えない家庭が何軒かあります。まず何をしますか？|余裕のある人に収入の一定割合を寄付してもらう|誰でも一緒に食べられる無料の食事会を開く|各自が寄付額を内々に決める|賃金や公的支援の改善を求める",
+  "過去と現在|過去とのどんなつながりにひかれますか？|特定の時代の営みを理解する|新しい共同体で古い慣習を復活させる|人々と土地に根ざした伝統を守る|文化の境を越える信仰に参加する|宗教の系譜に頼らず自分の考えを築く",
+  "指導|どんな精神的指導が理想ですか？|一人の指導者が率いる世界的な共同体|独立した共同体の代表が集まって決める|各自の決意を求める地域の自治組織|自発的な霊感の表現を促す指導者|話し手を決めずに共に耳を傾ける",
+  "解釈|古い教えを新しい問題に当てはめるとき、誰を頼りますか？|類似の事例を比べ例外も検討する学者|初期の共同体の暮らしに注目する学者|尊敬される歴代指導者の教えに従う学者|代々その責任を受け継ぐ現役の指導者",
+  "互恵|自分たちを超えた世界にどんな義務を感じますか？|共同体を支える力に恩を返す|聖なる行為で宇宙の秩序を保つ|見過ごしそうな兆しに導きを求める|先人を大切にする|自然を身内のように扱う",
+  "聖なる時|どんなときに神聖さを感じますか？|町全体が守護神に感謝するとき|争いを休み大地の恵みを祝うとき|家族で先祖をしのぶとき|食事を共にして忠誠の絆を新たにするとき|死後に一生がどう裁かれるか考えるとき",
+  "象徴|象徴はなぜ力を持つのでしょう？|意志を自然の周期と調和させる|忘れられた慣習と再びつながる|自然との関係を言葉や絵で表す|反抗の印を正義の要求に変える|普段抑える感情を表現できる",
+  "独立|宗教的権威を問い直して何を実現したいですか？|身体の自己決定権を守り、証拠と思いやりを尊重する|自分の関心や喜び、目標を追求する|聖なる慣習を復活させたり創造したりする|どの宗教にも属さずに暮らす",
+  "この約束についてどう感じますか？|心を動かされる。ぜひ実践したい|理想にひかれるが厳格な規則には抵抗がある|他の人の選択は尊重するが自分ではためらう|考え方そのものに賛成できない",
+  "時間|報酬のある仕事を断ることになっても、定期的に仕事や用事を離れる時間を守る。|ユダヤ教|出エジプト記 20章8–11節|週ごとの休息|七日目を聖なる日として休む。安息日は家の人々にも及び、キリスト教では解釈が分かれる。",
+  "献身|毎年一定の期間、信仰のしるしとして皆と一緒に日常の楽しみを一つ断つ。|イスラム教|クルアーン 2章183–187節|断食|ラマダン中は夜明けから日没まで飲食を控える。病気や旅行などには例外がある。",
+  "善意|故意に傷つけた相手が謝らなくても、その人の幸せを願う。|キリスト教|マタイ 5章44節|敵への愛|山上の説教でイエスは敵を愛し、迫害する者のために祈るよう説く。",
+  "明晰さ|自制できると思うときでも、判断を鈍らせかねない楽しみを断つ。|仏教|五戒の第五戒|不飲酒戒|判断を鈍らせるものを避ける。在家の実践には幅がある。",
+  "礼拝|集会で最も大切にしたい瞬間は？|世界の教会に共通する秘跡を受ける|代々受け継ぐ典礼を歌う|聖句の解説を聞いて実践を考える|癒やしなど思いがけない霊的な賜物を目にする|誰かが語るよう促されるまで静かに待つ",
+  "決意|何が精神生活の転機になりますか？|中央の教導権を持つ教会への帰属を確認する|地域の教会の古い儀礼を通じて成長する|自ら信仰を告白して洗礼を選ぶ|霊が特別に注がれる経験をする|周囲の助けで内なる呼び声を見極める",
+  "先例|古い規則が例外的な状況で不公平に思えます。どんな先例を探しますか？|規則の目的によりかなう例外|初期の共同体が本拠地で守った習慣|代々の指導者の教えを学んだ学者の判断|現在の指導者による新しい解釈",
+  "継承|社会が変わる中で伝統を守る方法は？|法学者が仮想事例で原則を検証する|初期の世代の暮らしを記録する|指導者の再来を待ちながら有資格の学者に従う|現代の精神的後継者に導きを求める",
+  "ユダヤ教|トーラーの学び、議論、共同生活、共通の暦を重視します。実践は共同体によって異なります。",
+  "ヒンドゥー教|信愛、瞑想、多様な聖典、輪廻からの解脱をめぐるさまざまな学派があります。",
+  "仏教|瞑想、慈悲、解脱を重視します。信心を重んじる宗派も、輪廻の判断を保留する世俗的な立場もあります。",
+  "シク教|唯一神への信愛、神を思うこと、聖典グル・グラント・サーヒブと奉仕が中心です。",
+  "ジャイナ教|生き物への非暴力、自己規律、解脱を重視します。在家と出家の誓いは異なります。",
+  "道教|道との調和、静観、儀礼を重視します。思想的な流派と道観の実践には違いがあります。",
+  "神道|神社への参拝、祭り、土地や自然の神々への敬意。文化的な参加もあります。",
+  "バハイ教|唯一神、人類の一体性、諸宗教の共通の源、祈りと奉仕を重視します。",
+  "ラスタファリ|1930年代のジャマイカで生まれ、ジャーへの信仰、アフリカへの帰属意識、抑圧への抵抗、対話を結びます。ハイレ・セラシエの神性には諸説あります。",
+  "ユニテリアン・ユニバーサリズム|共同体、信仰の自由、社会正義を重視し、宗教的な考えも人間主義も受け入れます。",
+  "無宗教|宗教に所属せず、神についての考え、精神的実践、倫理、人とのつながりを自分で選べます。",
+  "ローマ・カトリック|ミサの中心は聖体です。司教は一致のための特別な権限を持つ教皇と交わりながら教えます。",
+  "東方正教会|イコン、聖歌、聖体礼儀を重視し、独立した諸教会が主教を通じて機密を共有します。",
+  "バプテスト|個人の信仰告白に続く洗礼、聖書の説教、各教会の自治を重視します。女性の役職や結婚観は多様です。",
+  "古典的ペンテコステ派|祈りと異言や預言などの聖霊の賜物を重視します。アッセンブリーズ・オブ・ゴッドを参考にしています。",
+  "無式次第のキリスト教系クエーカー|静かに待ち、促された人が語ります。社会問題は英国のクエーカーを参考にしています。",
+  "スンナ派 · ハナフィー学派|類推と法的な選好によって理由のある例外を認めます。男女合同の礼拝と結婚には伝統的な見方を採用しています。",
+  "スンナ派 · マーリク学派|メディナに伝わる慣行を特に重視します。男女合同の礼拝と結婚には伝統的な見方を採用しています。",
+  "シーア派 · 十二イマーム派|十二人のイマームを認めます。最後のイマームの隠れの間、ウスーリー派は法学者に従います。礼拝と結婚は伝統的な例です。",
+  "イスマーイール派 · ニザール派|世襲の現イマームが現代の信仰を解釈します。他のイスマーイール派とは異なります。",
+  "古ノルドの宗教|ヴァイキング時代の北欧の祭儀には供物、宴、乾杯などがありました。歴史上の実践です。",
+  "メシカ（アステカ）の国家宗教|テノチティトランの大神殿で雨神と守護神を祭りました。人身供犠もありましたが、一致度は暴力への賛同を意味しません。",
+  "古代エジプトの宗教|葬送を例に、真実と秩序のマアト、死後の心臓の計量に注目します。信仰は数千年の間に変化しました。",
+  "殷代中国 · 王室の祖先祭祀|熱した骨や甲羅のひびから祖先の意向を読みました。王室の記録から庶民の暮らしはあまりわかりません。",
+  "漢代中国 · 家庭の葬送習慣|後漢には死後の生活に備えて家や穀倉の模型を墓に納める家庭がありました。",
+  "古代ギリシャの都市宗教|祭り、行列、守護神への供物が都市と信仰を結びました。家庭の儀礼や密儀は別の形をとりました。",
+  "ヨルバの伝統 · イファ|西アフリカと移住先で専門家が豊かな口承詩を使って兆しを読みます。ヨルバの伝統の一部です。",
+  "マオリの伝統 · ファカパパとアトゥア|ニュージーランドでは系譜が人々とアトゥア、森、海を結びます。慣習は部族や氏族によって異なります。",
+  "ハワイ先住民の伝統 · マカヒキ|すばるの出現とともにロノに捧げる季節が始まり、収穫の供物、競技、休息が伴います。",
+  "ウイッカ|儀式魔術、季節の祭り、自然の神聖さを重視します。女神と男神を敬う人も単独で実践する人もいます。",
+  "現代ゲルマン異教|供物、互恵、祖先への敬意を含む北欧やゲルマンの伝統の復興です。再現の度合いはさまざまです。",
+  "現代ドルイド教|季節の祭り、詩、自然保護を結びます。神々についての考えは多様です。",
+  "人間主義的サタニズム · サタニック・テンプル|サタンは恣意的権力への抵抗の象徴です。思いやり、身体の自己決定、正義、科学的証拠を重視します。",
+  "ラヴェイ派サタニズム · サタン教会|サタンは個人主義、誇り、現世の喜びを象徴します。この無神論的伝統では儀式で感情を解放することもあります。",
+  "言語|使い方|閉じる|わかりました|回答はこのブラウザ内だけに残ります。|質問|最も近い答えを選んでください。|近いものを選ぶか、該当しなければ飛ばしてください。|戻る|スキップ|次へ|結果を見る",
+  "教えの出典|未回答|あなたの反応|任意の比較|もう少し詳しく|片方または両方に回答してください。もう一度選ぶと解除できます。|元の回答を使う|追加の質問を確認|任意の2問で絞り込む",
+  "回答が少なく判定困難|ほぼ同率|暫定首位|明確な差|やや優勢|まだ回答がありません|途中結果|近い候補|最高点との差が3ポイント以内です。|回答を一つ除くと首位が変わる可能性があります。|さらに答えると違いが見えやすくなります。|どの回答を一つ除いても同じ候補が首位です。",
+  "回答数|追加の質問|比較するには一般的な質問に答えてください。|回答が少ないため暫定順位です。|満点は全候補共通です。関連の薄い質問には中立の1点を加えます。割合は一致度で、確率ではありません。絞り込んでも順位は変わりません。行を開くと内訳を確認できます。社会的な考えには幅があります。歴史上の候補は過去の実践です。親近感は所属資格や儀式を行う許可を意味しません。",
+  "表示|すべての候補|順位なし|関連する回答がまだありません。|直接|中立|得点|中立点|詳しく読む|一致度が低い|部分的に一致|よく一致|回答を確認|最初から",
+  "現存する伝統|所属なし|キリスト教|イスラム教|歴史上の伝統|先住民の伝統|現代異教|非有神論的サタニズム",
+  "全30問です。戻ったり飛ばしたりできます。回答はブラウザのメモリ内にあり、再読み込みで消えます。|Religion Shopper の質問、34の候補、採点規則はAIが作成しました。説明は概略で、同じ共同体でも信仰や実践に違いがあります。|採点方法|よく一致すれば2点、部分的なら1点、不一致なら0点です。関連が薄い場合は中立の1点で50％に近づきます。未回答は除外し、直接関連する回答がない候補には順位を付けません。|最後の4問は特定の教えを例にしています。出典は結果に表示され、その伝統だけに直接加点し、他は中立です。|首位との差が3ポイント以内なら同率首位です。確かさは関連する回答数、点差、回答を一つ除いた影響で判断します。接戦では任意の追加2問が出ることがあります。本編の見直しで追加回答は消えます。|テスト方法|AIが社会観の違うカトリック信徒2人を含む架空の20人として回答しました。採点前に回答を記録しました。想定した候補が首位になったのは17人で、調整後に同じ回答を使うと20人全員でした。うち3人は僅差で同率首位でした。|一度に回答を一つ除いて549回再計算し、想定した候補が単独首位541回、同点8回でした。同じ例で改善したため、実際の人に対する精度を示すものではありません。"
+ ]
+}
+const originals={questions:questions.slice(),topics:followups.map(f=>f.topics)}
+const kinds=[...new Set(profiles.map(p=>p.kind))]
+let ui, practices, profileText
+function localize(code){
+ const lang=code==='zh'?'zh-Hans':code
+ document.documentElement.lang=lang
+ document.documentElement.dir=code==='ar'?'rtl':'ltr'
+ const rows=catalogs[code].map(line=>line.split('|'))
+ ui=rows.slice(-7)
+ const [controls,,,,,,help]=ui
+ practices=code==='en'?rules.map(([topic,line,fam,ref,url,note,title,teaching])=>[topic,line,fam,ref,title,teaching+' '+note]):rows.slice(27,31)
+ const localized=code==='en'?originals.questions:[...rows.slice(0,26),...practices.map(([topic])=>[topic,...rows[26]])]
+ questions.splice(0,questions.length,...localized)
+ followups.forEach((f,i)=>f.topics=code==='en'?originals.topics[i]:rows.slice(31+i*2,33+i*2))
+ profileText=new Map(profiles.map((p,i)=>[p.name,code==='en'?[p.name,p.desc]:rows[35+i]]))
+ $('#language').value=code
+ $('#language').setAttribute('aria-label',controls[0])
+ $('#helpText').textContent=controls[1]
+ $('#privacy').textContent=controls[4]
+ $('#info').innerHTML=`<div class="row"><h2 id="infoTitle">${controls[1]}</h2><button aria-label="${controls[2]}" onclick="info.close()">×</button></div>${help.map((s,i)=>[2,6].includes(i)?'<h3>'+s+'</h3>':'<p>'+s+'</p>').join('')}<button class="primary" onclick="info.close()">${controls[3]}</button>`
+}
+function preferredLanguage(){
+ for(const value of [navigator.language,...(navigator.languages||[])]){
+ const code=(value||'').toLowerCase().split(/[-_]/)[0]
+ if(Object.prototype.hasOwnProperty.call(catalogs,code))return code
+ }
+ return 'en'
+}
+function changeLanguage(code){
+ const filter=$('.filter select')?.value
+ const expanded=Array.from(article.querySelectorAll('details'),d=>d.open)
+ const y=window.scrollY
+ localize(code)
+ show()
+ article.querySelectorAll('details').forEach((el,i)=>el.open=!!expanded[i])
+ if(filter&&$('.filter select')){$('.filter select').value=filter;filterResults(filter)}
+ window.scrollTo(0,y)
+ $('#language').focus({preventScroll:true})
+}
+$('#language').onchange=e=>changeLanguage(e.target.value)
+localize(preferredLanguage())
+const displayName=name=>profileText.get(name)[0]
+const category=kind=>ui[5][kinds.indexOf(kind)]
+function percent(n){return new Intl.NumberFormat(document.documentElement.lang,{style:'percent',minimumFractionDigits:1,maximumFractionDigits:1}).format(n)}
 function clearExtra(){comparison=null;extraAnswers=[null,null];editing=false}
 function refine(index){comparison=followups[index];editing=true;show()}
 function selectExtra(i,v){extraAnswers[i]=v;results();document.querySelector('#extra'+i+' button[aria-pressed=true]')?.focus({preventScroll:true})}
 function compareForm(){
- article.innerHTML=`<div class="meta">Optional comparison</div><h1 tabindex="-1">A closer look</h1><p>Choose either or both. Select an answer again to clear it.</p>${comparison.topics.map(([label,title,...opts],i)=>`<section id="extra${i}"><h2>${title}</h2>${opts.map((a,v)=>`<button class="choice" aria-pressed="${extraAnswers[i]===v}" onclick="selectExtra(${i},extraAnswers[${i}]===${v}?null:${v})">${a}<span class="radio"></span></button>`).join('')}</section>`).join('')}<nav><button onclick="clearExtra();show()">Use original answers</button><button class="primary" onclick="editing=false;show()">See results</button></nav>`
+ article.innerHTML=`<div class="meta">${ui[1][3]}</div><h1 tabindex="-1">${ui[1][4]}</h1><p>${ui[1][5]}</p>${comparison.topics.map(([label,title,...opts],i)=>`<section id="extra${i}"><h2>${title}</h2>${opts.map((a,v)=>`<button class="choice" aria-pressed="${extraAnswers[i]===v}" onclick="selectExtra(${i},extraAnswers[${i}]===${v}?null:${v})">${a}<span class="radio"></span></button>`).join('')}</section>`).join('')}<nav><button onclick="clearExtra();show()">${ui[1][6]}</button><button class="primary" onclick="editing=false;show()">${ui[0][11]}</button></nav>`
 }
 function rank(omit=-1){
  const inputs=answers.slice()
@@ -221,11 +737,8 @@ function filterResults(value){
  for(const el of document.querySelectorAll('details[data-kind]')) el.hidden=value!=='All' && el.dataset.kind!==value
 }
 function outlook(){
- const parts=[
- ['prefer to leave big questions open','can live with uncertainty given some practical guidance','want firm answers on a few fundamentals','value mystery for its own sake','want an overarching explanation of life'],
- ['want reasons others can examine','need logical consistency even without proof','give personal experience weight even without an explanation','can trust a teaching before you understand it fully','see value in metaphor without requiring literal belief']
- ].flatMap((options,j)=>answers[j]==null?[]:[options[answers[j]]])
- return parts.length?'<p class="outlook">You '+parts.join(' and ')+'.</p>':''
+ const parts=questions.slice(0,2).flatMap(([topic,title,...options],i)=>answers[i]==null?[]:['<b>'+topic+'</b> · '+options[answers[i]]])
+ return parts.length?'<p class="outlook">'+parts.join('<br>')+'</p>':''
 }
 function results(){
  if(editing)return compareForm()
@@ -237,12 +750,19 @@ function results(){
  const [first,second]=rank(j)
  return first.name!==lead.name||first.score===second.score
  })
- const verdict=limited?'Too few answers for a confident match':top.length>1?'Effective tie':fragile?'Tentative lead':lead.score-sorted[1].score>=0.08 && lead.direct>=12?'Clear lead':'Moderate lead'
- const headline=!comparable?'No answers yet':limited?'Early results':top.length>1?top.length+' close matches':lead.name
+ const [controls,more,t,summary,labels]=ui
+ const verdict=t[limited?0:top.length>1?1:fragile?2:lead.score-sorted[1].score>=0.08 && lead.direct>=12?3:4]
+ const headline=!comparable?t[5]:limited?t[6]:top.length>1?t[7]+' ('+top.length+')':displayName(lead.name)
  const option=followups.findIndex(f=>f===comparison||(!comparison&&count>=8&&sorted.some(p=>p.kind===f.family&&lead.score-p.score<=.03)&&sorted.filter(p=>p.kind===f.family&&lead.score-p.score<=.08).length>=2))
- const panel=comparable?`<section class="outlook"><b>${verdict}</b><p>${top.length>1?'These profiles fall within 3 percentage points of the top score.':fragile?'Leaving out one answer could change the winner.':limited?'Answer more questions to help separate the matches.':'The same profile leads when any single answer is left out.'}</p>${top.length>1&&top.length<=6?top.map(p=>p.name).join(' · '):''}${option<0?'':`<button onclick="refine(${option})">${comparison?'Review follow-ups':'Refine with two optional questions'}</button>`}</section>`:''
- 
- article.innerHTML=`<div class="meta">${count} of ${total} answered${comparison?` · ${extraAnswers.filter(v=>v!=null).length} follow-ups`:""}</div><h1 tabindex="-1" style="margin-top:14px">${headline}</h1>${outlook()}${panel}<p>${!comparable?'Answer some general questions to compare traditions.':(count<5?'With so few answers, this ranking is tentative. ':'')+'Scores use the same total for every profile. A question with no clear match to a tradition adds one neutral point. Percentages show fit, not probability. Ranks stay the same when filtered. Open a row to see which ones counted. Social questions reflect selected community practices. Views can differ within a tradition. Historical matches describe past practices. Cultural affinities don’t imply membership or permission to perform a ceremony.'}</p>${sources()}${comparable?`<label class="filter">Show results<select onchange="filterResults(this.value)"><option value="All">All ${profiles.length} profiles</option>${[...new Set(profiles.map(p=>p.kind))].map(kind=>'<option>'+kind+'</option>').join('')}</select></label>`:''}${!comparable?'':sorted.map(({name,score,desc,groups,earned,max,kind,ref,direct,neutral},i)=>{if(!max)return `<details data-kind="${kind}"><summary>${name} · Unscored</summary><p>${desc} No relevant answers yet.</p></details>`;let pct=(score*100).toFixed(1);return `<details data-kind="${kind}" ${!i&&top.length===1?'open':''}><summary><span>${pct}%</span>${i<top.length?1:sorted.findIndex(x=>x.score===score)+1}. ${name}<small class="context">${kind} · ${direct} direct · ${neutral} neutral</small><div class="bar"><i style="width:${pct}%"></i></div></summary><p><b>${earned} / ${max} points.</b> ${neutral} from neutral answers. ${desc} ${ref==null?"":`<a href="${reading[ref]}" target="_blank" rel="noopener noreferrer">Further reading</a>`}</p>${[2,1,0].map(g=>groups[g].length?`<small><b>${['Less aligned','Partial fit','Close fit'][g]}</b> · ${groups[g].join(' · ')}</small>`:'').join('')}</details>`}).join('')}<nav><button onclick="step=0;show()">Review answers</button><button class="primary" onclick="answers=[];step=0;show()">Start over</button></nav>`
+ const panel=comparable?`<section class="outlook"><b>${verdict}</b><p>${t[top.length>1?8:fragile?9:limited?10:11]}</p>${top.length>1&&top.length<=6?top.map(p=>displayName(p.name)).join(' · '):''}${option<0?'':`<button onclick="refine(${option})">${more[comparison?7:8]}</button>`}</section>`:''
+ const filter=`<label class="filter">${labels[0]}<select onchange="filterResults(this.value)"><option value="All">${labels[1]} (${profiles.length})</option>${kinds.map(k=>'<option value="'+k+'">'+category(k)+'</option>').join('')}</select></label>`
+ const list=sorted.map(({name,score,groups,earned,max,kind,ref,direct,neutral},i)=>{
+ const [title,desc]=profileText.get(name)
+ if(!max)return `<details data-kind="${kind}"><summary>${title} · ${labels[2]}</summary><p>${desc} ${labels[3]}</p></details>`
+ const place=i<top.length?1:sorted.findIndex(x=>x.score===score)+1
+ return `<details data-kind="${kind}" ${!i&&top.length===1?'open':''}><summary><span>${percent(score)}</span>${place}. ${title}<small class="context">${category(kind)} · ${labels[4]} ${direct} · ${labels[5]} ${neutral}</small><div class="bar"><i style="width:${score*100}%"></i></div></summary><p><b>${labels[6]} <bdi dir="ltr">${earned} / ${max}</bdi></b> · ${labels[7]} ${neutral}</p><p>${desc} ${ref==null?"":`<a href="${reading[ref]}" target="_blank" rel="noopener noreferrer">${labels[8]}</a>`}</p>${[2,1,0].map(g=>groups[g].length?`<small><b>${labels[9+g]}</b> · ${groups[g].join(' · ')}</small>`:'').join('')}</details>`
+ }).join('')
+ article.innerHTML=`<div class="meta">${summary[0]} <bdi dir="ltr">${count} / ${total}</bdi>${comparison?' · '+summary[1]+' '+extraAnswers.filter(v=>v!=null).length:''}</div><h1 tabindex="-1" style="margin-top:14px">${headline}</h1>${outlook()}${panel}<p>${!comparable?summary[2]:(count<5?summary[3]+' ':'')+summary[4]}</p>${sources()}${comparable?filter+list:''}<nav><button onclick="step=0;show()">${labels[12]}</button><button class="primary" onclick="answers=[];step=0;show()">${labels[13]}</button></nav>`
 }
 show()
 </script></html>
