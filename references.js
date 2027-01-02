@@ -424,5 +424,13 @@ const references={
     ["Stanford Encyclopedia of Philosophy · Enlightenment and deism","https://plato.stanford.edu/entries/enlightenment/",[1,3,4,5,11,14,19,21]],
     ["World Union of Deists · Definition of deism","https://www.deism.com/about/definition-of-deism",[0,1,2,3,4,11,21,25],[6,7,10]],
     ["World Union of Deists · FAQ","https://www.deism.com/faq",[8,13],[9,12,15,16,17,18]]
+  ],
+  "Nondenominational evangelical Protestantism · U.S. Christian right":[
+    ["National Association of Evangelicals · What is an evangelical?","https://www.nae.org/what-is-an-Evangelical/",[2,4,19,31],[0,6,13]],
+    ["Cornerstone Chapel · Beliefs and governance","https://cornerstonechapel.net/hello/",[3,11,12,16,17,20,21,30,31],[5,18]],
+    ["Cornerstone Chapel · Articles of Faith","https://cornerstonechapel.net/wp-content/uploads/pdf/sn_handbook.pdf#page=10",[1,8,10,16,31],[7,14,15]],
+    ["Cornerstone Chapel · Election Day sermon","https://cornerstonechapel.net/teaching/20121104/",[30]],
+    ["Cornerstone Chapel · Voting and public policy","https://assets01.cornerstonechapel.net/documents/studyguides/20240908.pdf#page=3",[30]],
+    ["Matthew 5:43–48","https://bible.usccb.org/bible/matthew/5",[28]]
   ]
 }
