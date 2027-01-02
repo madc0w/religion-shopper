@@ -80,7 +80,7 @@ main.results{max-width:1020px}
 <footer><svg width="15" height="16" viewBox="0 0 16 17" stroke="currentColor" fill="none" stroke-width="1.4"><rect x="2" y="7" width="12" height="9" rx="2"/><path d="M5 7V4a3 3 0 0 1 6 0v3M8 10v3"/></svg><span id="privacy"></span></footer>
 <dialog id="welcome" aria-labelledby="welcomeTitle"></dialog>
 <dialog id="info" aria-labelledby="infoTitle"></dialog>
-<script src="references.js"></script>
+<script src="references.js?v=2"></script>
 <script>
 const $=s=>document.querySelector(s)
 let seed=23
@@ -159,7 +159,7 @@ const profiles=[
   ["Bahá’í Faith","Bahá’í Faith","Living traditions","BCe ABcd ABD A ACDb ABc ABC BC A B AC Ac Ac B CDbe De CE A Cd Dc - A - - - -","One God, the unity of humanity, and a common source for the world’s religions shape this profile, alongside prayer and service.",null],
   ["Rastafari (Rastafarianism)","Rastafari","Living traditions","BCd CDb BDa Ac BCd CbD Ad - - - CDa CD - CA - Ae - BC - Cd - A - - - -","Rastafari emerged in Jamaica in the 1930s. This profile connects devotion to Jah with African identity, resistance to oppression, and communal discussions known as reasoning. Views on the divinity of Ethiopia’s Haile Selassie vary among Rastafari communities.",27],
   ["Unitarian Universalism","Unitarian Universalism","Living traditions","ABd ABEc BAce Eadc ADb ABD ABDc BCDa D A Cb CE CB BD BDE EA A D Dc Dc - Cabd - - - -","Congregational life, freedom of belief, and social justice feature here. Members may hold religious, humanist, or other perspectives.",null],
-  ["No religion","No religion","Unaffiliated","ABcde ABEc BCEa EDabc ABDc ABDc ADcb - DEabc - BCD Ec CD BCDE BD AE - BCDE - AE - Dec - - - Da","No religious affiliation leaves beliefs about gods open. You can still pursue spiritual practices, ethical commitments, and community independently.",null],
+  ["No religion","No religion","Unaffiliated","ABcde ABEc BCEa EDabc ABDc ABDc ADcb - DEabc - BCD Ec CD BCDE BD AE - BCDE - AE - DEc - - - Da","No religious affiliation leaves beliefs about gods open. You can still pursue spiritual practices, ethical commitments, and community independently.",null],
   ["Roman Catholicism","Christianity","Christianity","CEbd BDa ADbc A Cbd BCa BCa CB A B Ac Ab A A CDe De CE A BCD Dc A A - - - -","Mass centers on the Eucharist. Bishops teach in communion with the pope, who holds a distinctive office of unity and authority.",8],
   ["Eastern Orthodox Christianity","Christianity","Christianity","CDbe CDb ADbc A Cbd BCa BCa CB A B Ac ADb A AC DEc D CE A BC Dc B Ac - - - -","Icons, chant, and the Divine Liturgy shape worship. Self-governing churches share a sacramental life through bishops and councils.",19],
   ["Baptist Christianity","Christianity","Christianity","CEb BDa ADbc A Cbd BCa BCa CB A Cab Ac Cb Ac B ACd AE Bace Ab AC Dc C A - - - -","Baptist congregations differ on women in ministry and same-sex marriage. This profile emphasizes a personal profession of faith before baptism, biblical preaching, and the local congregation’s authority.",10],
@@ -938,6 +938,7 @@ const tableCopy={
  he:['התשובה שלך','התאמה','סך הכול','התשובות המתאימות ביותר','ניטרלי פירושו שהשאלון אינו מייחס לפרופיל עמדה מסוימת בנושא. תשובה כזו מוסיפה נקודה אחת כמו התאמה חלקית.','הניקוד יתחיל רק כשיש תשובה בעלת קשר ישיר.','סגירת הפרטים','מקורות']
 }
 let rankedProfiles=[]
+const backgroundLabel={en:'Background',fr:'Contexte',de:'Hintergrund',es:'Contexto',he:'רקע',ar:'للسياق',zh:'背景资料',ja:'背景資料'}
 function scoreTable(profile){
  const {rows,earned,max,neutral,name}=profile
  const [answerLabel,matchLabel,totalLabel,closest,neutralNote,noScore,close,refLabel]=tableCopy[$('#language').value]
@@ -950,8 +951,11 @@ function scoreTable(profile){
   const text=!extra&&j>=ruleStart?practices[j-ruleStart][1]+' '+prompt:prompt
   const grade=key==='-'?labels[5]:labels[9+points]
   const best=points===2?[]:options.filter((_,i)=>key.includes(answerLetters[i]))
-  const sourceList=key==='-'?[]:(references[name]||[]).filter(s=>s[2].includes(j))
-  const links=sourceList.length?`<b class="mobile-label" aria-hidden="true">${refLabel}</b><ul>${sourceList.map(([label,url])=>`<li><a href="${url}" target="_blank" rel="noopener noreferrer" dir="auto">${label}</a></li>`).join('')}</ul>`:'<bdi dir="ltr">—</bdi>'
+  const sources=key==='-'||typeof references==='undefined'?[]:references[name]||[]
+  const directSources=sources.filter(s=>s[2].includes(j))
+  const sourceList=directSources.length?directSources:sources.filter(s=>s[3]?.includes(j))
+  const context=directSources.length?'':'<small>'+backgroundLabel[$('#language').value]+'</small>'
+  const links=sourceList.length?`<b class="mobile-label" aria-hidden="true">${refLabel}</b>${context}<ul>${sourceList.map(([label,url])=>`<li><a href="${url}" target="_blank" rel="noopener noreferrer" dir="auto">${label}</a></li>`).join('')}</ul>`:'<bdi dir="ltr">—</bdi>'
   const alternatives=best.length?`<details class="alternatives"><summary>${closest}</summary><ul>${best.map(s=>'<li>'+s+'</li>').join('')}</ul></details>`:''
   return `<tr><th scope="row"><small>${number} · ${topic}</small>${text}</th>
    <td><b class="mobile-label" aria-hidden="true">${answerLabel}</b>${options[v]}${alternatives}</td>
